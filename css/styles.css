@@ -26,25 +26,33 @@
    Azul marino, blanco y celeste
    ============================================ */
 
+
 :root {
-  /* Colores corporativos */
+  /* =========================================
+     IDENTIDAD CORPORATIVA - COMERCIAL AMERIKA
+     ========================================= */
+
+  /* Azul institucional */
   --color-navy: #0f172a;
   --color-navy-light: #1e293b;
 
-  /* Celeste para banners y mensajes */
+  /* Celeste corporativo */
   --color-sky: #438db5;
   --color-sky-dark: #34789f;
+
+  /* Verde de acento */
+  --color-green: #39B54A;
+  --color-green-dark: #2E9E3E;
 
   /* Fondos */
   --color-white: #ffffff;
   --color-cream: #ffffff;
-  --color-cream-dark: #ffffff;
+  --color-cream-dark: #f8fafc;
+  --color-background-soft: #f8fafc;
 
   /* Compatibilidad con estilos anteriores */
-  --color-orange: #0f172a;
-  --color-orange-hover: #1e293b;
-  --color-green: #0f172a;
-  --color-green-dark: #1e293b;
+  --color-orange: #438db5;
+  --color-orange-hover: #34789f;
 
   /* Textos */
   --color-text: #1e293b;
@@ -64,6 +72,7 @@
   --radius: 12px;
   --radius-sm: 8px;
 }
+
 
 /* ---------- Reset & Base ---------- */
 *, *::before, *::after {
@@ -153,20 +162,42 @@ h3 { font-size: 1.25rem; }
   font-weight: 600;
 }
 
-.btn-primary {
-  background-color: var(--color-orange);
-  color: var(--color-navy);
+/* BOTONES PRINCIPALES - VERDE VIVO */
+.btn-primary,
+.btn.btn-dark,
+.header .nav a.btn.btn-dark,
+.header .nav-drawer .nav a.btn.btn-dark,
+.cta-banner .btn,
+.hs-btn.primary {
+  background-color: var(--color-green) !important;
+  color: #FFFFFF !important;
+  border-color: var(--color-green) !important;
 }
 
-.btn-primary:hover {
-  background-color: var(--color-orange-hover);
-  transform: translateY(-1px);
+/* Hover */
+.btn-primary:hover,
+.btn.btn-dark:hover,
+.header .nav a.btn.btn-dark:hover,
+.header .nav-drawer .nav a.btn.btn-dark:hover,
+.cta-banner .btn:hover,
+.hs-btn.primary:hover {
+  background-color: var(--color-green-dark) !important;
+  color: #FFFFFF !important;
+  border-color: var(--color-green-dark) !important;
 }
 
+/* Foco accesible */
+.btn-primary:focus-visible,
+.btn.btn-dark:focus-visible {
+  outline: 3px solid var(--color-sky);
+  outline-offset: 3px;
+}
+
+/* Botones secundarios */
 .btn-outline {
-  background-color: transparent;
+  background-color: var(--color-white);
   color: var(--color-navy);
-  border: 2px solid var(--color-navy);
+  border-color: var(--color-navy);
 }
 
 .btn-outline:hover {
@@ -677,10 +708,6 @@ html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
 }
 
 @media (max-width: 1024px) {
-  .nav {
-    display: none;
-  }
-
   .header-inner {
     display: flex;
     justify-content: space-between;
@@ -1074,17 +1101,6 @@ main, section, header, footer {
   font-weight: 700;
 }
 
-.header .nav a.active::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: var(--color-green);
-  border-radius: 2px;
-}
-
 .header .mobile-toggle {
   color: var(--color-navy);
   transition: color 0.4s ease;
@@ -1121,34 +1137,13 @@ main, section, header, footer {
   }
 }
 
-/* El botón destacado ("Potencia tu marca") idéntico al index en todas las páginas */
-.header .nav a.btn.btn-dark,
-.header .nav-drawer .nav a.btn.btn-dark {
-  background-color: var(--color-navy) !important;
-  color: var(--color-white) !important;
-  font-family: var(--font-main);
-  font-size: 0.88rem;
-  font-weight: 600;
-  line-height: 1.1;
-  padding: 0.8em 1.4em;
-  border-radius: 9px;
-}
-
-.header .nav a.btn.btn-dark:hover,
-.header .nav-drawer .nav a.btn.btn-dark:hover {
-  background-color: #1e293b !important;
-  color: var(--color-white) !important;
-  transform: translateY(-1px);
-}
-
-
 /* ============================================
    BANNERS DE MENSAJES - NUEVA IDENTIDAD
    ============================================ */
 
 .cta-banner,
 .cta-banner.green {
-  background: #438db5 !important;
+  background: var(--color-sky) !important;
   color: #ffffff;
 }
 
@@ -1160,7 +1155,7 @@ main, section, header, footer {
 
 /* Mantener el botón de acción azul marino */
 .cta-banner .btn-dark {
-  background: #0f172a;
+  background: var(--color-navy);
   color: #ffffff;
 }
 
@@ -1410,7 +1405,6 @@ main, section, header, footer {
 .footer *:hover {
   opacity: 1;
 }
-
 /* ============================================
    FOOTER RESPONSIVE
    ============================================ */
@@ -1455,8 +1449,6 @@ main, section, header, footer {
   display: flex;
   align-items: center;
   gap: 0.65rem;
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.7);
 }
 
 .footer-contact p svg {
