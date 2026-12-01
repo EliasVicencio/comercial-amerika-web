@@ -1414,7 +1414,26 @@ html[data-lang="en"] .lang-switch .lang-en {
   }
 }
 
-/* Ajuste individual del logo de Comary */
+/* =========================================================
+   EQUILIBRIO VISUAL DE LOGOS - TRABAJAMOS CON
+   ========================================================= */
+
+.allies-grid img {
+  object-fit: contain;
+  transform-origin: center;
+}
+
+/* DrinkBall */
+.allies-grid img[alt="DrinkBall"] {
+  scale: 1.65;
+}
+
+/* Pink Moon */
+.allies-grid img[alt="Pink Moon"] {
+  scale: 1.55;
+}
+
+/* Comary */
 .allies-grid a[aria-label="Comary"] {
   width: 150px;
   max-width: 100%;
@@ -1426,4 +1445,23 @@ html[data-lang="en"] .lang-switch .lang-en {
   max-width: 100%;
   height: auto;
   object-fit: contain;
+  scale: 1.15;
+  filter: brightness(0) invert(1);
+}
+
+/* Vieira - Referencia visual */
+.allies-grid img[alt="Vieira"] {
+  scale: 1;
+}
+
+/* Ajuste para dispositivos móviles */
+@media (max-width: 600px) {
+  .allies-grid img[alt="DrinkBall"],
+  .allies-grid img[alt="Pink Moon"] {
+    scale: 1.25;
+  }
+
+  .allies-grid img[alt="Comary"] {
+    scale: 1;
+  }
 }

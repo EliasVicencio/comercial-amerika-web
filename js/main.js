@@ -1906,6 +1906,11 @@
      ------------------------------------------ */
   const ALLIES_LOGOS = [
     {
+      src: 'img/movimiento/comary.svg',
+      alt: 'Comary',
+      href: 'https://comary.com.br/'
+    },
+    {
       src: 'img/movimiento/5 (1).svg',
       alt: 'DrinkBall',
       href: 'drinkball.html'
@@ -1919,11 +1924,6 @@
       src: 'img/movimiento/vieira.svg',
       alt: 'Vieira',
       href: 'https://vieiradecastro.pt/'
-    },
-    {
-      src: 'img/movimiento/comary.svg',
-      alt: 'Comary',
-      href: 'https://comary.com.br/'
     },
   ];
 
