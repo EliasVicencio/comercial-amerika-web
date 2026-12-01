@@ -1069,7 +1069,9 @@
      ------------------------------------------ */
   const ALLIES_LOGOS = [
     { src: 'img/movimiento/5 (1).svg', alt: 'DrinkBall', href: 'drinkball.html' },
-    { src: 'img/movimiento/6 (1).svg', alt: 'Pink Moon', href: 'pink-moon.html' }
+    { src: 'img/movimiento/6 (1).svg', alt: 'Pink Moon', href: 'pink-moon.html' },
+    { src: 'img/movimiento/comary.svg', alt: 'Vieira', href: 'https://vieira.pt/' },
+    { src: 'img/movimiento/8 (1).svg', alt: 'Comary', href: 'https://comary.com.br/' },
   ];
 
   function initAlliesBand() {

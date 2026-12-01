@@ -8,11 +8,8 @@
   <!-- SEO PRINCIPAL -->
   <title data-i18n="page.brands.title">Nuestras marcas | Comercial Amerika SpA</title>
 
-  <meta
-    name="description"
-    data-i18n-content="page.brands.desc"
-    content="Portafolio de marcas de Comercial Amerika: DrinkBall y Pink Moon, cócteles listos para beber de Comary, Brasil. Desarrollo de marcas y distribución en Chile."
-  >
+  <meta name="description" data-i18n-content="page.brands.desc"
+    content="Portafolio de marcas de Comercial Amerika: DrinkBall y Pink Moon, cócteles listos para beber de Comary, Brasil. Desarrollo de marcas y distribución en Chile.">
 
   <meta name="robots" content="index, follow">
   <meta name="author" content="Comercial Amerika SpA">
@@ -28,58 +25,82 @@
   <meta property="og:site_name" content="Comercial Amerika">
   <meta property="og:url" content="https://www.comercialamerika.cl/marcas.html">
 
-  <meta
-    property="og:title"
-    data-i18n-content="page.brands.title"
-    content="Nuestras marcas | Comercial Amerika SpA"
-  >
+  <meta property="og:title" data-i18n-content="page.brands.title" content="Nuestras marcas | Comercial Amerika SpA">
 
-  <meta
-    property="og:description"
-    data-i18n-content="page.brands.desc"
-    content="Conoce las marcas que forman parte del portafolio de Comercial Amerika."
-  >
+  <meta property="og:description" data-i18n-content="page.brands.desc"
+    content="Conoce las marcas que forman parte del portafolio de Comercial Amerika.">
 
-  <meta
-    property="og:image"
-    content="https://www.comercialamerika.cl/img/logo.webp"
-  >
+  <meta property="og:image" content="https://www.comercialamerika.cl/img/logo.webp">
 
   <meta property="og:image:alt" content="Marcas de Comercial Amerika SpA">
 
   <!-- TWITTER CARDS -->
   <meta name="twitter:card" content="summary_large_image">
 
-  <meta
-    name="twitter:title"
-    data-i18n-content="page.brands.title"
-    content="Nuestras marcas | Comercial Amerika SpA"
-  >
+  <meta name="twitter:title" data-i18n-content="page.brands.title" content="Nuestras marcas | Comercial Amerika SpA">
 
-  <meta
-    name="twitter:description"
-    data-i18n-content="page.brands.desc"
-    content="Conoce las marcas que forman parte del portafolio de Comercial Amerika."
-  >
+  <meta name="twitter:description" data-i18n-content="page.brands.desc"
+    content="Conoce las marcas que forman parte del portafolio de Comercial Amerika.">
 
-  <meta
-    name="twitter:image"
-    content="https://www.comercialamerika.cl/img/logo.webp"
-  >
+  <meta name="twitter:image" content="https://www.comercialamerika.cl/img/logo.webp">
 
   <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/marcas.css">
   <link rel="stylesheet" href="css/marcas-galeria.css">
+
+
+  <!-- DATOS ESTRUCTURADOS: PORTAFOLIO DE MARCAS -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://www.comercialamerika.cl/marcas.html#webpage",
+  "url": "https://www.comercialamerika.cl/marcas.html",
+  "name": "Nuestras marcas | Comercial Amerika SpA",
+  "description": "Portafolio de marcas de Comercial Amerika: DrinkBall y Pink Moon, bebidas de Comary, Brasil, representadas en Chile.",
+  "inLanguage": "es-CL",
+  "publisher": {
+    "@id": "https://www.comercialamerika.cl/#organization"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 2,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Brand",
+          "@id": "https://www.comercialamerika.cl/drinkball.html#brand",
+          "name": "DrinkBall",
+          "url": "https://www.comercialamerika.cl/drinkball.html",
+          "image": "https://www.comercialamerika.cl/img/drinkball.webp",
+          "description": "Cócteles listos para beber de Comary, Brasil."
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Brand",
+          "@id": "https://www.comercialamerika.cl/pinkmoon.html#brand",
+          "name": "Pink Moon",
+          "url": "https://www.comercialamerika.cl/pinkmoon.html",
+          "image": "https://www.comercialamerika.cl/img/logo-pink-moon.webp",
+          "description": "Bebida frisante de Comary, Brasil."
+        }
+      }
+    ]
+  }
+}
+</script>
 
 </head>
 
@@ -148,7 +169,8 @@
           </button>
         </div>
       </details>
-      <button type="button" class="menu-backdrop" data-i18n-aria-label="nav.menu.close" aria-label="Cerrar menú" tabindex="-1"></button>
+      <button type="button" class="menu-backdrop" data-i18n-aria-label="nav.menu.close" aria-label="Cerrar menú"
+        tabindex="-1"></button>
       <button type="button" class="mobile-toggle" data-i18n-aria-label="nav.menu" aria-label="Menú"
         aria-expanded="false" aria-controls="mobileNavigation">☰</button>
     </div>
@@ -172,8 +194,8 @@
       <div id="viewGrid" class="gb-grid">
         <!-- DRINKBALL -->
         <a href="drinkball.html" class="gb-card" data-categorias="alcohol">
-          <img class="ga-bg" src="img/drinkball.webp" alt="" loading="lazy" decoding="async"
-            onerror="this.style.display='none'">
+          <img class="ga-bg" src="img/drinkball.webp" alt="DrinkBall, marca de cócteles listos para beber de Comary"
+            loading="lazy" decoding="async" onerror="this.style.display='none'">
           <div class="ga-shade"></div>
           <div class="ga-top">
             <span class="ga-pill" data-i18n="bp.filter.alcohol">Bebidas con alcohol</span>
@@ -191,8 +213,8 @@
 
         <!-- PINK MOON -->
         <a href="pinkmoon.html" class="gb-card" data-categorias="alcohol">
-          <img class="ga-bg" src="img/logo-pink-moon.webp" alt="" loading="lazy" decoding="async"
-            onerror="this.style.display='none'">
+          <img class="ga-bg" src="img/logo-pink-moon.webp" alt="Pink Moon, marca de bebida frisante de Comary"
+            loading="lazy" decoding="async" onerror="this.style.display='none'">
           <div class="ga-shade"></div>
           <div class="ga-top">
             <span class="ga-pill" data-i18n="bp.filter.alcohol">Bebidas con alcohol</span>
@@ -226,7 +248,7 @@
   </section>
 
   <!-- ========== FOOTER ========== -->
-    <footer class="footer">
+  <footer class="footer">
     <div class="container">
       <div class="footer-main">
 
