@@ -1502,3 +1502,56 @@ main, section, header, footer {
     grid-column: auto;
   }
 }
+
+/* =========================================================
+   HEADER FIJO EN DISPOSITIVOS MÓVILES
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+  /* Mantener siempre visible la barra de navegación */
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 300;
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* Evitar que el header tape el contenido */
+  body {
+    padding-top: 70px;
+  }
+
+  /* Compensar el header al navegar hacia anclas */
+  html {
+    scroll-padding-top: 80px;
+  }
+
+  /* Menú lateral debajo del header */
+  .nav-drawer {
+    position: fixed;
+    top: 70px;
+    bottom: 0;
+    z-index: 301;
+  }
+
+  /* Oscurecer únicamente el contenido inferior */
+  .menu-backdrop {
+    position: fixed;
+    inset: 70px 0 0;
+    z-index: 299;
+  }
+
+  /* Ocultar WhatsApp mientras el menú esté abierto */
+  body.menu-open .wa-float {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+}
