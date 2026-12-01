@@ -124,6 +124,7 @@
             <summary data-i18n-aria-label="aria.lang" aria-label="Seleccionar idioma">
               <img class="lang-current lang-es" src="img/flags/es.svg" alt="Español">
               <img class="lang-current lang-en" src="img/flags/gb.svg" alt="English">
+              <img class="lang-current lang-pt" src="img/flags/br.svg" alt="Português">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
@@ -141,6 +142,11 @@
                 <img src="img/flags/gb.svg" alt="">
                 English
               </button>
+
+              <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">
+                <img src="img/flags/br.svg" alt="">
+                Português
+              </button>
             </div>
           </details>
           <!-- Botón destacado del menú (ver 3.2 del documento) -->
@@ -151,6 +157,7 @@
         <summary data-i18n-aria-label="aria.lang" aria-label="Seleccionar idioma">
           <img class="lang-current lang-es" src="img/flags/es.svg" alt="Español">
           <img class="lang-current lang-en" src="img/flags/gb.svg" alt="English">
+          <img class="lang-current lang-pt" src="img/flags/br.svg" alt="Português">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
@@ -166,6 +173,11 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
             <img src="img/flags/gb.svg" alt="">
             English
+          </button>
+
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">
+            <img src="img/flags/br.svg" alt="">
+            Português
           </button>
         </div>
       </details>
@@ -186,34 +198,35 @@
     </div>
   </section>
 
-
   <section class="section brands-origin-section">
     <div class="container">
+
       <!-- SELECTOR DE PAÍSES -->
-      <div class="country-selector" role="tablist" aria-label="Seleccionar país">
+      <div class="country-selector" role="tablist" data-i18n-aria-label="gb.country.select"
+        aria-label="Seleccionar país">
 
         <button class="country-tab active" type="button" role="tab" id="tab-brasil" aria-selected="true"
           aria-controls="panel-brasil" data-country="brasil">
           <img src="img/flags/br.svg" alt="">
-          <span>Brasil</span>
+          <span data-i18n="gb.country.br">Brasil</span>
         </button>
 
         <button class="country-tab" type="button" role="tab" id="tab-portugal" aria-selected="false"
           aria-controls="panel-portugal" data-country="portugal">
           <img src="img/flags/pt.svg" alt="">
-          <span>Portugal</span>
+          <span data-i18n="gb.country.pt">Portugal</span>
         </button>
 
         <button class="country-tab" type="button" role="tab" id="tab-peru" aria-selected="false"
           aria-controls="panel-peru" data-country="peru">
           <img src="img/flags/pe.svg" alt="">
-          <span>Perú</span>
+          <span data-i18n="gb.country.pe">Perú</span>
         </button>
 
         <button class="country-tab" type="button" role="tab" id="tab-argentina" aria-selected="false"
           aria-controls="panel-argentina" data-country="argentina">
           <img src="img/flags/ar.svg" alt="">
-          <span>Argentina</span>
+          <span data-i18n="gb.country.ar">Argentina</span>
         </button>
 
       </div>
@@ -222,42 +235,69 @@
       <div class="country-panel active" id="panel-brasil" role="tabpanel" aria-labelledby="tab-brasil">
 
         <div class="country-manufacturer">
-          <span class="manufacturer-label">FABRICANTE</span>
+          <span class="manufacturer-label" data-i18n="gb.manufacturer">FABRICANTE</span>
+
           <h3>Comary</h3>
-          <p>Fabricante brasileño con trayectoria en el desarrollo de bebidas. Desde Brasil impulsamos marcas con
-            potencial para el mercado chileno.</p>
-          <a href="https://comary.com.br/" target="_blank" rel="noopener">
+
+          <p data-i18n="gb.comary.desc">
+            Fabricante brasileño con trayectoria en el desarrollo de bebidas.
+            Desde Brasil impulsamos marcas con potencial para el mercado chileno.
+          </p>
+
+          <a href="https://comary.com.br/" target="_blank" rel="noopener" data-i18n="gb.manufacturer.link">
             Conocer fabricante →
           </a>
         </div>
 
-        <h3 class="country-brands-title">Marcas que estamos potenciando</h3>
+        <h3 class="country-brands-title" data-i18n="gb.brands.title">
+          Marcas que estamos potenciando
+        </h3>
 
         <div class="gb-grid">
 
+          <!-- DRINKBALL -->
           <a href="drinkball.html" class="gb-card">
             <div class="gb-card-image">
               <img src="img/drinkball.webp" alt="Logo de DrinkBall" loading="lazy" decoding="async">
             </div>
 
             <div class="gb-card-content">
-              <span class="ga-pill">Bebidas con alcohol</span>
+              <span class="ga-pill" data-i18n="bp.filter.alcohol">
+                Bebidas con alcohol
+              </span>
+
               <h3>DrinkBall</h3>
-              <p class="ga-desc">Cócteles listos para beber · Comary, Brasil</p>
-              <span class="ga-link">Ver detalles →</span>
+
+              <p class="ga-desc" data-i18n="gb.drinkball.desc">
+                Cócteles listos para beber · Comary, Brasil
+              </p>
+
+              <span class="ga-link" data-i18n="gb.details">
+                Ver detalles →
+              </span>
             </div>
           </a>
 
+          <!-- PINK MOON -->
           <a href="pinkmoon.html" class="gb-card">
             <div class="gb-card-image">
               <img src="img/logo-pink-moon.webp" alt="Logo de Pink Moon" loading="lazy" decoding="async">
             </div>
 
             <div class="gb-card-content">
-              <span class="ga-pill">Bebidas con alcohol</span>
+              <span class="ga-pill" data-i18n="bp.filter.alcohol">
+                Bebidas con alcohol
+              </span>
+
               <h3>Pink Moon</h3>
-              <p class="ga-desc">Frisante · Comary, Brasil</p>
-              <span class="ga-link">Ver detalles →</span>
+
+              <p class="ga-desc" data-i18n="gb.pinkmoon.desc">
+                Frisante · Comary, Brasil
+              </p>
+
+              <span class="ga-link" data-i18n="gb.details">
+                Ver detalles →
+              </span>
             </div>
           </a>
 
@@ -268,10 +308,18 @@
       <div class="country-panel" id="panel-portugal" role="tabpanel" aria-labelledby="tab-portugal" hidden>
 
         <div class="country-manufacturer">
-          <span class="manufacturer-label">FABRICANTE / ALIADO</span>
+          <span class="manufacturer-label" data-i18n="gb.manufacturer.partner">
+            FABRICANTE / ALIADO
+          </span>
+
           <h3>Vieira</h3>
-          <p>Fabricante portugués con trayectoria desde 1943, parte de nuestra red de aliados internacionales.</p>
-          <a href="https://vieira.pt/" target="_blank" rel="noopener">
+
+          <p data-i18n="gb.vieira.desc">
+            Fabricante portugués con trayectoria desde 1943,
+            parte de nuestra red de aliados internacionales.
+          </p>
+
+          <a href="https://vieira.pt/" target="_blank" rel="noopener" data-i18n="gb.manufacturer.link">
             Conocer fabricante →
           </a>
         </div>
@@ -280,25 +328,38 @@
 
       <!-- PERÚ -->
       <div class="country-panel" id="panel-peru" role="tabpanel" aria-labelledby="tab-peru" hidden>
+
         <div class="country-coming">
-          <span>PRÓXIMAMENTE</span>
-          <h3>Perú</h3>
-          <p>Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.</p>
+          <span data-i18n="gb.coming.label">PRÓXIMAMENTE</span>
+
+          <h3 data-i18n="gb.country.pe">Perú</h3>
+
+          <p data-i18n="gb.coming.desc">
+            Estamos explorando nuevas oportunidades y marcas
+            para seguir conectando mercados.
+          </p>
         </div>
+
       </div>
 
       <!-- ARGENTINA -->
       <div class="country-panel" id="panel-argentina" role="tabpanel" aria-labelledby="tab-argentina" hidden>
+
         <div class="country-coming">
-          <span>PRÓXIMAMENTE</span>
-          <h3>Argentina</h3>
-          <p>Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.</p>
+          <span data-i18n="gb.coming.label">PRÓXIMAMENTE</span>
+
+          <h3 data-i18n="gb.country.ar">Argentina</h3>
+
+          <p data-i18n="gb.coming.desc">
+            Estamos explorando nuevas oportunidades y marcas
+            para seguir conectando mercados.
+          </p>
         </div>
+
       </div>
 
     </div>
   </section>
-
 
   <!-- ========== REPRESENTA TU MARCA CON NOSOTROS ========== -->
   <section class="cta-banner green">

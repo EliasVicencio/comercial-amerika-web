@@ -663,7 +663,7 @@ h3 { font-size: 1.25rem; }
   background: rgba(15, 23, 42, 0.06);
 }
 
-/* Ocultar ambas banderas inicialmente */
+/* Ocultar todas las banderas inicialmente */
 .lang-switch summary .lang-current {
   display: none !important;
 }
@@ -674,6 +674,10 @@ html[data-lang="es"] .lang-switch summary .lang-current.lang-es {
 }
 
 html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
+  display: block !important;
+}
+
+html[data-lang="pt"] .lang-switch summary .lang-current.lang-pt {
   display: block !important;
 }
 
@@ -777,7 +781,7 @@ main, section, header, footer {
 
 /* ============================================
    CORRECCIÓN DEFINITIVA DE BANDERAS
-   España y Reino Unido
+   España y Reino Unido y Brasil
    ============================================ */
 
 .lang-switch summary img,
@@ -1096,9 +1100,11 @@ main, section, header, footer {
 }
 
 /* =========================================================
-   (El selector de idioma vuelve a estar ACTIVO: el inglés está
-   completo y verificado. Si algún día hay que ocultarlo otra vez,
-   basta reponer la regla .lang-switch, .mobile-lang-switch
+   SELECTOR DE IDIOMAS ACTIVO
+   Español (ES), Inglés (EN) y Portugués (PT).
+
+   Para ocultar temporalmente el selector:
+   .lang-switch, .mobile-lang-switch
    { display: none !important; }
    ========================================================= */
 /* =========================================================

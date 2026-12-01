@@ -13,7 +13,7 @@
   'use strict';
 
   const DEFAULT_LANG = 'es';
-  const SUPPORTED_LANGS = ['es', 'en'];
+  const SUPPORTED_LANGS = ['es', 'en', 'pt'];
   const STORAGE_KEY = 'amerika-lang';
 
   const translations = {
@@ -536,6 +536,34 @@
       'about.v4.text': 'Acuerdos claros, información abierta y reportes que se entienden.',
       'about.v5.title': 'Resultados',
       'about.v5.text': 'Medimos nuestro éxito por el crecimiento real de las marcas que potenciamos.',
+            // ---------- Galería de marcas por países ----------
+      'gb.country.select': 'Seleccionar país',
+      'gb.country.br': 'Brasil',
+      'gb.country.pt': 'Portugal',
+      'gb.country.pe': 'Perú',
+      'gb.country.ar': 'Argentina',
+
+      'gb.manufacturer': 'FABRICANTE',
+      'gb.manufacturer.partner': 'FABRICANTE / ALIADO',
+      'gb.manufacturer.link': 'Conocer fabricante →',
+
+      'gb.comary.desc': 'Fabricante brasileño con trayectoria en el desarrollo de bebidas. Desde Brasil impulsamos marcas con potencial para el mercado chileno.',
+
+      'gb.vieira.desc': 'Fabricante portugués con trayectoria desde 1943, parte de nuestra red de aliados internacionales.',
+
+      'gb.brands.title': 'Marcas que estamos potenciando',
+
+      'gb.drinkball.desc': 'Cócteles listos para beber · Comary, Brasil',
+      'gb.pinkmoon.desc': 'Frisante · Comary, Brasil',
+
+      'gb.details': 'Ver detalles →',
+
+      'gb.coming.label': 'PRÓXIMAMENTE',
+      'gb.coming.desc': 'Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.',
+            // ---------- Advertencia sanitaria Ley 21.363 ----------
+      'legal.warning.aria': 'Advertencia sanitaria',
+      'legal.warning.title': 'ADVERTENCIA',
+      'legal.warning.text': 'EL CONSUMO NOCIVO DE ALCOHOL DAÑA TU SALUD.',
     },
 
     en: {
@@ -1058,6 +1086,824 @@
       'ns.prev': 'Previous',
       'ns.next': 'Next stage →',
       'ns.first': 'Back to start',
+            // ---------- Brand gallery by country ----------
+      'gb.country.select': 'Select country',
+      'gb.country.br': 'Brazil',
+      'gb.country.pt': 'Portugal',
+      'gb.country.pe': 'Peru',
+      'gb.country.ar': 'Argentina',
+
+      'gb.manufacturer': 'MANUFACTURER',
+      'gb.manufacturer.partner': 'MANUFACTURER / PARTNER',
+      'gb.manufacturer.link': 'Meet the manufacturer →',
+
+      'gb.comary.desc': 'Brazilian manufacturer with extensive experience in beverage development. From Brazil, we grow brands with potential in the Chilean market.',
+
+      'gb.vieira.desc': 'Portuguese manufacturer with a history dating back to 1943, part of our international partner network.',
+
+      'gb.brands.title': 'Brands we are growing',
+
+      'gb.drinkball.desc': 'Ready-to-drink cocktails · Comary, Brazil',
+      'gb.pinkmoon.desc': 'Semi-sparkling wine · Comary, Brazil',
+
+      'gb.details': 'View details →',
+
+      'gb.coming.label': 'COMING SOON',
+      'gb.coming.desc': 'We are exploring new opportunities and brands to continue connecting markets.',
+            // ---------- Health warning ----------
+      'legal.warning.aria': 'Health warning',
+      'legal.warning.title': 'WARNING',
+      'legal.warning.text': 'HARMFUL ALCOHOL CONSUMPTION DAMAGES YOUR HEALTH.',
+    },
+
+    pt: {
+      // ---------- Navegação / comuns ----------
+      'nav.home': 'Início',
+      'nav.brands': 'Nossas marcas',
+      'nav.about': 'Quem somos',
+      'nav.route': 'Como trabalhamos',
+      'nav.contact': 'Fale conosco',
+      'nav.distribute': 'Distribua conosco',
+      'nav.menu': 'Menu',
+      'nav.menu.close': 'Fechar menu',
+      'aria.lang': 'Selecionar idioma',
+      'aria.nav.left': 'Menu principal esquerdo',
+      'aria.nav.right': 'Menu principal direito',
+      'aria.stats': 'Comercial Amerika em números',
+      'common.close': 'Fechar',
+
+      // ---------- Rodapé ----------
+      'footer.legal': 'Comercial Amerika SpA · RUT 78.474.378-0',
+      'footer.contactline': 'contacto@comercialamerika.cl · Tel./WhatsApp +56 9 5610 0329',
+      'footer.location': 'Colina, Região Metropolitana · Chile',
+      'footer.rights': '© 2026 Comercial Amerika SpA. Todos os direitos reservados.',
+      'footer.age': 'Venda de bebidas alcoólicas proibida para menores de 18 anos.',
+      'footer.privacy': 'Política de privacidade',
+      'footer.nav.title': 'Navegação',
+      'footer.team': 'Nossa equipe',
+      'footer.brands.title': 'Nossas marcas',
+      'footer.allbrands': 'Todas as nossas marcas',
+      'footer.info.title': 'Informações',
+      'footer.contactinfo': 'Informações de contato',
+      'footer.description': 'Impulsionamos marcas e conectamos produtos a novos mercados. Desenvolvemos oportunidades comerciais para promover seu crescimento.',
+      'wa.aria': 'Fale conosco pelo WhatsApp',
+
+            // ---------- Títulos de página / SEO ----------
+      'page.index.title': 'Desenvolvimento e distribuição de marcas de bens de consumo | Comercial Amerika SpA',
+      'page.index.desc': 'Impulsionamos marcas de alimentos e bebidas no Chile: desenvolvimento, posicionamento, distribuição e execução no ponto de venda. Mais de 30 anos de experiência.',
+      'page.brands.title': 'Nossas marcas | Comercial Amerika SpA',
+      'page.brands.desc': 'Portfólio de marcas da Comercial Amerika: DrinkBall e Pink Moon, bebidas prontas para beber da Comary, Brasil. Desenvolvimento de marcas e distribuição no Chile.',
+      'page.about.title': 'Quem somos | Comercial Amerika SpA',
+      'page.about.desc': 'Empresa especializada no desenvolvimento de marcas de bens de consumo, com mais de 30 anos de experiência. Conheça nossa história, missão, visão e valores.',
+      'page.route.title': 'Route to market | Comercial Amerika SpA',
+      'page.route.desc': 'Levamos sua marca da origem à gôndola: importação, regulamentação, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro para toda a jornada.',
+      'page.contact.title': 'Fale conosco | Comercial Amerika SpA',
+      'page.contact.desc': 'Entre em contato: se você representa uma marca que procura um distribuidor ou um cliente que deseja comprar, respondemos em menos de 24 horas úteis. Colina, Região Metropolitana, Chile.',
+      'page.team.title': 'Equipe executiva | Comercial Amerika SpA',
+      'page.team.desc': 'Conheça a equipe executiva da Comercial Amerika SpA e as pessoas por trás de nossas marcas.',
+      'page.drinkball.title': 'DrinkBall | Comercial Amerika SpA',
+      'page.drinkball.desc': 'DrinkBall: coquetéis prontos para beber (RTD) da Comary, Brasil, distribuídos com exclusividade no Chile pela Comercial Amerika. Inovação e atitude.',
+      'page.pinkmoon.title': 'Pink Moon | Comercial Amerika SpA',
+      'page.pinkmoon.desc': 'Pink Moon: bebida frisante da Comary, Brasil, distribuída com exclusividade no Chile pela Comercial Amerika. Experiência e estilo.',
+
+      // ---------- Página inicial ----------
+      'hero.label': 'Chile · Peru · Argentina',
+      'hero.title': 'Levamos grandes marcas à mesa do Chile e da Região Andina',
+      'hero.subtitle': 'A Comercial Amerika desenvolve e posiciona marcas de alto potencial para o mercado chileno e a região',
+      'hero.cta1': 'Conheça nossas marcas',
+      'hero.cta2': 'Distribua conosco',
+      'hero.rot1': 'Cobertura real: supermercados, conveniência, canal tradicional e HORECA',
+      'hero.kicker': 'Especialistas no desenvolvimento de marcas de bens de consumo',
+      'hero.headline': 'Impulsionamos marcas que conquistam gôndolas',
+      'impact.title': 'Marcas que se vendem sozinhas',
+      'impact.cta': 'Conheça nosso portfólio',
+      'hero.image': '[VÍDEO CURTO OU CARROSSEL: gôndola com produtos · centro de distribuição em Colina · brinde com DrinkBall]',
+
+      // ---------- Caminhos comerciais ----------
+      'paths.brand.title': 'Sou uma marca ou fabricante',
+      'paths.brand.text': 'Busco um parceiro comercial para posicionar minha marca de alimentos ou bebidas no Chile.',
+      'paths.brand.cta': 'Veja como trabalhamos',
+      'paths.client.title': 'Sou cliente',
+      'paths.client.text': 'Quero comprar para meu supermercado, mercearia, loja de conveniência ou negócio HORECA.',
+      'paths.client.cta': 'Quero comprar',
+
+      // ---------- Indicadores ----------
+      'stats.years.lbl': 'anos no setor de bens de consumo',
+      'stats.countries.lbl': 'países',
+      'stats.brands.lbl': 'marcas no portfólio',
+      'stats.sku.lbl': 'SKUs em grandes redes',
+      'stats.pv.lbl': 'pontos de venda',
+
+      // ---------- Marcas e parceiros ----------
+      'allies.title': 'Trabalhamos com',
+      'brands.title': 'Nossas marcas',
+      'brands.note': 'Logotipos em branco sobre fundo uniforme (solicitar material à Comary e aos demais fabricantes).',
+      'brands.drinkball.name': 'DrinkBall',
+      'brands.drinkball.desc': 'Coquetéis prontos para beber · RTD',
+      'brands.pinkmoon.name': 'Pink Moon',
+      'brands.pinkmoon.desc': 'Frisante · Experiência e estilo',
+
+      // ---------- Destaque ----------
+      'featured.label': 'Lançamento',
+      'featured.title': 'DrinkBall e Pink Moon chegam ao Chile',
+      'featured.text': 'Na Comercial Amerika, temos orgulho de anunciar nossa parceria estratégica com a Comary, empresa brasileira especializada na exportação de bebidas tropicais, que busca expandir sua presença e levar seus produtos ao mercado chileno. Essa colaboração representa uma nova oportunidade de conectar mercados, apresentar novos sabores ao Chile e fortalecer os laços comerciais entre os dois países. Comercial Amerika e Comary, crescendo juntas e criando novas oportunidades!',
+      'featured.cta': 'Conheça DrinkBall',
+      'featured.image': '[FOTO DE OCASIÃO DE CONSUMO: terraço à beira-mar, pessoas adultas (campanhas: apenas maiores de 25 anos)]',
+
+      // ---------- Como impulsionamos sua marca ----------
+      'how.title': 'Impulsionamos marcas. Criamos oportunidades. Geramos crescimento.',
+      'how.item1.title': 'Desenvolvimento e posicionamento',
+      'how.item1.text': 'Fortalecemos a proposta de cada marca, identificando seu potencial e construindo uma estratégia para se destacar e conectar-se com novos consumidores.',
+      'how.item2.title': 'Expansão e oportunidades comerciais',
+      'how.item2.text': 'Conectamos marcas a novos mercados, canais e clientes, desenvolvendo oportunidades que impulsionam seu crescimento e sua presença comercial.',
+      'how.item3.title': 'Visibilidade e conexão com o consumidor',
+      'how.item3.text': 'Fortalecemos a presença de cada marca por meio de estratégias de exposição, ativações e ações que geram reconhecimento e preferência.',
+      'how.item4.title': 'Parceiros estratégicos de crescimento',
+      'how.item4.text': 'Trabalhamos junto a cada marca com compromisso, proximidade e uma gestão orientada à construção de relações sólidas e resultados sustentáveis.',
+
+      // ---------- Chamadas para ação ----------
+      'cta.title': 'Tem uma marca com potencial? Vamos conversar.',
+      'cta.button': 'Agende uma reunião',
+
+            // ---------- Nossas marcas ----------
+      'bp.h1': 'Marcas que fazemos crescer',
+      'bp.intro': 'Cada marca de nosso portfólio conta com um plano próprio: posicionamento, canais, preços e execução no ponto de venda. Conheça as marcas que representamos no Chile.',
+      'bp.filter.all': 'Todas',
+      'bp.filter.alcohol': 'Bebidas alcoólicas',
+      'bp.filter.noalcohol': 'Bebidas não alcoólicas',
+      'bp.filter.alimentos': 'Alimentos e produtos para pets',
+      'bp.card.drinkball': 'Coquetéis prontos para beber · Comary, Brasil · "Inovação e atitude"',
+      'bp.card.pinkmoon': 'Frisante · Comary, Brasil · "Experiência e estilo"',
+      'representa.title': 'Quer que sua marca seja a próxima?',
+      'representa.text': 'Buscamos marcas de alimentos e bebidas com qualidade comprovada e potencial de crescimento. Oferecemos conhecimento de mercado, rede comercial e capacidade de execução.',
+
+            // ---------- Quem somos ----------
+      'about.label': 'Quem somos',
+      'about.h1': 'Somos a empresa que transforma marcas com potencial em marcas que crescem',
+      'about.image': '[FOTO / VÍDEO INSTITUCIONAL]',
+      'about.history.title': 'Nossa história',
+      'about.history.p1': '<strong>Comercial Amerika SpA</strong> é uma empresa chilena que desenvolve, posiciona e distribui marcas de alimentos e bebidas, levando-as da origem até os consumidores do Chile e da Região Andina.',
+      'about.history.p2': 'Há mais de 30 anos lideramos equipes comerciais em multinacionais de bens de consumo, no Chile e no exterior. Hoje colocamos essa experiência a serviço de fabricantes que não buscam apenas um distribuidor: buscam um parceiro que desenvolva, posicione e faça sua marca crescer.',
+      'about.dedicated.title': 'Como impulsionamos sua marca',
+      'about.dedicated.sub': 'Cada etapa faz a diferença. Gerenciamos todo o percurso, da origem à gôndola, para que sua marca vá mais longe.',
+      'about.mission.eyebrow': 'Propósito',
+      'about.vision.eyebrow': 'Aspiração',
+
+      'about.ded1.title': 'Importação',
+      'about.ded1.text': 'Trabalhamos diretamente com fabricantes de tradição — como Comary (Brasil, 1952) e Vieira (Portugal, 1943) — e gerenciamos cada detalhe do comércio exterior e dos processos aduaneiros.',
+
+      'about.ded2.title': 'Registros e conformidade',
+      'about.ded2.text': 'Facilitamos o processo regulatório: registros junto ao SAG, à SEREMI de Saúde, à alfândega e às autoridades municipais, com rotulagem e selos adequados desde a origem.',
+
+      'about.ded3.title': 'Posicionamento e estratégia comercial',
+      'about.ded3.text': 'Construímos o posicionamento de sua marca e uma estratégia comercial personalizada: preços por canal, mix de produtos e planos promocionais que geram vendas.',
+
+      'about.ded4.title': 'Distribuição',
+      'about.ded4.text': 'Levamos seu produto a supermercados, lojas de conveniência, canal tradicional, atacadistas, HORECA e lojas especializadas, com logística própria a partir de Colina.',
+
+      'about.ded5.title': 'Execução no ponto de venda',
+      'about.ded5.text': 'Ativamos a marca onde a decisão de compra acontece: lançamentos, degustações, exposições e trade marketing para gerar giro e recompra.',
+
+      'about.mission': 'Missão',
+      'about.mission.text': 'Impulsionamos marcas de alimentos e bebidas para que alcancem seu máximo potencial. Combinamos estratégia comercial, execução em campo e relacionamento próximo para conectar produtos de qualidade aos consumidores que os procuram, gerando valor para nossos clientes, parceiros e equipes.',
+
+      'about.vision': 'Visão',
+      'about.vision.text': 'Ser referência no desenvolvimento de marcas no Chile e na região, reconhecida por transformar marcas com potencial em negócios sólidos e pela qualidade dos relacionamentos que construímos com fabricantes, clientes e consumidores.',
+
+      'about.why.title': 'Por que Amerika',
+      'about.why.text': 'Nossa diferença não está no <em>que</em> vendemos, mas em <em>como</em> fazemos uma marca crescer. Combinamos inteligência de mercado, agilidade para identificar tendências e uma relação de consultoria — não apenas de vendas — com as marcas e os clientes com os quais trabalhamos.',
+      'about.why1': 'Inteligência de mercado',
+      'about.why2': 'Agilidade (time to market)',
+      'about.why3': 'Consultoria, não apenas vendas',
+      'about.why4': 'Relacionamentos de longo prazo',
+
+      'about.r1.lbl': 'crescimento nas principais linhas em relação ao ano anterior',
+      'about.r2.lbl': 'SKUs incorporados em grandes redes',
+      'about.r3.lbl': 'novos SKUs desenvolvidos',
+
+      // ---------- Parceiros ----------
+      'about.ally.title': 'Parceiros',
+      'about.ally.intro': 'Fabricantes de tradição que confiam em nós para desenvolver e fazer suas marcas crescerem no Chile.',
+      'about.ally.comary': 'Brasil · Desde 1952',
+      'about.ally.comary.name': 'Comary',
+      'about.ally.vieira': 'Portugal · Desde 1943',
+      'about.ally.vieira.name': 'Vieira',
+
+      'about.ally.eyebrow': 'Nossa rede de colaboração',
+      'about.ally.comary.description': 'Empresa brasileira de bebidas com mais de sete décadas de trajetória. Conta com um portfólio multicategoria e marcas reconhecidas, combinando experiência industrial, inovação e conhecimento de mercado para alcançar diferentes consumidores e ocasiões de consumo.',
+      'about.ally.vieira.description': 'Empresa portuguesa com longa tradição na indústria alimentícia. Especializada na produção de biscoitos, amêndoas e caramelos, combina tradição, qualidade e inovação para desenvolver produtos que chegam a diferentes mercados internacionais.',
+      'about.ally.visit': 'Conheça a empresa',
+      'about.ally.closing': 'Acreditamos em relacionamentos que geram valor a longo prazo: conectamos experiência internacional a oportunidades reais de crescimento no mercado chileno.',
+
+      // ---------- Nossa equipe ----------
+      'about.team.title': 'Nossa equipe',
+      'about.team.text': 'Uma equipe que já gerenciou marcas e canais em multinacionais de bens de consumo, agora a serviço do crescimento de sua marca.',
+      'about.team.cta': 'Conheça a equipe',
+      'about.team.modal.title': 'Equipe executiva',
+
+      'role.commercial': 'Gerente Comercial',
+      'role.ceo': 'Diretor-Geral',
+      'role.community': 'Community Manager',
+      'role.supply': 'Responsável pelo Abastecimento',
+
+      'eq.eyebrow': 'COMERCIAL AMERIKA',
+      'eq.h1': 'As pessoas que impulsionam suas marcas',
+      'eq.intro': 'Uma equipe comprometida com o desenvolvimento, posicionamento e crescimento de marcas no mercado chileno.',
+      'eq.team.label': 'NOSSA EQUIPE',
+      'eq.team.title': 'Equipe executiva',
+      'eq.team.text': 'Experiência, visão comercial e compromisso a serviço de cada marca.',
+      'eq.back': 'Voltar para Quem somos',
+            // ---------- Route to market ----------
+      'route.h1': 'Sua marca, da origem à gôndola',
+      'route.intro': 'Impulsionamos sua marca em cada etapa do caminho até o mercado: importação, conformidade regulatória, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro, focado no crescimento de sua marca.',
+
+      'route.channels.title': 'Canais que atendemos',
+
+      'route.ch1.title': 'Supermercados',
+      'route.ch1.text': 'Atendemos supermercados nacionais e regionais do país, garantindo exposição, disponibilidade e uma execução impecável em cada loja.',
+
+      'route.ch2.title': 'Lojas de conveniência',
+      'route.ch2.text': 'Pontos de compra rápida com alto giro diário. O canal ideal para bebidas RTD, snacks e produtos de consumo imediato.',
+
+      'route.ch3.title': 'Canal tradicional e atacadistas',
+      'route.ch3.text': 'Mercearias de bairro, lojas de bebidas e atacadistas. Cobertura capilar para que sua marca esteja presente em cada município.',
+
+      'route.ch4.title': 'HORECA',
+      'route.ch4.text': 'Hotéis, restaurantes, bares e cafeterias. Ocasiões de consumo que constroem valor de marca e fidelidade.',
+
+      'route.ch5.title': 'Lojas especializadas',
+      'route.ch5.text': 'Estabelecimentos gourmet, lojas de nicho e de produtos saudáveis. Um espaço direto para conectar-se com consumidores premium e exigentes.',
+
+      'route.ch6.title': 'E-commerce',
+      'route.ch6.text': 'Plataformas digitais, marketplaces e aplicativos de entrega rápida para chegar diretamente ao consumidor final.',
+
+      // ---------- Cobertura e logística ----------
+      'route.coverage.title': 'Cobertura regional e logística',
+      'route.coverage.p1': 'Operamos a partir de nosso centro de armazenamento e distribuição em <strong>Colina, Região Metropolitana</strong>. De lá, coordenamos a importação e a distribuição no <strong>Chile, com expansão planejada para o Peru e a Argentina</strong>.',
+      'route.coverage.p2': '[A completar: redes e canais atualmente atendidos por país e próximas etapas.]',
+      'route.coverage.image': '[MAPA DO CHILE, PERU E ARGENTINA: cobertura atual e projetada]',
+
+      'route.map.title': 'Chile · expansão planejada para Peru e Argentina',
+      'route.map.sub': 'Centro Operacional Principal: Colina, Região Metropolitana',
+
+      // ---------- Serviços ----------
+      'route.services.title': 'Serviços que agregam valor',
+      'route.srv1.title': 'Marketing e trade marketing',
+      'route.srv1.text': 'Lançamentos, degustações, ativações e presença em feiras para tornar sua marca conhecida.',
+
+      // ---------- Tendências ----------
+      'route.trend2.title': 'Saúde e bem-estar',
+      'route.trend2.text': 'Os consumidores buscam produtos saudáveis, com rótulos claros e decisões de compra informadas.',
+
+      'route.trend3.title': 'Custo-benefício',
+      'route.trend3.text': 'A relação entre preço e qualidade continua sendo decisiva, tanto no canal moderno quanto no tradicional.',
+
+      'route.cta.title': 'Sua marca está pronta para crescer no Chile?',
+            'route.srv2.title': 'Consultoria regulatória',
+      'route.srv2.text': 'Resolvemos a rotulagem e os registros exigidos no Chile desde o país de origem, sem atrasar sua entrada no mercado.',
+
+      'route.srv3.title': 'Relatórios de vendas e giro',
+      'route.srv3.text': 'Relatórios periódicos de vendas e giro para tomar decisões com base em dados, não em intuição.',
+
+      // ---------- Etapas comerciais ----------
+      'route.steps.title': 'Como trabalhamos com sua marca',
+
+      'route.step1.title': 'Avaliação da marca e do mercado',
+      'route.step1.text': 'Analisamos o potencial de seu produto, a concorrência local e as oportunidades reais em cada canal antes de dar o primeiro passo.',
+
+      'route.step2.title': 'Registros e conformidade regulatória',
+      'route.step2.text': 'Gerenciamos registros, autorizações e requisitos regulatórios para comercializar seu produto no Chile, incluindo rotulagem e selos locais adaptados desde a origem.',
+
+      'route.step3.title': 'Estratégia comercial e preços por canal',
+      'route.step3.text': 'Definimos a estrutura de preços, o mix ideal de produtos e um plano promocional personalizado para cada cliente.',
+
+      'route.step4.title': 'Entrada nas redes varejistas e distribuição eficiente',
+      'route.step4.text': 'Negociamos a entrada no varejo e garantimos a distribuição contínua a partir de nosso centro logístico em Colina.',
+
+      'route.step5.title': 'Execução no ponto de venda e marketing',
+      'route.step5.text': 'Ativações, lançamentos, degustações e trade marketing para impulsionar o giro e a recompra.',
+
+      'route.model.title': 'Modelo de acordo transparente:',
+      'route.model.text': ' As condições comerciais (margens, prazos e compromissos de serviço) são discutidas em reunião com cada marca.',
+
+      'route.trends.title': 'O que observamos no mercado',
+      'route.trends.subtitle': 'Analisamos o mercado e adaptamos a estratégia de sua marca ao que o consumidor realmente procura.',
+
+      'route.trend1.title': 'Conveniência',
+      'route.trend1.text': 'Mais alimentos preparados, compras online e entregas em domicílio: a conveniência é a prioridade.',
+
+            // ---------- Fale conosco ----------
+      'contact.h1': 'Vamos conversar',
+      'contact.subtitle': 'Escolha a opção que melhor descreve seu perfil no formulário e entraremos em contato em menos de 24 horas úteis.',
+
+      'contact.email.lbl': 'E-mail comercial',
+      'contact.email.val': 'contacto@comercialamerika.cl',
+
+      'contact.phone.lbl': 'Telefone / WhatsApp',
+      'contact.phone.val': '+56 9 5610 0329',
+
+      'contact.hours': 'Horário de atendimento: segunda a sexta-feira, das 09h às 18h',
+
+      'contact.office.lbl': 'Centro de distribuição e escritório',
+      'contact.office.val': 'Colina, Região Metropolitana · Chile',
+      'contact.office.note': 'Somente distribuição e expedição (sem atendimento ao público)',
+      'contact.map': '[MAPA: centro de distribuição em Colina, Região Metropolitana]',
+
+      // ---------- Perfil do cliente ----------
+      'contact.form.perfil': 'Sou…',
+      'contact.perfil1': 'Marca ou fabricante',
+      'contact.perfil2': 'Cliente: supermercado, mercearia, HORECA',
+      'contact.perfil3': 'Prestador de serviços',
+      'contact.perfil4': 'Candidato (trabalhe conosco)',
+
+      // ---------- Países ----------
+      'contact.pais1': 'Chile',
+      'contact.pais2': 'Peru',
+      'contact.pais3': 'Argentina',
+      'contact.pais4': 'Outro',
+
+      // ---------- Campos do formulário ----------
+      'contact.form.name': 'Nome',
+      'contact.ph.name': 'Seu nome',
+
+      'contact.form.company': 'Empresa',
+      'contact.ph.company': 'Nome de sua empresa',
+
+      'contact.form.cargo': 'Cargo',
+      'contact.ph.cargo': 'Ex.: Gerente de compras',
+
+      'contact.form.country': 'País',
+
+      'contact.form.email': 'E-mail',
+      'contact.ph.email': 'email@empresa.com',
+
+      'contact.form.phone': 'Telefone',
+      'contact.ph.phone': '+56 9 ...',
+
+      'contact.form.message': 'Mensagem',
+      'contact.ph.message': 'Conte-nos o que você procura: distribuir uma marca (fabricantes) ou comprar nossos produtos (clientes)',
+
+      // ---------- Privacidade e envio ----------
+      'contact.form.privacy': 'Aceito o tratamento de meus dados de acordo com a <a href="#" data-consent-open>política de privacidade</a> (Leis chilenas 19.628 e 21.719).',
+
+      'contact.form.submit': 'Enviar mensagem',
+
+      'contact.alert.success': 'Mensagem enviada! Entraremos em contato em menos de 24 horas úteis.',
+      'contact.alert.error': 'Ocorreu um problema ao enviar a mensagem. Verifique seus dados e tente novamente.',
+
+            // ---------- Verificação de idade ----------
+      'age.title': 'Conteúdo destinado a maiores de 18 anos',
+
+      'age.text': 'Esta página apresenta bebidas alcoólicas. Sua venda é proibida para menores de 18 anos (Lei chilena 21.363).',
+
+      'age.yes': 'Sim, tenho 18 anos ou mais',
+      'age.no': 'Não, sair',
+
+      'age.badge': '⚠ Bebida alcoólica · Exclusivo para maiores de 18 anos',
+
+      'age.restricted.title': 'Desculpe, você não pode acessar',
+      'age.restricted.badge': '⛔ Acesso restrito',
+
+      'age.restricted.text': 'De acordo com a Lei chilena 21.363, você deve ter 18 anos ou mais para visualizar conteúdos relacionados a bebidas alcoólicas.',
+
+      'age.retry': 'Verificar idade novamente',
+            // ---------- Cookies ----------
+      'footer.cookies': 'Política de cookies',
+
+      'cookies.text': 'Utilizamos cookies de medição (Google Analytics) para entender como o site é utilizado e aprimorá-lo. Você pode aceitar ou recusar; mais detalhes na <a href="privacidad.html">política de privacidade</a>.',
+
+      'cookies.accept': 'Aceitar',
+      'cookies.reject': 'Recusar',
+
+            // ---------- DrinkBall ----------
+      'db.tagline': 'Gelou, abriu, curtiu: uma nova categoria de consumo',
+      'db.cta': 'Quero vender no meu negócio',
+      'db.hero.photo': '[HERO "GELOU, ABRIU, CURTIU": lata saindo de um balde com gelo, fundo de praia desfocado]',
+      'db.history': 'DrinkBall é a linha de coquetéis prontos para beber (RTD) da <strong>Comary</strong>, fabricante brasileira de bebidas desde 1952 (mais de 70 anos de história). A Comercial Amerika importa e distribui a marca com exclusividade no Chile, levando inovação, alto giro e uma proposta de valor aos supermercados, lojas de conveniência e ao canal tradicional.',
+
+      'db.portfolio.title': '10 sabores prontos para curtir',
+      'db.portfolio.note': 'Sabores conhecidos da linha DrinkBall (formatos a confirmar com a Comary).',
+
+      // ---------- Sabores ----------
+      'db.f1.name': 'Piña Bolada',
+      'db.f1.desc': 'Abacaxi e coco · Tropical',
+
+      'db.f2.name': 'Mate Limao Spritz',
+      'db.f2.desc': 'Folhas de mate e limão · Clássicos',
+
+      'db.f3.name': 'Torta de Limao',
+      'db.f3.desc': 'Creme chantilly e limão · Tropical',
+
+      'db.f4.name': 'Caipiríssima',
+      'db.f4.desc': 'Limão e hortelã · O clássico brasileiro pronto para servir.',
+
+      'db.f5.name': 'Summer Blue',
+      'db.f5.desc': 'Maracujá e hortelã · Frescor herbal com clima de praia.',
+
+      'db.f6.name': 'Tropical Sunset',
+      'db.f6.desc': 'Gengibre e limão · Inspirado no icônico Moscow Mule.',
+
+      'db.f7.name': 'Banana Split',
+      'db.f7.desc': 'Banana e creme · Textura aveludada e indulgente.',
+
+      'db.f8.name': 'Milkshake Chocolate',
+      'db.f8.desc': 'Chocolate cremoso · Cacau intenso com notas lácteas.',
+
+      'db.f9.name': 'Milkshake Morango',
+      'db.f9.desc': 'Morango cremoso · Doçura equilibrada e corpo suave.',
+
+      'db.f10.name': 'Doce de Leite',
+      'db.f10.desc': 'Doce de leite · O favorito latino-americano transformado em um coquetel cremoso.',
+
+      // ---------- Imagens ----------
+      'db.f.ph1': '[PACKSHOT: lata Caipiríssima]',
+      'db.f.ph2': '[PACKSHOT: lata Mate Limao Spritz]',
+      'db.f.ph3': '[PACKSHOT: lata Piña Bolada]',
+      'db.f.ph4': '[PACKSHOT: lata Banana Split]',
+      'db.f.ph5': '[PACKSHOT: lata Doce de Leite]',
+
+      // ---------- Categorias e filtros ----------
+      'db.port.label': 'Portfólio Oficial Comary',
+
+      'db.cat.classic': 'Clássico',
+      'db.cat.tropical': 'Tropical',
+      'db.cat.creamy': 'Cremoso',
+
+      'db.filter.all': 'Todos (10)',
+      'db.filter.tropical': 'Clássicos e Tropicais (6)',
+      'db.filter.creamy': 'Cremosos e Milkshakes (4)',
+
+      // ---------- Ocasiões de consumo ----------
+      'db.occasion.title': 'Ocasiões de consumo',
+      'db.occasion.note': 'Festas, praia, festivais e encontros. Onde e quando quiser, basta abrir e relaxar.',
+
+      'db.occ.label': 'Experiência e Ponto de Venda',
+
+      'db.occ1.title': 'Terraço e Verão Chileno',
+      'db.occ1.text': 'Pôr do sol, cooler com gelo e garrafas de 300 ml prontas para abrir e compartilhar, sem necessidade de preparo.',
+      'db.occ1.ph': '[FOTO: consumo em terraço à beira-mar]',
+
+      'db.occ2.title': 'Servido no Copo / Coquetelaria Autêntica',
+      'db.occ2.text': 'Receitas equilibradas com teor alcoólico de 10% a 14%, ideais para servir com gelo e decoração.',
+      'db.occ2.ph': '[FOTO: servido em copo com gelo e decoração]',
+
+      'db.occ3.title': 'Canal HORECA e Varejo',
+      'db.occ3.text': 'Alto impacto visual nas gôndolas de supermercados, lojas de conveniência, lojas de bebidas e no canal tradicional.',
+      'db.occ3.ph': '[FOTO: lata na gôndola ou cooler de conveniência]',
+
+      // ---------- Inovação e experiência ----------
+      'db.ed.badge': 'P&D · Inovação e Experiência',
+      'db.ed.title': 'Gelou, abriu, curtiu: uma nova categoria de consumo',
+
+      'db.ed.text': 'Com um formato redondo patenteado e alto impacto visual, DrinkBall destaca-se pela praticidade, conveniência e variedade de sabores. Seu catálogo inclui opções clássicas, tropicais e cremosas, com bebidas mais refrescantes, sabores mais doces e combinações pensadas para diferentes paladares. Uma proposta simples e descomplicada para quem busca bebidas prontas para beber, saborosas e acessíveis.',
+
+      'db.ed.s1': 'Formato individual',
+      'db.ed.s2': 'Teor alcoólico (ABV)',
+      'db.ed.s3': 'Tropicais e Cremosos',
+      'db.ed.flavors': '10 Sabores',
+
+      // ---------- Informações comerciais ----------
+      'db.label': 'Coquetéis Prontos para Beber (RTD) · Comary',
+      'db.signature': 'Uma marca Comary · Comercializada no Chile pela Comercial Amerika',
+      'db.caption': 'DRINKBALL · READY TO DRINK',
+
+      'db.abv': '⚠ Teor alcoólico: 10% - 14% Vol.',
+      'db.format': 'Formato oficial: 300 ml · Exclusividade no Chile: Comercial Amerika',
+
+      'db.explore': 'Conheça os 10 sabores',
+      'db.cta2.title': 'Quer vender DrinkBall em seu negócio?',
+      'db.toast': 'Redirecionando para o formulário de contato da Comercial Amerika...',
+
+            // ---------- Pink Moon ----------
+      'pm.label': 'Vinhos Frisantes & Lifestyle · Comary',
+
+      'pm.tagline': '"Leve, refrescante e feito para celebrar." Uma proposta pensada para transformar encontros cotidianos em momentos especiais, com uma personalidade fresca e cheia de estilo.',
+
+      'pm.abv': '⚠ Teor alcoólico: 6% Vol.',
+      'pm.exclusive': 'Exclusividade no Chile: Comercial Amerika',
+
+      'pm.signature': 'Uma marca Comary · Distribuída no Chile pela Comercial Amerika',
+      'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
+
+      // ---------- Apresentação ----------
+      'pm.promo.badge': 'Comary Brasil • Desde 1952',
+      'pm.promo.title': 'Mais cor, brilho e atitude em cada brinde',
+
+      'pm.promo.text': 'Com um perfil versátil e agradável, Pink Moon combina leveza, frescor e personalidade em uma proposta criada para compartilhar bons momentos. Uma marca que traduz o estilo de vida jovem, social e espontâneo de quem celebra a vida com mais cor, brilho e atitude. Com teor alcoólico suave, sabor equilibrado e um perfil descomplicado, Pink Moon oferece uma experiência agradável, versátil e refrescante. Seus sabores combinam leveza e personalidade, tornando o produto ideal para quem busca uma bebida prática, saborosa e perfeita para compartilhar bons momentos.',
+
+      'pm.history': 'Com um perfil versátil e agradável, <strong>Pink Moon</strong> combina leveza, frescor e personalidade em uma proposta criada para compartilhar bons momentos. Uma marca que traduz o estilo de vida jovem, social e espontâneo de quem celebra a vida com mais cor, brilho e atitude. Produzida pela <strong>Comary</strong> (Brasil, desde 1952) e desenvolvida com exclusividade no Chile pela <strong>Comercial Amerika</strong>.',
+
+      // ---------- Portfólio ----------
+      'pm.portfolio.title': 'Portfólio Oficial Pink Moon',
+      'pm.portfolio.note': 'Variedade de perfis refrescantes adaptados a cada ocasião e canal de distribuição.',
+
+      // ---------- Rosé ----------
+      'pm.p1.formats': '750ml • Lata 310ml • 275ml',
+      'pm.p1.name': 'Rosé',
+      'pm.p1.desc': 'O clássico da marca. Coloração rosada delicada, borbulhas suaves e notas de frutas vermelhas e flores. Disponível em garrafa de 750ml, lata de 310ml e 275ml.',
+
+      // ---------- Pêssego ----------
+      'pm.p2.formats': '750ml • Lata 310ml',
+      'pm.p2.name': 'Pêssego',
+      'pm.p2.desc': 'Toque fresco de pêssego com a vivacidade de um frisante suave. Ideal para servir bem gelado em tardes no terraço. Disponível em 750ml e lata de 310ml.',
+
+      // ---------- Blanc ----------
+      'pm.p3.formats': '750ml • 275ml',
+      'pm.p3.name': 'Branco (Blanc)',
+      'pm.p3.desc': 'Perfil limpo, equilibrado e muito refrescante. Notas cítricas e tropicais sutis. Disponível em 750ml e 275ml.',
+
+      // ---------- Zero Álcool e Red Draft ----------
+      'pm.p4.formats': '0,0% Álcool • Red Draft',
+      'pm.p4.name': 'Zero Álcool & Red Draft',
+      'pm.p4.desc': 'Opções sem álcool e coquetelaria leve para incluir todos os seus convidados na celebração, sem perder o estilo Pink Moon.',
+
+      // ---------- Ocasiões de consumo ----------
+      'pm.occasion.title': 'Do cotidiano às grandes celebrações',
+      'pm.occasion.note': 'Cobertura completa de categorias e momentos de consumo com uma experiência descomplicada.',
+
+      'pm.occ1.title': 'Festas e Encontros',
+      'pm.occ1.text': 'O formato ideal em lata ou garrafa para compartilhar com amigos, com um sabor equilibrado que agrada a todos os paladares.',
+
+      'pm.occ2.title': 'Terraço / After Office',
+      'pm.occ2.text': 'A luz acolhedora do pôr do sol, boa música e o frescor de um frisante servido sempre bem gelado.',
+
+      'pm.occ3.title': 'Canal HORECA e Varejo',
+      'pm.occ3.text': 'Disponível em supermercados, lojas de conveniência, lojas de bebidas e no canal tradicional chileno por meio da Comercial Amerika.',
+
+      'pm.cta2.title': 'Quer comercializar Pink Moon em seu negócio?',
+
+            // ---------- Manifesto ----------
+      'manifesto.text': 'Somos uma empresa especializada em impulsionar marcas. Combinamos mais de 30 anos de experiência comercial com a agilidade de uma operação moderna para posicionar seus produtos no mercado, ampliar sua distribuição e gerar crescimento sustentável.',
+
+      'close.title': 'Tem uma marca com potencial? Vamos fazê-la crescer juntos.',
+      'close.text': 'Conte-nos sobre seu produto e mostraremos como levá-lo às gôndolas do Chile.',
+
+      // ---------- Missão e visão ----------
+      'about.mission.short': 'Impulsionamos marcas de qualidade para que cresçam, se posicionem e alcancem mais consumidores.',
+
+      'about.vision.short': 'Ser referência no desenvolvimento de marcas no Chile e na região.',
+
+      // ---------- Nossos valores ----------
+      'about.values.title': 'Nossos valores',
+
+      'about.v1.title': 'Excelência',
+      'about.v1.text': 'Fazemos as coisas bem, com método, indicadores e altos padrões de qualidade.',
+
+      'about.v2.title': 'Proximidade',
+      'about.v2.text': 'Conhecemos as pessoas por trás de cada marca e cuidamos dela como se fosse nossa.',
+
+      'about.v3.title': 'Agilidade',
+      'about.v3.text': 'Tomamos decisões rapidamente e executamos sem burocracia.',
+
+      'about.v4.title': 'Transparência',
+      'about.v4.text': 'Acordos claros, informações abertas e relatórios de fácil compreensão.',
+
+      'about.v5.title': 'Resultados',
+      'about.v5.text': 'Medimos nosso sucesso pelo crescimento real das marcas que impulsionamos.',
+
+            // ---------- Política de privacidade ----------
+      'page.privacy.title': 'Política de Privacidade | Comercial Amerika SpA',
+
+      'page.privacy.desc': 'Como a Comercial Amerika SpA trata seus dados pessoais: finalidade, consentimento, direitos ARCO e conservação, de acordo com as leis chilenas 19.628 e 21.719.',
+
+      'privacy.label': 'Legal',
+      'privacy.h1': 'Política de privacidade',
+
+      'privacy.s1.title': 'Responsável pelo tratamento',
+      'privacy.s1.text': '<strong>Comercial Amerika SpA</strong>, com sede e centro de distribuição em Colina, Região Metropolitana, Chile, é responsável pelo tratamento dos dados pessoais do usuário. E-mail de contato: contacto@comercialamerika.cl.',
+
+      'privacy.s2.title': 'Dados tratados',
+      'privacy.s2.text': 'Os dados que você fornece voluntariamente no formulário de contato: nome, empresa, cargo, e-mail, telefone, país, tipo de perfil e conteúdo de sua mensagem. Não solicitamos dados sensíveis (saúde, origem étnica, crenças etc.). Não coletamos conscientemente dados de pessoas menores de 18 anos.',
+
+      'privacy.s3.title': 'Finalidade e base legal',
+      'privacy.s3.text': 'Utilizamos seus dados exclusivamente para responder à sua consulta, agendar uma reunião ou enviar cotações relacionadas à importação e distribuição de alimentos e bebidas. A base legal é seu <strong>consentimento expresso e informado</strong>, concedido ao marcar a caixa de aceitação do formulário. Não utilizamos seus dados para decisões automatizadas nem para a criação de perfis comportamentais.',
+
+      'privacy.s4.title': 'Prazo de conservação',
+      'privacy.s4.text': 'Os dados pessoais serão conservados enquanto durar a relação comercial ou durante os anos necessários para cumprir as obrigações legais. Os dados serão eliminados quando deixarem de ser necessários para a finalidade para a qual foram coletados.',
+
+      'privacy.s5.title': 'Terceiros e transferência internacional',
+      'privacy.s5.text': 'Seus dados poderão ser compartilhados com nossos fabricantes parceiros quando sua consulta estiver relacionada à distribuição de uma marca no Chile (por exemplo, Comary no Brasil ou Vieira em Portugal). Essas comunicações são limitadas ao mínimo necessário e realizadas com seu consentimento. Não vendemos nem cedemos seus dados a terceiros para fins publicitários.',
+
+      'privacy.s6.title': 'Direitos ARCO',
+      'privacy.s6.text': 'Você pode solicitar a qualquer momento: (a) acesso aos seus dados; (b) retificação ou alteração; (c) cancelamento ou eliminação; e (d) oposição ao tratamento. Para exercer seus direitos, escreva para contacto@comercialamerika.cl com o assunto "Protección de datos"; a resposta será enviada em até 10 dias úteis. Você também pode solicitar, conforme a Lei chilena 21.719, informações sobre o alcance e as características do tratamento de seus dados.',
+
+      'privacy.s7.title': 'Segurança e registro de consentimento',
+      'privacy.s7.text': 'O site utiliza uma conexão criptografada (HTTPS), e o acesso aos dados é restrito à equipe comercial da empresa. Cada envio do formulário registra a data, a hora, a versão do texto de consentimento aceito e a verificação da caixa de aceitação, em um registro interno de consentimentos destinado a garantir a rastreabilidade do cumprimento das Leis chilenas 19.628 e 21.719.',
+
+      'privacy.s8.title': 'Medição e cookies',
+      'privacy.s8.text': 'O site utiliza Google Analytics 4 e Google Tag Manager para medir, de forma agregada, as visitas e o uso de suas seções (por exemplo, envios de formulários e cliques no WhatsApp). Essas ferramentas podem instalar cookies em seu navegador; você pode desativá-los nas configurações do navegador sem perder a funcionalidade do site.',
+
+      'privacy.s9.title': 'Alterações na política',
+      'privacy.s9.text': 'Esta política poderá ser atualizada; qualquer alteração será publicada nesta mesma página, indicando a versão correspondente ao final do texto.',
+
+      'privacy.version': 'Versão 1.0 · Publicada em 27 de outubro de 2026 · Comercial Amerika SpA',
+
+            // ---------- Política de cookies ----------
+      'page.cookies.title': 'Política de Cookies | Comercial Amerika SpA',
+
+      'page.cookies.desc': 'Como a Comercial Amerika SpA utiliza cookies em seu site: cookies técnicos e de medição, gerenciamento pelo navegador e pelo aviso de cookies.',
+
+      'cookiep.label': 'Legal',
+      'cookiep.h1': 'Política de cookies',
+
+      'cookiep.s1.title': '1. O que são cookies',
+      'cookiep.s1.text': 'Cookies são pequenos arquivos de texto que os sites armazenam no dispositivo do usuário quando são visitados. São utilizados para lembrar preferências, melhorar a experiência de navegação e obter informações estatísticas sobre o uso do site.',
+
+      'cookiep.s2.title': '2. Tipos de cookies que utilizamos',
+      'cookiep.s2.text': '<strong>Cookies técnicos:</strong> necessários para o funcionamento básico do site e que não exigem o consentimento do usuário. <strong>Cookies de análise ou medição:</strong> permitem quantificar o número de usuários e realizar a medição e a análise estatística da utilização do site pelos usuários (Google Analytics 4 e Google Tag Manager).',
+
+      'cookiep.s3.title': '3. Gerenciamento de cookies',
+      'cookiep.s3.text': 'Ao acessar o site pela primeira vez, o aviso de cookies permite <strong>aceitar</strong> ou <strong>recusar</strong> os cookies de medição antes que sejam instalados. Você pode alterar sua decisão excluindo os dados do site em seu navegador ou configurando-o para recusar cookies; caso os desative, algumas funcionalidades poderão não estar disponíveis. Mais informações sobre o tratamento de seus dados na <a href="privacidad.html">política de privacidade</a>.',
+
+      'cookiep.s4.title': '4. Atualização da política',
+      'cookiep.s4.text': 'A Comercial Amerika SpA reserva-se o direito de modificar esta política de cookies para adaptá-la a novidades legislativas ou alterações em nossas práticas. Recomendamos revisar esta política periodicamente.',
+
+            // ---------- Política de cookies ----------
+      'page.cookies.title': 'Política de Cookies | Comercial Amerika SpA',
+
+      'page.cookies.desc': 'Como a Comercial Amerika SpA utiliza cookies em seu site: cookies técnicos e de medição, gerenciamento pelo navegador e pelo aviso de cookies.',
+
+      'cookiep.label': 'Legal',
+      'cookiep.h1': 'Política de cookies',
+
+      'cookiep.s1.title': '1. O que são cookies',
+      'cookiep.s1.text': 'Cookies são pequenos arquivos de texto que os sites armazenam no dispositivo do usuário quando são visitados. São utilizados para lembrar preferências, melhorar a experiência de navegação e obter informações estatísticas sobre o uso do site.',
+
+      'cookiep.s2.title': '2. Tipos de cookies que utilizamos',
+      'cookiep.s2.text': '<strong>Cookies técnicos:</strong> necessários para o funcionamento básico do site e que não exigem o consentimento do usuário. <strong>Cookies de análise ou medição:</strong> permitem quantificar o número de usuários e realizar a medição e a análise estatística da utilização do site pelos usuários (Google Analytics 4 e Google Tag Manager).',
+
+      'cookiep.s3.title': '3. Gerenciamento de cookies',
+      'cookiep.s3.text': 'Ao acessar o site pela primeira vez, o aviso de cookies permite <strong>aceitar</strong> ou <strong>recusar</strong> os cookies de medição antes que sejam instalados. Você pode alterar sua decisão excluindo os dados do site em seu navegador ou configurando-o para recusar cookies; caso os desative, algumas funcionalidades poderão não estar disponíveis. Mais informações sobre o tratamento de seus dados na <a href="privacidad.html">política de privacidade</a>.',
+
+      'cookiep.s4.title': '4. Atualização da política',
+      'cookiep.s4.text': 'A Comercial Amerika SpA reserva-se o direito de modificar esta política de cookies para adaptá-la a novidades legislativas ou alterações em nossas práticas. Recomendamos revisar esta política periodicamente.',
+            // ---------- Consentimento e proteção de dados ----------
+      'consent.link': 'Informações básicas sobre proteção de dados',
+      'consent.title': 'Informações básicas sobre proteção de dados',
+
+      'consent.intro': 'Saiba como tratamos e protegemos suas informações pessoais.',
+      'consent.footer': 'Suas informações pessoais merecem um tratamento responsável.',
+
+      'consent.r1.lbl': 'Responsável pelo Tratamento:',
+      'consent.r1.val': 'Comercial Amerika SpA, RUT 78.474.378-0, com sede em Colina, Região Metropolitana, Chile.',
+
+      'consent.r2.lbl': 'Finalidade Principal:',
+      'consent.r2.val': 'Gerenciar sua solicitação de contato, processar sua solicitação de compra ou distribuição e/ou responder às consultas enviadas por meio deste formulário.',
+
+      'consent.r3.lbl': 'Bases Legais:',
+      'consent.r3.val': 'Execução do contrato/serviço solicitado e seu consentimento explícito.',
+
+      'consent.r4.lbl': 'Prazo de Conservação:',
+      'consent.r4.val': 'Os dados serão conservados somente durante o tempo necessário para cumprir a finalidade descrita ou enquanto você não solicitar sua eliminação.',
+
+      'consent.r5.lbl': 'Destinatários:',
+      'consent.r5.val': 'Os dados não serão cedidos a terceiros, salvo por obrigação legal ou a fornecedores tecnológicos essenciais, sob rigoroso contrato de tratamento de dados.',
+
+      'consent.r6.lbl': 'Direitos (ARSOP):',
+      'consent.r6.val': 'Você tem o direito de acessar, retificar, eliminar, opor-se ao tratamento e solicitar a portabilidade de seus dados pessoais, bem como revogar este consentimento a qualquer momento. Você pode exercer esses direitos enviando um e-mail para contacto@comercialamerika.cl. Para mais detalhes, consulte nossa Política de Privacidade completa.',
+
+      'consent.accept': 'Aceitar e continuar',
+
+      'contact.form.comms': 'Autorizo o envio de comunicações comerciais, ofertas e novidades da Comercial Amerika SpA por meios eletrônicos (E-mail/WhatsApp). Opcional.',
+
+            // ---------- Quem somos: etapas interativas ----------
+      'ns.l1': '1. Importação',
+      'ns.l2': '2. Conformidade',
+      'ns.l3': '3. Estratégia',
+      'ns.l4': '4. Distribuição',
+      'ns.l5': '5. Ponto de Venda',
+
+      'ns.b1': 'ETAPA 01 DE 05',
+      'ns.b2': 'ETAPA 02 DE 05',
+      'ns.b3': 'ETAPA 03 DE 05',
+      'ns.b4': 'ETAPA 04 DE 05',
+      'ns.b5': 'ETAPA 05 DE 05',
+
+      'ns.t1': 'Importação',
+      'ns.t2': 'Registros e conformidade',
+      'ns.t3': 'Estratégia comercial',
+      'ns.t4': 'Distribuição',
+      'ns.t5': 'Execução no ponto de venda',
+
+      'ns.d1': 'Trabalhamos diretamente com fabricantes de tradição — como Comary (Brasil, 1952) e Vieira (Portugal, 1943) — e gerenciamos cada detalhe do comércio exterior e dos processos aduaneiros.',
+
+      'ns.d2': 'Facilitamos o processo regulatório: registros junto ao SAG, à SEREMI de Saúde, à alfândega e às autoridades municipais, com rotulagem e selos adequados desde a origem.',
+
+      'ns.d3': 'Construímos o posicionamento de sua marca e uma estratégia comercial personalizada: preços por canal, mix de produtos e planos promocionais que geram vendas.',
+
+      'ns.d4': 'Levamos seu produto a supermercados, lojas de conveniência, canal tradicional, atacadistas, HORECA e lojas especializadas, com logística própria a partir de Colina.',
+
+      'ns.d5': 'Ativamos a marca onde a decisão de compra acontece: lançamentos, degustações, exposições e trade marketing para gerar giro e recompra.',
+
+      // ---------- Destaques das etapas ----------
+      'ns.tt1': 'Comércio Exterior',
+      'ns.tt2': 'Regulamentação Local',
+      'ns.tt3': 'Posicionamento',
+      'ns.tt4': 'Logística Central',
+      'ns.tt5': 'Trade Marketing',
+
+      'ns.td1': 'Relacionamento direto com fornecedores no Brasil e em Portugal.',
+      'ns.td2': 'Conformidade regulatória e rotulagem desde a origem.',
+      'ns.td3': 'Marca, preço e estratégia por canal.',
+      'ns.td4': 'Expedição direta a partir do centro de distribuição em Colina.',
+      'ns.td5': 'Giro ativo e recompra na gôndola.',
+
+      // ---------- Botões de navegação ----------
+      'ns.prev': 'Anterior',
+      'ns.next': 'Próxima etapa →',
+      'ns.first': 'Voltar ao início',
+
+            // ---------- Galeria de marcas ----------
+      'bg.badge': 'Portfólio exclusivo no Chile',
+
+      'bg.view.label': 'Alterar visualização da galeria',
+      'bg.view.accordion': 'Acordeão',
+      'bg.view.grid': 'Mosaico',
+
+      'bg.filters.label': 'Filtrar por categoria',
+
+      'bg.open': 'Ver ficha completa',
+      'bg.open.sr': 'Ver ficha de',
+      'bg.details': 'Ver detalhes',
+      'bg.close': 'Fechar',
+
+      // ---------- Informações da marca ----------
+      'bg.modal.about': 'Sobre a marca',
+      'bg.modal.origin': 'Origem',
+      'bg.modal.maker': 'Fabricante',
+      'bg.modal.dist': 'Distribuição',
+      'bg.modal.dist.val': 'Exclusiva no Chile',
+      'bg.modal.flavors': 'Sabores',
+
+      'bg.modal.page': 'Ver página da marca',
+      'bg.modal.cta': 'Tem interesse em comercializar esta marca?',
+      'bg.modal.btn': 'Consultar sobre esta marca',
+
+      'bg.about.drinkball': 'Coquetéis prontos para curtir, diretamente do Brasil. Da Comary, fabricante com mais de 70 anos de história (1952).',
+
+      'bg.about.pinkmoon': 'Frisante da Comary, Brasil. Lema da marca: “Experiência e estilo”.',
+
+      'bg.country.br': 'Brasil',
+      'bg.country.es': 'Espanha',
+
+            // ---------- Route to market: etiquetas ----------
+      'route.lbl.multicanal': 'Estratégia Multicanal',
+      'route.lbl.infra': 'Infraestrutura',
+      'route.lbl.proceso': 'Processo Integrado',
+      'route.lbl.soporte': 'Suporte Contínuo',
+
+      'route.map.badge': 'Chile, com perspectiva de expansão para o Peru e a Argentina',
+
+      // ---------- Chamadas para ação ----------
+      'cta.brand': 'Impulsione sua marca',
+      'cta.buy': 'Quero comprar',
+      'cta.meeting': 'Agende uma reunião',
+
+      // ---------- Indicadores comerciais ----------
+      'stats.n1': '+30',
+      'stats.n1.lbl': 'anos de experiência no setor de bens de consumo',
+
+      'stats.n2': '6',
+      'stats.n2.lbl': 'canais de venda',
+
+      'stats.n3': '2',
+      'stats.n3.lbl': 'marcas no portfólio',
+
+      'stats.n4': 'Chile',
+      'stats.n4.lbl': 'com perspectiva de expansão para o Peru e a Argentina',
+
+      // ---------- Desenvolvimento de marcas ----------
+      'how.label': 'Como impulsionamos sua marca',
+
+      'manifesto.title': 'Sua marca. Nosso mercado. Resultados reais.',
+            // ---------- Galeria de marcas por país ----------
+      'gb.country.select': 'Selecionar país',
+      'gb.country.br': 'Brasil',
+      'gb.country.pt': 'Portugal',
+      'gb.country.pe': 'Peru',
+      'gb.country.ar': 'Argentina',
+
+      'gb.manufacturer': 'FABRICANTE',
+      'gb.manufacturer.partner': 'FABRICANTE / PARCEIRO',
+      'gb.manufacturer.link': 'Conheça o fabricante →',
+
+      'gb.comary.desc': 'Fabricante brasileiro com tradição no desenvolvimento de bebidas. A partir do Brasil, impulsionamos marcas com potencial para o mercado chileno.',
+
+      'gb.vieira.desc': 'Fabricante português com tradição desde 1943, integrante de nossa rede de parceiros internacionais.',
+
+      'gb.brands.title': 'Marcas que estamos impulsionando',
+
+      'gb.drinkball.desc': 'Coquetéis prontos para beber · Comary, Brasil',
+      'gb.pinkmoon.desc': 'Frisante · Comary, Brasil',
+
+      'gb.details': 'Ver detalhes →',
+
+      'gb.coming.label': 'EM BREVE',
+      'gb.coming.desc': 'Estamos explorando novas oportunidades e marcas para continuar conectando mercados.',
+            // ---------- Advertência sanitária ----------
+      'legal.warning.aria': 'Advertência sanitária',
+      'legal.warning.title': 'ADVERTÊNCIA',
+      'legal.warning.text': 'O CONSUMO NOCIVO DE ÁLCOOL PREJUDICA SUA SAÚDE.',
     }
   };
 
@@ -1180,7 +2026,8 @@
     if (ogLocale) {
       ogLocale.setAttribute(
         'content',
-        safeLang === 'en' ? 'en_US' : 'es_CL'
+        safeLang === 'pt' ? 'pt_BR' :
+          safeLang === 'en' ? 'en_US' : 'es_CL'
       );
     }
   }
