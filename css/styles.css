@@ -493,31 +493,36 @@ h3 { font-size: 1.25rem; }
   fill: currentColor;
 }
 
-/* ---------- AVISO DE COOKIES (tarjeta compacta) ---------- */
+
+/* ---------- AVISO DE COOKIES ---------- */
 .cb-card {
   position: fixed;
-  bottom: 1rem;
-  left: 1rem;
-  z-index: 1500; /* bajo el modal de edad (2000): nunca lo tapa */
-  max-width: 340px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1500;
+  width: 100%;
   background: var(--color-navy);
   color: #fff;
-  padding: 1rem 1.1rem;
-  border-radius: var(--radius);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 0.85rem 1.5rem;
+  box-shadow: 0 -5px 24px rgba(0, 0, 0, 0.18);
 }
 
 .cb-card-inner {
+  max-width: 1200px;
+  margin: 0 auto;
   display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
 }
 
 .cb-card p {
+  flex: 1;
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .cb-card a {
@@ -527,34 +532,61 @@ h3 { font-size: 1.25rem; }
 
 .cb-card-actions {
   display: flex;
-  gap: 0.5rem;
+  flex-shrink: 0;
+  gap: 0.65rem;
 }
 
 .cb-card-actions button {
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  min-width: 105px;
+  min-height: 40px;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
   background: transparent;
   color: #fff;
   font-family: inherit;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  padding: 0.45rem 0.9rem;
-  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
 .cb-card-actions button.btn-accept {
-  background: var(--color-green);
-  border-color: var(--color-green);
+  background: #39B54A;
+  border-color: #39B54A;
   color: #fff;
 }
 
-/* En pantallas angostas la tarjeta ocupa casi todo el ancho */
-@media (max-width: 480px) {
+.cb-card-actions button.btn-accept:hover {
+  background: #2E9E3E;
+  border-color: #2E9E3E;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 600px) {
   .cb-card {
-    left: 0.75rem;
-    right: 0.75rem;
-    max-width: none;
-    bottom: 0.75rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .cb-card-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .cb-card p {
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+
+  .cb-card-actions {
+    width: 100%;
+    gap: 0.65rem;
+  }
+
+  .cb-card-actions button {
+    flex: 1;
+    min-width: 0;
+    min-height: 42px;
   }
 }
 

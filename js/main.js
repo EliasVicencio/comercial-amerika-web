@@ -68,7 +68,7 @@
       // ---------- Inicio ----------
       'hero.label': 'Chile · Perú · Argentina',
       'hero.title': 'Llevamos grandes marcas a la mesa de Chile y la Región Andina',
-      'hero.subtitle': 'Desarrollamos, posicionamos y vendemos marcas de consumo masivo en Chile y la región.',
+      'hero.subtitle': 'Comercial Amerika desarrolla y posiciona marcas de alto potencial para el mercado chileno y la región',
       'hero.cta1': 'Ver nuestras marcas',
       'hero.cta2': 'Distribuye con nosotros',
       'hero.rot1': 'Cobertura real: supermercados, conveniencia, canal tradicional y HORECA',
@@ -162,7 +162,7 @@
       'about.ally.comary.name': 'Comary',
       'about.ally.vieira': 'Portugal · Desde 1943',
       'about.ally.vieira.name': 'Vieira',
-      'about.team.title': 'Equipo directivo',
+      'about.team.title': 'Nuestro equipo',
       'about.team.text': 'Un equipo que ha gestionado marcas y canales en multinacionales de consumo masivo, ahora al servicio del crecimiento de tu marca.',
       'about.team.cta': 'Conocer al equipo',
       'about.team.modal.title': 'Equipo directivo',
@@ -299,7 +299,7 @@
       'db.f4.name': 'Caipiríssima',
       'db.f4.desc': 'Limón y menta · El clásico brasileño listo para servir.',
       'db.f5.name': 'Summer Blue',
-      'db.f5.desc': 'Hojas de mate y limón · Frescura herbal de playa.',
+      'db.f5.desc': 'Maracuyá y menta · Frescura herbal de playa.',
       'db.f.ph1': '[PACKSHOT: lata Caipiríssima]',
       'db.f.ph2': '[PACKSHOT: lata Mate Limao Spritz]',
       'db.f.ph3': '[PACKSHOT: lata Piña Bolada]',
@@ -589,7 +589,7 @@
       // ---------- Home ----------
       'hero.label': 'Chile · Peru · Argentina',
       'hero.title': 'We bring great brands to the tables of Chile and the Andean Region',
-      'hero.subtitle': 'We develop, position and sell mass-market consumer brands in Chile and the region.',
+      'hero.subtitle': 'Comercial Amerika develops and positions high-potential brands for the Chilean market and the region',
       'hero.cta1': 'See our brands',
       'hero.cta2': 'Distribute with us',
       'hero.image': '[SHORT VIDEO OR CAROUSEL: shelf with products · Colina warehouse · DrinkBall toast]',
@@ -820,7 +820,7 @@
       'db.f4.name': 'Caipiríssima',
       'db.f4.desc': 'Lime and mint · The Brazilian classic, ready to serve',
       'db.f5.name': 'Summer Blue',
-      'db.f5.desc': 'Mate leaves and lemon · Herbal beach freshness.',
+      'db.f5.desc': 'Passion fruit and mint · Herbal beach freshness.',
       'db.f.ph1': '[PACKSHOT: Caipiríssima can]',
       'db.f.ph2': '[PACKSHOT: Mate Limao Spritz can]',
       'db.f.ph3': '[PACKSHOT: Piña Bolada can]',
@@ -1171,6 +1171,16 @@
 
     document.documentElement.setAttribute('lang', safeLang);
     document.documentElement.setAttribute('data-lang', safeLang);
+
+    // Actualizar el idioma declarado en los metadatos
+    const ogLocale = document.querySelector('meta[property="og:locale"]');
+
+    if (ogLocale) {
+      ogLocale.setAttribute(
+        'content',
+        safeLang === 'en' ? 'en_US' : 'es_CL'
+      );
+    }
   }
 
   function setLanguage(lang) {
