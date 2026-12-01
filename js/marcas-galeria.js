@@ -77,9 +77,55 @@
     });
   }
 
+
+  function initCountrySelector() {
+    const tabs = document.querySelectorAll('.country-tab');
+    const panels = document.querySelectorAll('.country-panel');
+
+    if (!tabs.length || !panels.length) return;
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const country = tab.dataset.country;
+
+        tabs.forEach(item => {
+          const active = item === tab;
+          item.classList.toggle('active', active);
+          item.setAttribute('aria-selected', active ? 'true' : 'false');
+          item.tabIndex = active ? 0 : -1;
+        });
+
+        panels.forEach(panel => {
+          const active = panel.id === 'panel-' + country;
+          panel.classList.toggle('active', active);
+          panel.hidden = !active;
+        });
+      });
+    });
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('keydown', event => {
+        if (!['ArrowRight', 'ArrowLeft'].includes(event.key)) return;
+
+        event.preventDefault();
+
+        const direction = event.key === 'ArrowRight' ? 1 : -1;
+        const next = (index + direction + tabs.length) % tabs.length;
+
+        tabs[next].focus();
+        tabs[next].click();
+      });
+    });
+
+    tabs.forEach((tab, index) => {
+      tab.tabIndex = index === 0 ? 0 : -1;
+    });
+  }
+
   function init() {
     // Aplicar el idioma guardado
     applyLang(localStorage.getItem('amerika-lang') || 'es');
+    initCountrySelector();
 
     // Actualizar las traducciones propias de la galería
     document.querySelectorAll('.lang-btn').forEach(b =>

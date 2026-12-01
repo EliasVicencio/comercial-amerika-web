@@ -27,52 +27,48 @@
    ============================================ */
 
 
+
 :root {
-  /* =========================================
-     IDENTIDAD CORPORATIVA - COMERCIAL AMERIKA
-     ========================================= */
-
   /* Azul institucional */
-  --color-navy: #0f172a;
-  --color-navy-light: #1e293b;
+  --color-navy: #0D2240;
+  --color-navy-light: #1E293B;
 
-  /* Celeste corporativo */
-  --color-sky: #438db5;
-  --color-sky-dark: #34789f;
+  /* Celeste para separaciones y detalles */
+  --color-sky: #A8BDD8;
+  --color-sky-dark: #0D2240;
 
-  /* Verde de acento */
-  --color-green: #39B54A;
-  --color-green-dark: #2E9E3E;
+  /* Verde corporativo */
+  --color-green: #52B044;
+  --color-green-dark: #438F38;
 
   /* Fondos */
-  --color-white: #ffffff;
-  --color-cream: #ffffff;
-  --color-cream-dark: #f8fafc;
-  --color-background-soft: #f8fafc;
+  --color-white: #FFFFFF;
+  --color-cream: #FFFFFF;
+  --color-cream-dark: #EEF2F8;
+  --color-background-soft: #EEF2F8;
 
   /* Compatibilidad con estilos anteriores */
-  --color-orange: #438db5;
-  --color-orange-hover: #34789f;
+  --color-orange: var(--color-green);
+  --color-orange-hover: var(--color-green-dark);
 
   /* Textos */
-  --color-text: #1e293b;
-  --color-text-muted: #64748b;
-  --color-border: #e2e8f0;
+  --color-text: #1E293B;
+  --color-text-muted: #64748B;
+  --color-border: #E2E8F0;
 
   /* Tipografía */
   --font-main: 'Inter', system-ui, -apple-system,
     BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Sombras */
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 10px 30px rgba(15, 23, 42, 0.1);
+  --shadow-sm: 0 1px 3px rgba(15, 34, 64, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 34, 64, 0.08);
+  --shadow-lg: 0 10px 30px rgba(15, 34, 64, 0.10);
 
   /* Bordes */
   --radius: 12px;
   --radius-sm: 8px;
 }
-
 
 /* ---------- Reset & Base ---------- */
 *, *::before, *::after {
@@ -1339,7 +1335,7 @@ main, section, header, footer {
    ============================================ */
 
 .footer {
-  background: #0f172a;
+  background: var(--color-navy);
   color: rgba(255, 255, 255, 0.75);
   padding: 4rem 0 1.5rem;
 }
@@ -1407,7 +1403,7 @@ main, section, header, footer {
 /* Hover: solo cambia el color del enlace */
 
 .footer-column a:hover {
-  color: #438db5;
+  color: var(--color-green);
 }
 
 /* Información legal */

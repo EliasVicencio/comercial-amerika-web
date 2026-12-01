@@ -186,52 +186,119 @@
     </div>
   </section>
 
-  <section class="section" style="padding-top: 1.5rem;">
+
+  <section class="section brands-origin-section">
     <div class="container">
+      <!-- SELECTOR DE PAÍSES -->
+      <div class="country-selector" role="tablist" aria-label="Seleccionar país">
 
+        <button class="country-tab active" type="button" role="tab" id="tab-brasil" aria-selected="true"
+          aria-controls="panel-brasil" data-country="brasil">
+          <img src="img/flags/br.svg" alt="">
+          <span>Brasil</span>
+        </button>
 
-      <!-- GRILLA DE MARCAS -->
-      <div id="viewGrid" class="gb-grid">
-        <!-- DRINKBALL -->
-        <a href="drinkball.html" class="gb-card" data-categorias="alcohol">
-          <img class="ga-bg" src="img/drinkball.webp" alt="DrinkBall, marca de cócteles listos para beber de Comary"
-            loading="lazy" decoding="async" onerror="this.style.display='none'">
-          <div class="ga-shade"></div>
-          <div class="ga-top">
-            <span class="ga-pill" data-i18n="bp.filter.alcohol">Bebidas con alcohol</span>
-          </div>
-          <div class="ga-bottom">
-            <h3 data-i18n="brands.drinkball.name">DrinkBall</h3>
-            <p class="ga-desc" data-i18n="bp.card.drinkball">
-              Cócteles listos para beber · Comary, Brasil · "Innovación y actitud"
-            </p>
-            <span class="ga-link">
-              <span data-i18n="bg.details">Ver detalles</span> →
-            </span>
-          </div>
-        </a>
+        <button class="country-tab" type="button" role="tab" id="tab-portugal" aria-selected="false"
+          aria-controls="panel-portugal" data-country="portugal">
+          <img src="img/flags/pt.svg" alt="">
+          <span>Portugal</span>
+        </button>
 
-        <!-- PINK MOON -->
-        <a href="pinkmoon.html" class="gb-card" data-categorias="alcohol">
-          <img class="ga-bg" src="img/logo-pink-moon.webp" alt="Pink Moon, marca de bebida frisante de Comary"
-            loading="lazy" decoding="async" onerror="this.style.display='none'">
-          <div class="ga-shade"></div>
-          <div class="ga-top">
-            <span class="ga-pill" data-i18n="bp.filter.alcohol">Bebidas con alcohol</span>
-          </div>
-          <div class="ga-bottom">
-            <h3 data-i18n="brands.pinkmoon.name">Pink Moon</h3>
-            <p class="ga-desc" data-i18n="bp.card.pinkmoon">
-              Frisante · Comary, Brasil · "Experiencia y estilo"
-            </p>
-            <span class="ga-link">
-              <span data-i18n="bg.details">Ver detalles</span> →
-            </span>
-          </div>
-        </a>
+        <button class="country-tab" type="button" role="tab" id="tab-peru" aria-selected="false"
+          aria-controls="panel-peru" data-country="peru">
+          <img src="img/flags/pe.svg" alt="">
+          <span>Perú</span>
+        </button>
+
+        <button class="country-tab" type="button" role="tab" id="tab-argentina" aria-selected="false"
+          aria-controls="panel-argentina" data-country="argentina">
+          <img src="img/flags/ar.svg" alt="">
+          <span>Argentina</span>
+        </button>
+
       </div>
+
+      <!-- BRASIL -->
+      <div class="country-panel active" id="panel-brasil" role="tabpanel" aria-labelledby="tab-brasil">
+
+        <div class="country-manufacturer">
+          <span class="manufacturer-label">FABRICANTE</span>
+          <h3>Comary</h3>
+          <p>Fabricante brasileño con trayectoria en el desarrollo de bebidas. Desde Brasil impulsamos marcas con
+            potencial para el mercado chileno.</p>
+          <a href="https://comary.com.br/" target="_blank" rel="noopener">
+            Conocer fabricante →
+          </a>
+        </div>
+
+        <h3 class="country-brands-title">Marcas que estamos potenciando</h3>
+
+        <div class="gb-grid">
+
+          <a href="drinkball.html" class="gb-card">
+            <div class="gb-card-image">
+              <img src="img/drinkball.webp" alt="Logo de DrinkBall" loading="lazy" decoding="async">
+            </div>
+
+            <div class="gb-card-content">
+              <span class="ga-pill">Bebidas con alcohol</span>
+              <h3>DrinkBall</h3>
+              <p class="ga-desc">Cócteles listos para beber · Comary, Brasil</p>
+              <span class="ga-link">Ver detalles →</span>
+            </div>
+          </a>
+
+          <a href="pinkmoon.html" class="gb-card">
+            <div class="gb-card-image">
+              <img src="img/logo-pink-moon.webp" alt="Logo de Pink Moon" loading="lazy" decoding="async">
+            </div>
+
+            <div class="gb-card-content">
+              <span class="ga-pill">Bebidas con alcohol</span>
+              <h3>Pink Moon</h3>
+              <p class="ga-desc">Frisante · Comary, Brasil</p>
+              <span class="ga-link">Ver detalles →</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PORTUGAL -->
+      <div class="country-panel" id="panel-portugal" role="tabpanel" aria-labelledby="tab-portugal" hidden>
+
+        <div class="country-manufacturer">
+          <span class="manufacturer-label">FABRICANTE / ALIADO</span>
+          <h3>Vieira</h3>
+          <p>Fabricante portugués con trayectoria desde 1943, parte de nuestra red de aliados internacionales.</p>
+          <a href="https://vieira.pt/" target="_blank" rel="noopener">
+            Conocer fabricante →
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PERÚ -->
+      <div class="country-panel" id="panel-peru" role="tabpanel" aria-labelledby="tab-peru" hidden>
+        <div class="country-coming">
+          <span>PRÓXIMAMENTE</span>
+          <h3>Perú</h3>
+          <p>Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.</p>
+        </div>
+      </div>
+
+      <!-- ARGENTINA -->
+      <div class="country-panel" id="panel-argentina" role="tabpanel" aria-labelledby="tab-argentina" hidden>
+        <div class="country-coming">
+          <span>PRÓXIMAMENTE</span>
+          <h3>Argentina</h3>
+          <p>Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.</p>
+        </div>
+      </div>
+
     </div>
   </section>
+
 
   <!-- ========== REPRESENTA TU MARCA CON NOSOTROS ========== -->
   <section class="cta-banner green">
