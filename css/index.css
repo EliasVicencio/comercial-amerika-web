@@ -1413,3 +1413,17 @@ html[data-lang="en"] .lang-switch .lang-en {
     );
   }
 }
+
+/* Ajuste individual del logo de Comary */
+.allies-grid a[aria-label="Comary"] {
+  width: 150px;
+  max-width: 100%;
+  flex: 0 0 150px;
+}
+
+.allies-grid img[alt="Comary"] {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}

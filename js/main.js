@@ -1,12 +1,11 @@
 /* ============================================
    AMERIKA - JavaScript principal
-   Multi-idioma (ES/EN) + Menú móvil + Modal
+   Multi-idioma (ES / EN / PT-BR)
+   + Menú móvil + Modal
    + Filtro de marcas + Control de edad + Formulario
 
-   NOTA: el documento "Reestructuración" pide ES como
-   idioma principal y EN solo si TODAS las páginas están
-   traducidas. Por eso las dos listas de textos (es/en)
-   tienen exactamente las mismas claves.
+   Español: idioma principal.
+   Inglés y portugués brasileño: idiomas adicionales.
    ============================================ */
 
 (function () {
@@ -162,6 +161,11 @@
       'about.ally.comary.name': 'Comary',
       'about.ally.vieira': 'Portugal · Desde 1943',
       'about.ally.vieira.name': 'Vieira',
+      'about.ally.eyebrow': 'Nuestra red de colaboración',
+      'about.ally.comary.description': 'Compañía brasileña de bebidas con más de siete décadas de trayectoria. Cuenta con un portafolio multicategoría y marcas reconocidas, combinando experiencia industrial, innovación y conocimiento del mercado para llegar a diferentes consumidores y ocasiones de consumo.',
+      'about.ally.vieira.description': 'Empresa portuguesa con una larga tradición en la industria alimentaria. Especializada en la elaboración de galletas, almendras y caramelos, combina tradición, calidad e innovación para desarrollar productos que llegan a diferentes mercados internacionales.',
+      'about.ally.visit': 'Conocer empresa',
+      'about.ally.closing': 'Creemos en las relaciones que generan valor a largo plazo: conectamos experiencia internacional con oportunidades reales de crecimiento en el mercado chileno.',
       'about.team.title': 'Nuestro equipo',
       'about.team.text': 'Un equipo que ha gestionado marcas y canales en multinacionales de consumo masivo, ahora al servicio del crecimiento de tu marca.',
       'about.team.cta': 'Conocer al equipo',
@@ -213,7 +217,8 @@
       'route.steps.title': 'Cómo trabajamos con tu marca',
       'route.step1.title': 'Evaluación de la marca y del mercado',
       'route.step1.text': 'Analizamos el potencial de tu producto, la competencia local y las oportunidades reales en cada canal antes de dar un solo paso.',
-      "route.step2.title": "Registros y cumplimiento normativo",
+      'route.step2.title': 'Registros y cumplimiento normativo',
+      'route.step2.text': 'Gestionamos registros, autorizaciones y requisitos normativos para comercializar tu producto en Chile, incluyendo etiquetado y sellos locales adaptados desde el origen.',
       "route.step2.text": "Gestionamos registros, autorizaciones y requisitos normativos para comercializar tu producto en Chile, incluyendo etiquetado y sellos locales adaptados desde origen.",
       'route.step3.title': 'Estrategia comercial y precios por canal',
       'route.step3.text': 'Definimos la arquitectura de precios, el surtido óptimo y un plan promocional a la medida de cada cliente.',
@@ -536,7 +541,7 @@
       'about.v4.text': 'Acuerdos claros, información abierta y reportes que se entienden.',
       'about.v5.title': 'Resultados',
       'about.v5.text': 'Medimos nuestro éxito por el crecimiento real de las marcas que potenciamos.',
-            // ---------- Galería de marcas por países ----------
+      // ---------- Galería de marcas por países ----------
       'gb.country.select': 'Seleccionar país',
       'gb.country.br': 'Brasil',
       'gb.country.pt': 'Portugal',
@@ -560,7 +565,7 @@
 
       'gb.coming.label': 'PRÓXIMAMENTE',
       'gb.coming.desc': 'Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.',
-            // ---------- Advertencia sanitaria Ley 21.363 ----------
+      // ---------- Advertencia sanitaria Ley 21.363 ----------
       'legal.warning.aria': 'Advertencia sanitaria',
       'legal.warning.title': 'ADVERTENCIA',
       'legal.warning.text': 'EL CONSUMO NOCIVO DE ALCOHOL DAÑA TU SALUD.',
@@ -711,6 +716,11 @@
       'about.ally.comary.name': 'Comary',
       'about.ally.vieira': 'Portugal · Since 1943',
       'about.ally.vieira.name': 'Vieira',
+      'about.ally.eyebrow': 'Our collaboration network',
+      'about.ally.comary.description': 'A Brazilian beverage company with more than seven decades of experience. Its multi-category portfolio and recognized brands combine industrial expertise, innovation and market knowledge to reach different consumers and consumption occasions.',
+      'about.ally.vieira.description': 'A Portuguese company with a long tradition in the food industry. Specializing in biscuits, almonds and candies, it combines tradition, quality and innovation to develop products that reach different international markets.',
+      'about.ally.visit': 'Visit company website',
+      'about.ally.closing': 'We believe in relationships that create long-term value: connecting international expertise with real growth opportunities in the Chilean market.',
       'about.team.title': 'Management team',
       'about.team.text': 'A team that has managed brands and channels at multinational consumer goods companies, now at the service of your brand\'s growth.',
       'about.team.cta': 'Meet the team',
@@ -764,6 +774,7 @@
       'route.step1.title': 'Brand and market assessment',
       'route.step1.text': "We analyze your product's potential, local competition and real opportunities in every channel before taking a single step.",
       'route.step2.title': 'Registrations and regulatory compliance',
+      'route.step2.text': 'We manage registrations, authorizations and regulatory requirements to market your product in Chile, including local labeling and seals adapted at origin.',
       'route.step3.title': 'Commercial strategy and channel pricing',
       'route.step3.text': 'We define the price architecture, the right assortment and a promotional plan tailored to each customer.',
       'route.step4.title': 'Entry into retail chains and efficient distribution',
@@ -1086,7 +1097,7 @@
       'ns.prev': 'Previous',
       'ns.next': 'Next stage →',
       'ns.first': 'Back to start',
-            // ---------- Brand gallery by country ----------
+      // ---------- Brand gallery by country ----------
       'gb.country.select': 'Select country',
       'gb.country.br': 'Brazil',
       'gb.country.pt': 'Portugal',
@@ -1110,7 +1121,7 @@
 
       'gb.coming.label': 'COMING SOON',
       'gb.coming.desc': 'We are exploring new opportunities and brands to continue connecting markets.',
-            // ---------- Health warning ----------
+      // ---------- Health warning ----------
       'legal.warning.aria': 'Health warning',
       'legal.warning.title': 'WARNING',
       'legal.warning.text': 'HARMFUL ALCOHOL CONSUMPTION DAMAGES YOUR HEALTH.',
@@ -1148,7 +1159,7 @@
       'footer.description': 'Impulsionamos marcas e conectamos produtos a novos mercados. Desenvolvemos oportunidades comerciais para promover seu crescimento.',
       'wa.aria': 'Fale conosco pelo WhatsApp',
 
-            // ---------- Títulos de página / SEO ----------
+      // ---------- Títulos de página / SEO ----------
       'page.index.title': 'Desenvolvimento e distribuição de marcas de bens de consumo | Comercial Amerika SpA',
       'page.index.desc': 'Impulsionamos marcas de alimentos e bebidas no Chile: desenvolvimento, posicionamento, distribuição e execução no ponto de venda. Mais de 30 anos de experiência.',
       'page.brands.title': 'Nossas marcas | Comercial Amerika SpA',
@@ -1225,7 +1236,7 @@
       'cta.title': 'Tem uma marca com potencial? Vamos conversar.',
       'cta.button': 'Agende uma reunião',
 
-            // ---------- Nossas marcas ----------
+      // ---------- Nossas marcas ----------
       'bp.h1': 'Marcas que fazemos crescer',
       'bp.intro': 'Cada marca de nosso portfólio conta com um plano próprio: posicionamento, canais, preços e execução no ponto de venda. Conheça as marcas que representamos no Chile.',
       'bp.filter.all': 'Todas',
@@ -1237,7 +1248,7 @@
       'representa.title': 'Quer que sua marca seja a próxima?',
       'representa.text': 'Buscamos marcas de alimentos e bebidas com qualidade comprovada e potencial de crescimento. Oferecemos conhecimento de mercado, rede comercial e capacidade de execução.',
 
-            // ---------- Quem somos ----------
+      // ---------- Quem somos ----------
       'about.label': 'Quem somos',
       'about.h1': 'Somos a empresa que transforma marcas com potencial em marcas que crescem',
       'about.image': '[FOTO / VÍDEO INSTITUCIONAL]',
@@ -1313,7 +1324,7 @@
       'eq.team.title': 'Equipe executiva',
       'eq.team.text': 'Experiência, visão comercial e compromisso a serviço de cada marca.',
       'eq.back': 'Voltar para Quem somos',
-            // ---------- Route to market ----------
+      // ---------- Route to market ----------
       'route.h1': 'Sua marca, da origem à gôndola',
       'route.intro': 'Impulsionamos sua marca em cada etapa do caminho até o mercado: importação, conformidade regulatória, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro, focado no crescimento de sua marca.',
 
@@ -1359,7 +1370,7 @@
       'route.trend3.text': 'A relação entre preço e qualidade continua sendo decisiva, tanto no canal moderno quanto no tradicional.',
 
       'route.cta.title': 'Sua marca está pronta para crescer no Chile?',
-            'route.srv2.title': 'Consultoria regulatória',
+      'route.srv2.title': 'Consultoria regulatória',
       'route.srv2.text': 'Resolvemos a rotulagem e os registros exigidos no Chile desde o país de origem, sem atrasar sua entrada no mercado.',
 
       'route.srv3.title': 'Relatórios de vendas e giro',
@@ -1392,7 +1403,7 @@
       'route.trend1.title': 'Conveniência',
       'route.trend1.text': 'Mais alimentos preparados, compras online e entregas em domicílio: a conveniência é a prioridade.',
 
-            // ---------- Fale conosco ----------
+      // ---------- Fale conosco ----------
       'contact.h1': 'Vamos conversar',
       'contact.subtitle': 'Escolha a opção que melhor descreve seu perfil no formulário e entraremos em contato em menos de 24 horas úteis.',
 
@@ -1451,7 +1462,7 @@
       'contact.alert.success': 'Mensagem enviada! Entraremos em contato em menos de 24 horas úteis.',
       'contact.alert.error': 'Ocorreu um problema ao enviar a mensagem. Verifique seus dados e tente novamente.',
 
-            // ---------- Verificação de idade ----------
+      // ---------- Verificação de idade ----------
       'age.title': 'Conteúdo destinado a maiores de 18 anos',
 
       'age.text': 'Esta página apresenta bebidas alcoólicas. Sua venda é proibida para menores de 18 anos (Lei chilena 21.363).',
@@ -1467,7 +1478,7 @@
       'age.restricted.text': 'De acordo com a Lei chilena 21.363, você deve ter 18 anos ou mais para visualizar conteúdos relacionados a bebidas alcoólicas.',
 
       'age.retry': 'Verificar idade novamente',
-            // ---------- Cookies ----------
+      // ---------- Cookies ----------
       'footer.cookies': 'Política de cookies',
 
       'cookies.text': 'Utilizamos cookies de medição (Google Analytics) para entender como o site é utilizado e aprimorá-lo. Você pode aceitar ou recusar; mais detalhes na <a href="privacidad.html">política de privacidade</a>.',
@@ -1475,7 +1486,7 @@
       'cookies.accept': 'Aceitar',
       'cookies.reject': 'Recusar',
 
-            // ---------- DrinkBall ----------
+      // ---------- DrinkBall ----------
       'db.tagline': 'Gelou, abriu, curtiu: uma nova categoria de consumo',
       'db.cta': 'Quero vender no meu negócio',
       'db.hero.photo': '[HERO "GELOU, ABRIU, CURTIU": lata saindo de um balde com gelo, fundo de praia desfocado]',
@@ -1574,7 +1585,7 @@
       'db.cta2.title': 'Quer vender DrinkBall em seu negócio?',
       'db.toast': 'Redirecionando para o formulário de contato da Comercial Amerika...',
 
-            // ---------- Pink Moon ----------
+      // ---------- Pink Moon ----------
       'pm.label': 'Vinhos Frisantes & Lifestyle · Comary',
 
       'pm.tagline': '"Leve, refrescante e feito para celebrar." Uma proposta pensada para transformar encontros cotidianos em momentos especiais, com uma personalidade fresca e cheia de estilo.',
@@ -1632,7 +1643,7 @@
 
       'pm.cta2.title': 'Quer comercializar Pink Moon em seu negócio?',
 
-            // ---------- Manifesto ----------
+      // ---------- Manifesto ----------
       'manifesto.text': 'Somos uma empresa especializada em impulsionar marcas. Combinamos mais de 30 anos de experiência comercial com a agilidade de uma operação moderna para posicionar seus produtos no mercado, ampliar sua distribuição e gerar crescimento sustentável.',
 
       'close.title': 'Tem uma marca com potencial? Vamos fazê-la crescer juntos.',
@@ -1661,7 +1672,7 @@
       'about.v5.title': 'Resultados',
       'about.v5.text': 'Medimos nosso sucesso pelo crescimento real das marcas que impulsionamos.',
 
-            // ---------- Política de privacidade ----------
+      // ---------- Política de privacidade ----------
       'page.privacy.title': 'Política de Privacidade | Comercial Amerika SpA',
 
       'page.privacy.desc': 'Como a Comercial Amerika SpA trata seus dados pessoais: finalidade, consentimento, direitos ARCO e conservação, de acordo com as leis chilenas 19.628 e 21.719.',
@@ -1698,7 +1709,7 @@
 
       'privacy.version': 'Versão 1.0 · Publicada em 27 de outubro de 2026 · Comercial Amerika SpA',
 
-            // ---------- Política de cookies ----------
+      // ---------- Política de cookies ----------
       'page.cookies.title': 'Política de Cookies | Comercial Amerika SpA',
 
       'page.cookies.desc': 'Como a Comercial Amerika SpA utiliza cookies em seu site: cookies técnicos e de medição, gerenciamento pelo navegador e pelo aviso de cookies.',
@@ -1717,27 +1728,7 @@
 
       'cookiep.s4.title': '4. Atualização da política',
       'cookiep.s4.text': 'A Comercial Amerika SpA reserva-se o direito de modificar esta política de cookies para adaptá-la a novidades legislativas ou alterações em nossas práticas. Recomendamos revisar esta política periodicamente.',
-
-            // ---------- Política de cookies ----------
-      'page.cookies.title': 'Política de Cookies | Comercial Amerika SpA',
-
-      'page.cookies.desc': 'Como a Comercial Amerika SpA utiliza cookies em seu site: cookies técnicos e de medição, gerenciamento pelo navegador e pelo aviso de cookies.',
-
-      'cookiep.label': 'Legal',
-      'cookiep.h1': 'Política de cookies',
-
-      'cookiep.s1.title': '1. O que são cookies',
-      'cookiep.s1.text': 'Cookies são pequenos arquivos de texto que os sites armazenam no dispositivo do usuário quando são visitados. São utilizados para lembrar preferências, melhorar a experiência de navegação e obter informações estatísticas sobre o uso do site.',
-
-      'cookiep.s2.title': '2. Tipos de cookies que utilizamos',
-      'cookiep.s2.text': '<strong>Cookies técnicos:</strong> necessários para o funcionamento básico do site e que não exigem o consentimento do usuário. <strong>Cookies de análise ou medição:</strong> permitem quantificar o número de usuários e realizar a medição e a análise estatística da utilização do site pelos usuários (Google Analytics 4 e Google Tag Manager).',
-
-      'cookiep.s3.title': '3. Gerenciamento de cookies',
-      'cookiep.s3.text': 'Ao acessar o site pela primeira vez, o aviso de cookies permite <strong>aceitar</strong> ou <strong>recusar</strong> os cookies de medição antes que sejam instalados. Você pode alterar sua decisão excluindo os dados do site em seu navegador ou configurando-o para recusar cookies; caso os desative, algumas funcionalidades poderão não estar disponíveis. Mais informações sobre o tratamento de seus dados na <a href="privacidad.html">política de privacidade</a>.',
-
-      'cookiep.s4.title': '4. Atualização da política',
-      'cookiep.s4.text': 'A Comercial Amerika SpA reserva-se o direito de modificar esta política de cookies para adaptá-la a novidades legislativas ou alterações em nossas práticas. Recomendamos revisar esta política periodicamente.',
-            // ---------- Consentimento e proteção de dados ----------
+      // ---------- Consentimento e proteção de dados ----------
       'consent.link': 'Informações básicas sobre proteção de dados',
       'consent.title': 'Informações básicas sobre proteção de dados',
 
@@ -1766,7 +1757,7 @@
 
       'contact.form.comms': 'Autorizo o envio de comunicações comerciais, ofertas e novidades da Comercial Amerika SpA por meios eletrônicos (E-mail/WhatsApp). Opcional.',
 
-            // ---------- Quem somos: etapas interativas ----------
+      // ---------- Quem somos: etapas interativas ----------
       'ns.l1': '1. Importação',
       'ns.l2': '2. Conformidade',
       'ns.l3': '3. Estratégia',
@@ -1813,7 +1804,7 @@
       'ns.next': 'Próxima etapa →',
       'ns.first': 'Voltar ao início',
 
-            // ---------- Galeria de marcas ----------
+      // ---------- Galeria de marcas ----------
       'bg.badge': 'Portfólio exclusivo no Chile',
 
       'bg.view.label': 'Alterar visualização da galeria',
@@ -1846,7 +1837,7 @@
       'bg.country.br': 'Brasil',
       'bg.country.es': 'Espanha',
 
-            // ---------- Route to market: etiquetas ----------
+      // ---------- Route to market: etiquetas ----------
       'route.lbl.multicanal': 'Estratégia Multicanal',
       'route.lbl.infra': 'Infraestrutura',
       'route.lbl.proceso': 'Processo Integrado',
@@ -1876,7 +1867,7 @@
       'how.label': 'Como impulsionamos sua marca',
 
       'manifesto.title': 'Sua marca. Nosso mercado. Resultados reais.',
-            // ---------- Galeria de marcas por país ----------
+      // ---------- Galeria de marcas por país ----------
       'gb.country.select': 'Selecionar país',
       'gb.country.br': 'Brasil',
       'gb.country.pt': 'Portugal',
@@ -1900,7 +1891,7 @@
 
       'gb.coming.label': 'EM BREVE',
       'gb.coming.desc': 'Estamos explorando novas oportunidades e marcas para continuar conectando mercados.',
-            // ---------- Advertência sanitária ----------
+      // ---------- Advertência sanitária ----------
       'legal.warning.aria': 'Advertência sanitária',
       'legal.warning.title': 'ADVERTÊNCIA',
       'legal.warning.text': 'O CONSUMO NOCIVO DE ÁLCOOL PREJUDICA SUA SAÚDE.',
@@ -1914,10 +1905,26 @@
      edita solo este array (ruta de imagen + texto alternativo).
      ------------------------------------------ */
   const ALLIES_LOGOS = [
-    { src: 'img/movimiento/5 (1).svg', alt: 'DrinkBall', href: 'drinkball.html' },
-    { src: 'img/movimiento/6 (1).svg', alt: 'Pink Moon', href: 'pink-moon.html' },
-    { src: 'img/movimiento/comary.svg', alt: 'Vieira', href: 'https://vieira.pt/' },
-    { src: 'img/movimiento/8 (1).svg', alt: 'Comary', href: 'https://comary.com.br/' },
+    {
+      src: 'img/movimiento/5 (1).svg',
+      alt: 'DrinkBall',
+      href: 'drinkball.html'
+    },
+    {
+      src: 'img/movimiento/6 (1).svg',
+      alt: 'Pink Moon',
+      href: 'pink-moon.html'
+    },
+    {
+      src: 'img/movimiento/vieira.svg',
+      alt: 'Vieira',
+      href: 'https://vieiradecastro.pt/'
+    },
+    {
+      src: 'img/movimiento/comary.svg',
+      alt: 'Comary',
+      href: 'https://comary.com.br/'
+    },
   ];
 
   function initAlliesBand() {
@@ -2010,7 +2017,7 @@
       if (value !== null) el.setAttribute('aria-label', value);
     });
 
-    // Estado visual de los botones ES / EN
+    // Estado visual de los botones ES / EN / PT
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       const isActive = btn.dataset.lang === safeLang;
       btn.classList.toggle('active', isActive);
