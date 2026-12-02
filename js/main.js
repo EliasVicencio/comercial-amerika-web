@@ -97,6 +97,7 @@
       'featured.title': 'DrinkBall y Pink Moon llegan a Chile',
       'featured.text': 'En Comercial Amerika nos enorgullece anunciar nuestra alianza estratégica con Comary, empresa brasileña especializada en la exportación de bebidas tropicales, que apuesta por expandir su presencia y llevar sus productos al mercado chileno. Esta colaboración representa una nueva oportunidad para conectar mercados, acercar nuevos sabores a Chile y fortalecer los lazos comerciales entre ambos países. ¡Comercial Amerika y Comary, creciendo juntos y creando nuevas oportunidades!',
       'featured.cta': 'Conocer DrinkBall',
+      'featured.pinkmoon': 'Conocer Pink Moon',
       'featured.image': '[FOTO DE OCASIÓN DE CONSUMO: terraza frente al mar, personas adultas (campañas: solo +25 años)]',
       'how.title': 'Impulsamos marcas. Creamos oportunidades. Generamos crecimiento.',
       'how.item1.title': 'Desarrollo y posicionamiento',
@@ -186,6 +187,10 @@
       'eq.team.title': 'Equipo directivo',
       'eq.team.text': 'Experiencia, criterio comercial y compromiso al servicio de cada marca.',
       'eq.back': 'Volver a Quiénes somos',
+      // ---------- Biografías del equipo ----------
+      'eq.ignacio.experience': 'Más de 30 años de experiencia',
+      'eq.ignacio.bio': 'Trayectoria comercial en Nestlé y Arcor.',
+      'eq.linkedin': 'Ver perfil de LinkedIn',
 
       // ---------- Route to market ----------
       'route.h1': 'Tu marca, del origen a la góndola',
@@ -519,6 +524,12 @@
       'stats.n2.lbl': 'canales de venta',
       'stats.n3': '2',
       'stats.n3.lbl': 'marcas en portafolio',
+      'stats.n3': '2',
+      'stats.n3.lbl': 'marcas internacionales confirmadas',
+      'stats.n5': '+2',
+      'stats.n5.lbl': 'marcas en proceso de incorporación',
+      'stats.n5': '2',
+      'stats.n5.lbl': 'países de origen de nuestras marcas',
       'stats.n4': 'Chile',
       'stats.n4.lbl': 'con proyección a Perú y Argentina',
       'how.label': 'Cómo potenciamos tu marca',
@@ -652,6 +663,7 @@
       'featured.title': 'DrinkBall and Pink Moon arrive in Chile',
       'featured.text': 'At Comercial Amerika, we are proud to announce our strategic partnership with Comary—a Brazilian company specializing in the export of tropical beverages—as they look to expand their presence and bring their products to the Chilean market. This collaboration represents a new opportunity to connect markets, introduce new flavors to Chile, and strengthen commercial ties between the two countries. Comercial Amerika and Comary: growing together and creating new opportunities!',
       'featured.cta': 'Discover DrinkBall',
+      'featured.pinkmoon': 'Discover Pink Moon',
       'featured.image': '[LIFESTYLE PHOTO: seaside terrace, people over 25]',
       'how.title': 'We drive brands. We create opportunities. We generate growth.',
       'how.item1.title': 'Development and positioning',
@@ -741,6 +753,10 @@
       'eq.team.title': 'Management team',
       'eq.team.text': 'Experience, commercial judgement and commitment at the service of every brand.',
       'eq.back': 'Back to About us',
+      // ---------- Team biographies ----------
+      'eq.ignacio.experience': 'Over 30 years of experience',
+      'eq.ignacio.bio': 'Commercial experience at Nestlé and Arcor.',
+      'eq.linkedin': 'View LinkedIn profile',
 
       // ---------- Route to market ----------
       'route.h1': 'Your brand, from origin to shelf',
@@ -1053,6 +1069,10 @@
       'stats.n2.lbl': 'sales channels',
       'stats.n3': '2',
       'stats.n3.lbl': 'brands in portfolio',
+      'stats.n3': '4',
+      'stats.n3.lbl': 'international brands',
+      'stats.n5': '2',
+      'stats.n5.lbl': 'countries of origin of our brands',
       'stats.n4': 'Chile',
       'stats.n4.lbl': 'with expansion planned for Peru and Argentina',
       'how.label': 'How we empower your brand',
@@ -1219,6 +1239,7 @@
       'featured.title': 'DrinkBall e Pink Moon chegam ao Chile',
       'featured.text': 'Na Comercial Amerika, temos orgulho de anunciar nossa parceria estratégica com a Comary, empresa brasileira especializada na exportação de bebidas tropicais, que busca expandir sua presença e levar seus produtos ao mercado chileno. Essa colaboração representa uma nova oportunidade de conectar mercados, apresentar novos sabores ao Chile e fortalecer os laços comerciais entre os dois países. Comercial Amerika e Comary, crescendo juntas e criando novas oportunidades!',
       'featured.cta': 'Conheça DrinkBall',
+      'featured.pinkmoon': 'Conheça Pink Moon',
       'featured.image': '[FOTO DE OCASIÃO DE CONSUMO: terraço à beira-mar, pessoas adultas (campanhas: apenas maiores de 25 anos)]',
 
       // ---------- Como impulsionamos sua marca ----------
@@ -1324,6 +1345,10 @@
       'eq.team.title': 'Equipe executiva',
       'eq.team.text': 'Experiência, visão comercial e compromisso a serviço de cada marca.',
       'eq.back': 'Voltar para Quem somos',
+      // ---------- Biografias da equipe ----------
+      'eq.ignacio.experience': 'Mais de 30 anos de experiência',
+      'eq.ignacio.bio': 'Trajetória comercial na Nestlé e na Arcor.',
+      'eq.linkedin': 'Ver perfil no LinkedIn',
       // ---------- Route to market ----------
       'route.h1': 'Sua marca, da origem à gôndola',
       'route.intro': 'Impulsionamos sua marca em cada etapa do caminho até o mercado: importação, conformidade regulatória, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro, focado no crescimento de sua marca.',
@@ -1859,6 +1884,10 @@
 
       'stats.n3': '2',
       'stats.n3.lbl': 'marcas no portfólio',
+      'stats.n3': '4',
+      'stats.n3.lbl': 'marcas internacionais',
+      'stats.n5': '2',
+      'stats.n5.lbl': 'países de origem das nossas marcas',
 
       'stats.n4': 'Chile',
       'stats.n4.lbl': 'com perspectiva de expansão para o Peru e a Argentina',

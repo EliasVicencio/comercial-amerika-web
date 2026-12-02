@@ -2820,3 +2820,271 @@ html[data-lang="en"] .lang-switch .lang-en {
     min-height: 175px;
   }
 }
+
+/* ============================================
+   NUESTRO EQUIPO - INTEGRADO EN QUIÉNES SOMOS
+   Comercial Amerika
+   ============================================ */
+
+#equipo.nx-team-section {
+  padding: 5rem 0;
+  background: #ffffff;
+  scroll-margin-top: 100px;
+}
+
+/* Encabezado */
+
+.nx-team-heading {
+  max-width: 950px;
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.nx-team-eyebrow {
+  display: inline-block;
+  margin-bottom: 0.8rem;
+  color: #278c3b;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.nx-team-heading h2 {
+  margin: 0 0 1.25rem;
+  color: #0D2240;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.nx-team-heading p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #64748B;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+/* Grilla de integrantes */
+
+.nx-people-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Tarjeta individual */
+
+.nx-person {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(13, 34, 64, 0.07);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+/* Fotografía */
+
+.nx-person-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #EEF2F8;
+}
+
+.nx-person-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.4s ease;
+}
+
+/* Información */
+
+.nx-person-info {
+  flex: 1;
+  padding: 1.5rem 0.8rem;
+  text-align: center;
+  border-top: 3px solid #52B044;
+}
+
+.nx-person-info h3 {
+  margin: 0 0 0.5rem;
+  color: #0D2240;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.nx-person-info p {
+  margin: 0;
+  color: #278c3b;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Efecto al pasar el cursor */
+
+@media (hover: hover) {
+  .nx-person:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(13, 34, 64, 0.12);
+  }
+
+  .nx-person:hover .nx-person-image img {
+    transform: scale(1.04);
+  }
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+  .nx-people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 700px;
+    margin: 0 auto;
+    gap: 1.25rem;
+  }
+}
+
+/* Teléfonos */
+
+@media (max-width: 520px) {
+  #equipo.nx-team-section {
+    padding: 3.5rem 0;
+  }
+
+  .nx-team-heading {
+    margin-bottom: 2rem;
+  }
+
+  .nx-team-heading h2 {
+    font-size: 2rem;
+  }
+
+  .nx-team-heading p {
+    font-size: 0.95rem;
+  }
+
+  .nx-people-grid {
+    gap: 0.8rem;
+  }
+
+  .nx-person {
+    border-radius: 10px;
+  }
+
+  .nx-person-info {
+    padding: 1rem 0.5rem;
+  }
+
+  .nx-person-info h3 {
+    font-size: 0.95rem;
+  }
+
+  .nx-person-info p {
+    font-size: 0.78rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-person,
+  .nx-person-image img {
+    transition: none;
+  }
+
+  .nx-person:hover,
+  .nx-person:hover .nx-person-image img {
+    transform: none;
+  }
+}
+
+/* ============================================
+   EQUIPO - BIOGRAFÍAS Y LINKEDIN
+   ============================================ */
+
+.nx-person-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nx-person-bio {
+  width: 100%;
+  margin-top: 1.15rem;
+  margin-bottom: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.nx-person-info .nx-person-experience {
+  margin-bottom: 0.7rem;
+  color: #0D2240;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.nx-person-info .nx-person-description {
+  color: #64748B;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.nx-person-linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid rgba(10, 102, 194, 0.25);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0A66C2;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s ease,
+              color 0.25s ease;
+}
+
+.nx-person-linkedin:hover {
+  background: #0A66C2;
+  color: #ffffff;
+}
+
+.nx-person-linkedin svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 520px) {
+
+  .nx-person-info .nx-person-experience {
+    font-size: 0.8rem;
+  }
+
+  .nx-person-info .nx-person-description {
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+
+  .nx-person-linkedin {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.7rem;
+  }
+
+}

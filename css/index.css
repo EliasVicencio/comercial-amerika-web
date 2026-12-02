@@ -1465,3 +1465,78 @@ html[data-lang="en"] .lang-switch .lang-en {
     scale: 1;
   }
 }
+
+/* ============================================
+   INDEX - CIFRAS CORPORATIVAS ACTUALIZADAS
+   ============================================ */
+
+.index .stats-band {
+  padding: 3rem 0;
+}
+
+.index .stats-band .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  justify-items: stretch;
+  gap: 1.25rem;
+}
+
+.index .stats-band .stat {
+  min-width: 0;
+  padding: 1rem 0.5rem;
+  text-align: center;
+}
+
+.index .stats-band .stat-num {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.index .stats-band .stat-lbl {
+  max-width: 210px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+  .index .stats-band .stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+}
+
+/* Teléfonos */
+
+@media (max-width: 600px) {
+
+  .index .stats-band {
+    padding: 2rem 0;
+  }
+
+  .index .stats-band .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .index .stats-band .stat-num {
+    font-size: 2.2rem;
+  }
+
+  .index .stats-band .stat-lbl {
+    font-size: 0.85rem;
+  }
+
+  .index .stats-band .stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+}
