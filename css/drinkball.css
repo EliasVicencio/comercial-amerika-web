@@ -1665,3 +1665,116 @@ html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
   }
 
 }
+
+/* ADVERTENCIA EN PIEZA PUBLICITARIA (Decreto 98, art. 7).
+   En escritorio: 34% x 50% = 17% de la superficie del hero.
+   En móvil: ocupa la franja superior de la pieza sin tapar los CTA.
+   Requiere validación visual final por tamaño de pantalla. */
+.brand-hero > .sanitary-warning {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  right: 0;
+  width: 34%;
+  height: 50%;
+  min-height: 0;
+  padding: clamp(1rem, 2vw, 2rem);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  color: #fff;
+  box-sizing: border-box;
+}
+.brand-hero > .sanitary-warning .sanitary-warning-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+  height: 100%;
+  gap: clamp(0.5rem, 1.3vw, 1.25rem);
+}
+.brand-hero > .sanitary-warning .sanitary-warning-text {
+  flex: 0 1 auto;
+  text-align: center;
+  text-transform: uppercase;
+}
+.brand-hero > .sanitary-warning .sanitary-warning-text strong {
+  font-size: clamp(1.05rem, 1.6vw, 1.45rem);
+  margin-bottom: 0.35rem;
+}
+.brand-hero > .sanitary-warning .sanitary-warning-text p {
+  font-size: clamp(0.9rem, 1.2vw, 1.2rem);
+  font-weight: 800;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+.brand-hero > .sanitary-warning .sanitary-warning-content img {
+  width: clamp(105px, 11vw, 170px);
+  height: auto;
+  max-height: 28%;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  .brand-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding-top: 0;
+  }
+  .brand-hero > .sanitary-warning {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 100%;
+    height: auto;
+    min-height: clamp(190px, 26vh, 260px);
+    flex: 0 0 auto;
+    padding: 1rem 1.25rem;
+    order: 0;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-content {
+    flex-direction: row;
+    gap: 1rem;
+    min-height: 0;
+    height: auto;
+    justify-content: center;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-text {
+    flex: 1 1 auto;
+    text-align: left;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-text strong {
+    font-size: 1.05rem;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-text p {
+    font-size: 0.9rem;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-content img {
+    flex: 0 0 auto;
+    width: clamp(90px, 24vw, 140px);
+    max-height: 110px;
+  }
+  .brand-hero > .brand-hero-inner {
+    flex: 1 0 auto;
+    padding-top: clamp(2rem, 5vh, 4rem);
+    padding-bottom: 3.5rem;
+    order: 1;
+  }
+}
+@media (max-width: 420px) {
+  .brand-hero > .sanitary-warning .sanitary-warning-content {
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-text {
+    text-align: center;
+  }
+  .brand-hero > .sanitary-warning .sanitary-warning-content img {
+    width: 110px;
+    max-height: 65px;
+  }
+}
