@@ -5,9 +5,9 @@
 //
 // Cada envío deja:
 //  1) un correo con los datos y el detalle del consentimiento
-//  2) un registro PERMANENTE del consentimiento (archivo JSON por línea,
+//  2) un registro del consentimiento (sin eliminacion automatica actualmente) (archivo JSON por línea,
 //     fuera de la carpeta pública), para poder demostrarlo ante una
-//     solicitud o fiscalización (Ley 19.628 modificada por Ley 21.719).
+//     solicitud o fiscalización (Ley 19.628 vigente; reforma 21.719 diferida).
 // ============================================
 
 date_default_timezone_set('America/Santiago');
@@ -20,7 +20,7 @@ $asunto_base   = "Nuevo contacto desde web Comercial Amerika SpA";
 // Debe coincidir con la versión publicada en privacidad.html.
 // Cada vez que cambies el texto del consentimiento: sube la versión (1.1, 2.0...)
 // y guarda una copia del texto anterior (ej. consentimientos/v1.0.txt).
-$version_consentimiento = "1.0";
+$version_consentimiento = "1.1";
 
 // MODO PRUEBA LOCAL: cuando abres el sitio desde tu propio computador (localhost),
 // el correo NO se envía: se guarda en registro_consentimientos/correos_prueba.txt
@@ -104,7 +104,7 @@ if (!$guardado) {
 }
 
 // ---------- 2) Correo ----------
-$detalle  = "Consentimiento (Ley 19.628 / Ley 21.719)\n";
+$detalle  = "Consentimiento (Ley 19.628 vigente)\n";
 $detalle .= "  Aceptación del tratamiento de datos: SI (casilla marcada por el usuario)\n";
 $detalle .= "  Comunicaciones comerciales: " . ($acepta_com ? "SI (autorizadas)" : "NO (no autorizadas)") . "\n";
 $detalle .= "  Fecha y hora de recepción: $fecha_txt\n";
