@@ -5,9 +5,9 @@
 //
 // Cada envío deja:
 //  1) un correo con los datos y el detalle del consentimiento
-//  2) un registro PERMANENTE del consentimiento (archivo JSON por línea,
+//  2) un registro del consentimiento (sin eliminacion automatica actualmente) (archivo JSON por línea,
 //     fuera de la carpeta pública), para poder demostrarlo ante una
-//     solicitud o fiscalización (Ley 19.628 modificada por Ley 21.719).
+//     solicitud o fiscalización (Ley 19.628 vigente; reforma 21.719 diferida).
 // ============================================
 
 date_default_timezone_set('America/Santiago');
@@ -20,7 +20,7 @@ $asunto_base   = "Nuevo contacto desde web Comercial Amerika SpA";
 // Debe coincidir con la versión publicada en privacidad.html.
 // Cada vez que cambies el texto del consentimiento: sube la versión (1.1, 2.0...)
 // y guarda una copia del texto anterior (ej. consentimientos/v1.0.txt).
-$version_consentimiento = "1.0";
+$version_consentimiento = "1.1";
 
 // MODO PRUEBA LOCAL: cuando abres el sitio desde tu propio computador (localhost),
 // el correo NO se envía: se guarda en registro_consentimientos/correos_prueba.txt
@@ -81,7 +81,7 @@ $fecha_iso = date("c");                    // 2026-11-02T14:35:10-03:00
 $fecha_txt = date("d-m-Y H:i:s") . " (hora de Chile)";
 $acepta_com = ($comunicaciones === "SI");
 
-// ---------- 1) Registro permanente del consentimiento ----------
+// ---------- 1) Registro temporal de consentimiento; depuracion CLI ----------
 $registro = array(
     "fecha_hora"                 => $fecha_iso,
     "version_texto"              => $version_consentimiento,
@@ -93,23 +93,34 @@ $registro = array(
 );
 
 $guardado = false;
-if (is_dir($carpeta_registro) || @mkdir($carpeta_registro, 0750, true)) {
-    $archivo = $carpeta_registro . "/consentimientos-" . date("Y") . ".jsonl";
-    $linea   = json_encode($registro, JSON_UNESCAPED_UNICODE) . "\n";
-    $guardado = (@file_put_contents($archivo, $linea, FILE_APPEND | LOCK_EX) !== false);
+if (is_dir($carpeta_registro) || @mkdir($carpeta_registro, 0700, true)) {
+    // Candado comun al registro y al proceso CLI de depuracion.
+    $candado = @fopen($carpeta_registro . "/consentimientos.lock", "c");
+    if ($candado && @flock($candado, LOCK_EX)) {
+        $archivo = $carpeta_registro . "/consentimientos-" . date("Y") . ".jsonl";
+        $linea = json_encode($registro, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) . "\n";
+        if (@file_put_contents($archivo, $linea, FILE_APPEND | LOCK_EX) === strlen($linea)) {
+            @chmod($archivo, 0600);
+            $guardado = true;
+        }
+        flock($candado, LOCK_UN);
+    }
+    if ($candado) fclose($candado);
 }
 if (!$guardado) {
-    // No bloqueamos al usuario, pero queda aviso en el log de errores y en el correo
-    error_log("AMERIKA: no se pudo escribir el registro de consentimiento en $carpeta_registro");
+    // No enviar datos personales si no podemos conservar la evidencia del consentimiento.
+    error_log("AMERIKA: fallo el registro del consentimiento; envio detenido.");
+    header("Location: ../contacto.html?error=1");
+    exit;
 }
 
 // ---------- 2) Correo ----------
-$detalle  = "Consentimiento (Ley 19.628 / Ley 21.719)\n";
+$detalle  = "Consentimiento (Ley 19.628 vigente)\n";
 $detalle .= "  Aceptación del tratamiento de datos: SI (casilla marcada por el usuario)\n";
 $detalle .= "  Comunicaciones comerciales: " . ($acepta_com ? "SI (autorizadas)" : "NO (no autorizadas)") . "\n";
 $detalle .= "  Fecha y hora de recepción: $fecha_txt\n";
 $detalle .= "  Versión del texto aceptado: $version_consentimiento\n";
-$detalle .= "  Registro permanente guardado: " . ($guardado ? "SI" : "NO - REVISAR EL SERVIDOR") . "\n";
+$detalle .= "  Registro del consentimiento guardado: " . ($guardado ? "SI" : "NO - REVISAR EL SERVIDOR") . "\n";
 
 $cuerpo  = "Nuevo mensaje desde el sitio web de Comercial Amerika SpA\n\n";
 $cuerpo .= "Perfil (Soy...): $perfil\n";
