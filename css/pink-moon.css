@@ -198,7 +198,8 @@ img {
   box-shadow: var(--shadow-md);
 }
 
-.card h4 {
+.card h3 {
+  font-size: 1.1rem;
   margin-bottom: 0.5rem;
 }
 
@@ -243,7 +244,7 @@ img {
   padding: 1rem;
 }
 
-.product-card h4 {
+.product-card h3 {
   font-size: 1.05rem;
   margin-bottom: 0.45rem;
 }

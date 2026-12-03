@@ -161,7 +161,8 @@
   border: 1px solid rgba(15, 23, 42, 0.05);
 }
 
-.mv-box h3 {
+.mv-box h2 {
+  font-size: 1.25rem;
   margin-bottom: 0.75rem;
   color: var(--color-navy);
 }

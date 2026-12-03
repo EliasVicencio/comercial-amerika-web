@@ -54,39 +54,42 @@
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/contacto.css">
 
+  
   <!-- DATOS ESTRUCTURADOS: CONTACTO -->
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ContactPage",
-  "@id": "https://www.comercialamerika.cl/contacto#webpage",
-  "url": "https://www.comercialamerika.cl/contacto",
-  "name": "Contáctanos | Comercial Amerika SpA",
-  "description": "Ponte en contacto con Comercial Amerika. Atendemos marcas y clientes interesados en nuestros productos y servicios.",
-  "inLanguage": "es-CL",
-  "publisher": {
-    "@id": "https://www.comercialamerika.cl/#organization"
-  },
-  "mainEntity": {
-    "@type": "Organization",
-    "@id": "https://www.comercialamerika.cl/#organization",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+56956100329",
-      "email": "contacto@comercialamerika.cl",
-      "contactType": "Atención comercial",
-      "availableLanguage": [
-        "Spanish",
-        "English"
-      ],
-      "areaServed": {
-        "@type": "Country",
-        "name": "Chile"
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://www.comercialamerika.cl/contacto#webpage",
+    "url": "https://www.comercialamerika.cl/contacto",
+    "name": "Contacto comercial y distribución | Comercial Amerika",
+    "description": "¿Buscas un distribuidor en Chile o incorporar nuevas marcas a tu negocio? Contacta al equipo comercial de Comercial Amerika.",
+    "inLanguage": "es-CL",
+    "isPartOf": {
+      "@id": "https://www.comercialamerika.cl/#website"
+    },
+    "publisher": {
+      "@id": "https://www.comercialamerika.cl/#organization"
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "@id": "https://www.comercialamerika.cl/#organization",
+      "name": "Comercial Amerika",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "@id": "https://www.comercialamerika.cl/#contactpoint",
+        "telephone": "+56956100329",
+        "email": "contacto@comercialamerika.cl",
+        "contactType": "Atención comercial",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Chile"
+        }
       }
     }
   }
-}
-</script>
+  </script>
+
 </head>
 
 <body>
@@ -446,7 +449,7 @@
 
         <!-- NAVEGACIÓN -->
         <div class="footer-column">
-          <h4 data-i18n="footer.nav.title">Navegación</h4>
+          <h2 data-i18n="footer.nav.title">Navegación</h2>
           <a href="index.html" data-i18n="nav.home">Inicio</a>
           <a href="nosotros.html" data-i18n="nav.about">Quiénes somos</a>
           <a href="nosotros.html#equipo" data-i18n="footer.team">Nuestro equipo</a>
@@ -455,7 +458,7 @@
 
         <!-- MARCAS -->
         <div class="footer-column">
-          <h4 data-i18n="footer.brands.title">Nuestras marcas</h4>
+          <h2 data-i18n="footer.brands.title">Nuestras marcas</h2>
           <a href="marcas.html" data-i18n="footer.allbrands">Todas nuestras marcas</a>
           <a href="drinkball.html">DrinkBall</a>
           <a href="pinkmoon.html">Pink Moon</a>
@@ -464,7 +467,7 @@
 
         <!-- INFORMACIÓN -->
         <div class="footer-column">
-          <h4 data-i18n="footer.info.title">Información</h4>
+          <h2 data-i18n="footer.info.title">Información</h2>
           <a href="privacidad.html" data-i18n="footer.privacy">Política de privacidad</a>
           <a href="cookies.html" data-i18n="footer.cookies">Política de cookies</a>
         </div>

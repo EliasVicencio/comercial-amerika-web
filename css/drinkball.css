@@ -615,7 +615,7 @@ html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
   color: var(--color-navy);
 }
 
-.product-card h4 {
+.product-card h3 {
   font-size: 1.05rem;
   margin-bottom: 0.35rem;
   color: var(--color-navy);
@@ -675,7 +675,7 @@ html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
   object-fit: cover;
 }
 
-.card h4 {
+.card h3 {
   font-size: 1.1rem;
   margin-bottom: 0.45rem;
 }

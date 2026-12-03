@@ -331,7 +331,7 @@ a.gb-card {
   border-left: 4px solid var(--color-green);
 }
 
-.country-manufacturer h3 {
+.country-manufacturer h2 {
   color: var(--color-navy);
   font-size: 1.7rem;
   margin-bottom: .5rem;
@@ -373,7 +373,7 @@ a.gb-card {
   letter-spacing: .12em;
 }
 
-.country-coming h3 {
+.country-coming h2 {
   color: var(--color-navy);
   font-size: 2rem;
   margin: .5rem 0;
@@ -612,7 +612,7 @@ a.gb-card {
   font-weight: 600;
 }
 
-.gb-card-content h3 {
+.gb-card-content h4 {
   margin: 0 0 0.5rem;
   color: #0D2240;
   font-size: 1.45rem;
@@ -650,7 +650,7 @@ a.gb-card {
     padding: 1rem 0.8rem;
   }
 
-  .gb-card-content h3 {
+  .gb-card-content h4 {
     font-size: 1.3rem;
   }
 }

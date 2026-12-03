@@ -58,42 +58,61 @@
   <link rel="stylesheet" href="css/index.css">
 
 
+  
   <!-- DATOS ESTRUCTURADOS: COMERCIAL AMERIKA -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://www.comercialamerika.cl/#organization",
-    "name": "Comercial Amerika",
-    "legalName": "Comercial Amerika SpA",
-    "url": "https://www.comercialamerika.cl/",
-    "logo": "https://www.comercialamerika.cl/img/logo.webp",
-    "description": "Empresa dedicada al desarrollo, posicionamiento y distribución de marcas de alimentos y bebidas en Chile, con más de 30 años de experiencia.",
-    "areaServed": {
-      "@type": "Country",
-      "name": "Chile"
-    },
-    "knowsAbout": [
-      "Distribución de alimentos y bebidas",
-      "Desarrollo de marcas de consumo masivo",
-      "Posicionamiento de marcas",
-      "Marketing y ejecución en punto de venta",
-      "Comercialización de productos"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.comercialamerika.cl/#organization",
+        "name": "Comercial Amerika",
+        "legalName": "Comercial Amerika SpA",
+        "url": "https://www.comercialamerika.cl/",
+        "logo": "https://www.comercialamerika.cl/img/logo.webp",
+        "description": "Empresa especializada en el desarrollo, importación, posicionamiento y distribución de marcas de alimentos y bebidas en Chile.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Chile"
+        },
+        "knowsAbout": [
+          "Importación de alimentos y bebidas",
+          "Distribución de productos de consumo masivo",
+          "Desarrollo de marcas",
+          "Posicionamiento comercial",
+          "Estrategia comercial por canal",
+          "Ejecución en punto de venta"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.comercialamerika.cl/#website",
+        "url": "https://www.comercialamerika.cl/",
+        "name": "Comercial Amerika",
+        "alternateName": "Comercial Amerika SpA",
+        "inLanguage": ["es-CL", "en", "pt-BR"],
+        "publisher": {
+          "@id": "https://www.comercialamerika.cl/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.comercialamerika.cl/#webpage",
+        "url": "https://www.comercialamerika.cl/",
+        "name": "Importación y distribución de marcas en Chile | Comercial Amerika",
+        "description": "Desarrollamos, importamos y distribuimos marcas de alimentos y bebidas en Chile, con estrategia comercial, posicionamiento y ejecución en punto de venta.",
+        "inLanguage": "es-CL",
+        "isPartOf": {
+          "@id": "https://www.comercialamerika.cl/#website"
+        },
+        "about": {
+          "@id": "https://www.comercialamerika.cl/#organization"
+        }
+      }
     ]
   }
-</script>
-
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Comercial Amerika",
-  "url": "https://www.comercialamerika.cl/",
-  "publisher": {
-    "@id": "https://www.comercialamerika.cl/#organization"
-  }
-}
-</script>
+  </script>
 
 </head>
 
@@ -308,28 +327,28 @@
       <div class="features-grid">
         <div class="feature-item">
           <div class="feature-icon"><i data-lucide="trending-up" aria-hidden="true"></i></div>
-          <h4 data-i18n="how.item1.title">Desarrollo y posicionamiento</h4>
+          <h3 data-i18n="how.item1.title">Desarrollo y posicionamiento</h3>
           <p data-i18n="how.item1.text">Fortalecemos la propuesta de cada marca, identificando su potencial y
             construyendo una estrategia para destacar y conectar con nuevos consumidores.</p>
         </div>
 
         <div class="feature-item">
           <div class="feature-icon"><i data-lucide="bar-chart-3" aria-hidden="true"></i></div>
-          <h4 data-i18n="how.item2.title">Expansión y oportunidades comerciales</h4>
+          <h3 data-i18n="how.item2.title">Expansión y oportunidades comerciales</h3>
           <p data-i18n="how.item2.text">Conectamos las marcas con nuevos mercados, canales y clientes, desarrollando
             oportunidades que impulsan su crecimiento y presencia comercial.</p>
         </div>
 
         <div class="feature-item">
           <div class="feature-icon"><i data-lucide="megaphone" aria-hidden="true"></i></div>
-          <h4 data-i18n="how.item3.title">Visibilidad y conexión con el consumidor</h4>
+          <h3 data-i18n="how.item3.title">Visibilidad y conexión con el consumidor</h3>
           <p data-i18n="how.item3.text">Potenciamos la presencia de cada marca mediante estrategias de exhibición,
             activaciones y acciones que generan reconocimiento y preferencia.</p>
         </div>
 
         <div class="feature-item">
           <div class="feature-icon"><i data-lucide="heart-handshake" aria-hidden="true"></i></div>
-          <h4 data-i18n="how.item4.title">Socios estratégicos de crecimiento</h4>
+          <h3 data-i18n="how.item4.title">Socios estratégicos de crecimiento</h3>
           <p data-i18n="how.item4.text">Trabajamos junto a cada marca con compromiso, cercanía y una gestión orientada
             a construir relaciones sólidas y resultados sostenibles.</p>
         </div>
@@ -394,7 +413,7 @@
 
         <!-- NAVEGACIÓN -->
         <div class="footer-column">
-          <h4 data-i18n="footer.nav.title">Navegación</h4>
+          <h2 data-i18n="footer.nav.title">Navegación</h2>
           <a href="index.html" data-i18n="nav.home">Inicio</a>
           <a href="nosotros.html" data-i18n="nav.about">Quiénes somos</a>
           <a href="nosotros.html#equipo" data-i18n="footer.team">Nuestro equipo</a>
@@ -403,7 +422,7 @@
 
         <!-- MARCAS -->
         <div class="footer-column">
-          <h4 data-i18n="footer.brands.title">Nuestras marcas</h4>
+          <h2 data-i18n="footer.brands.title">Nuestras marcas</h2>
           <a href="marcas.html" data-i18n="footer.allbrands">Todas nuestras marcas</a>
           <a href="drinkball.html">DrinkBall</a>
           <a href="pinkmoon.html">Pink Moon</a>
@@ -412,7 +431,7 @@
 
         <!-- INFORMACIÓN -->
         <div class="footer-column">
-          <h4 data-i18n="footer.info.title">Información</h4>
+          <h2 data-i18n="footer.info.title">Información</h2>
           <a href="privacidad.html" data-i18n="footer.privacy">Política de privacidad</a>
           <a href="cookies.html" data-i18n="footer.cookies">Política de cookies</a>
         </div>

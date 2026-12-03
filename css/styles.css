@@ -1391,7 +1391,7 @@ main, section, header, footer {
   gap: 0.85rem;
 }
 
-.footer-column h4 {
+.footer-column h2 {
   color: #ffffff;
   font-size: 0.95rem;
   margin-bottom: 0.35rem;
