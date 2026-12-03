@@ -7,7 +7,12 @@
  */
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 date_default_timezone_set('America/Santiago');
-$carpeta = getenv('AMERIKA_CONSENT_DIR') ?: dirname($_SERVER['DOCUMENT_ROOT'] ?? __DIR__) . '/registro_consentimientos';
+$carpeta = getenv('AMERIKA_CONSENT_DIR');
+// Ejecucion segura: la ruta privada DEBE configurarse explicitamente en cron.
+if (!$carpeta || !is_dir($carpeta) || realpath($carpeta) === false) {
+    fwrite(STDERR, "Defina AMERIKA_CONSENT_DIR con ruta absoluta privada\\n");
+    exit(1);
+}
 $meses = 24;
 if (!is_dir($carpeta) || !is_writable($carpeta)) { fwrite(STDERR, "Directorio no disponible\n"); exit(1); }
 $lock = fopen($carpeta . '/consentimientos.lock', 'c');
