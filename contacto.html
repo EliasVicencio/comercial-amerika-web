@@ -212,7 +212,7 @@
         <!-- Aviso que main.js muestra según la URL: ?enviado=1 o ?error=1 -->
         <div id="formAlert" class="form-alert"></div>
 
-        <form action="php/enviar.php" method="POST">
+        <form id="contactForm" action="php/enviar.php" method="POST">
           <!-- Campo antispam: los visitantes no deben completarlo. -->
           <div aria-hidden="true"
             style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
@@ -235,21 +235,21 @@
           <div class="form-row">
             <div class="form-group">
               <label for="nombre" data-i18n="contact.form.name">Nombre</label>
-              <input type="text" name="nombre" id="nombre" required data-i18n-placeholder="contact.ph.name"
-                placeholder="Tu nombre">
+              <input type="text" name="nombre" id="nombre" required maxlength="200" autocomplete="name"
+                data-i18n-placeholder="contact.ph.name" placeholder="Tu nombre">
             </div>
             <div class="form-group">
               <label for="empresa" data-i18n="contact.form.company">Empresa</label>
-              <input type="text" name="empresa" id="empresa" data-i18n-placeholder="contact.ph.company"
-                placeholder="Nombre de tu empresa">
+              <input type="text" name="empresa" id="empresa" maxlength="200" autocomplete="organization"
+                data-i18n-placeholder="contact.ph.company" placeholder="Nombre de tu empresa">
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
               <label for="cargo" data-i18n="contact.form.cargo">Cargo</label>
-              <input type="text" name="cargo" id="cargo" data-i18n-placeholder="contact.ph.cargo"
-                placeholder="Ej: Jefe de compras">
+              <input type="text" name="cargo" id="cargo" maxlength="200" autocomplete="organization-title"
+                data-i18n-placeholder="contact.ph.cargo" placeholder="Ej: Jefe de compras">
             </div>
             <div class="form-group">
               <label for="pais" data-i18n="contact.form.country">País</label>
@@ -265,19 +265,19 @@
           <div class="form-row">
             <div class="form-group">
               <label for="email" data-i18n="contact.form.email">Correo</label>
-              <input type="email" name="email" id="email" required data-i18n-placeholder="contact.ph.email"
-                placeholder="correo@empresa.com">
+              <input type="email" name="email" id="email" required maxlength="254" autocomplete="email"
+                data-i18n-placeholder="contact.ph.email" placeholder="correo@empresa.com">
             </div>
             <div class="form-group">
               <label for="telefono" data-i18n="contact.form.phone">Teléfono</label>
-              <input type="tel" name="telefono" id="telefono" data-i18n-placeholder="contact.ph.phone"
-                placeholder="+56 9 ...">
+              <input type="tel" name="telefono" id="telefono" maxlength="50" autocomplete="tel"
+                data-i18n-placeholder="contact.ph.phone" placeholder="+56 9 ...">
             </div>
           </div>
 
           <div class="form-group">
             <label for="mensaje" data-i18n="contact.form.message">Mensaje</label>
-            <textarea name="mensaje" id="mensaje" required data-i18n-placeholder="contact.ph.message"
+            <textarea name="mensaje" id="mensaje" required maxlength="5000" data-i18n-placeholder="contact.ph.message"
               placeholder="Cuéntanos qué buscas: distribuir una marca (fabricantes) o comprar nuestros productos (clientes)"></textarea>
           </div>
 

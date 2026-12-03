@@ -11,6 +11,7 @@
 // ============================================
 
 date_default_timezone_set('America/Santiago');
+require_once __DIR__ . '/rate_limit.php';
 
 // ---------- CONFIGURACIÓN: CAMBIA ESTOS VALORES ----------
 $destinatario  = "contacto@comercialamerika.cl";   // Donde recibes los mensajes
@@ -43,14 +44,37 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     exit;
 }
 
-// Lee un campo como texto limpio (sin etiquetas) y con largo máximo
-function campo($nombre, $max = 200, $una_linea = true) {
-    if (!isset($_POST[$nombre]) || !is_string($_POST[$nombre])) return "";
-    $v = trim(strip_tags($_POST[$nombre]));
-    if ($una_linea) $v = trim(preg_replace('/[\r\n\t]+/', ' ', $v)); // evita inyección en cabeceras
-    // Recorta por caracteres (UTF-8) sin depender de la extensión mbstring
-    return preg_match('/^.{0,' . (int)$max . '}/su', $v, $m) ? $m[0] : $v;
+
+// Lee y valida los campos recibidos.
+function campo($nombre, $max = 200, $una_linea = true)
+{
+    if (!array_key_exists($nombre, $_POST)) {
+        return "";
+    }
+
+    $valor = $_POST[$nombre];
+
+    if (
+        !is_string($valor) ||
+        preg_match('//u', $valor) !== 1 ||
+        strlen($valor) > $max * 4 ||
+        preg_match('/^.{0,' . (int)$max . '}$/suD', $valor) !== 1
+    ) {
+        header("Location: ../contacto.html?error=1");
+        exit;
+    }
+
+    $valor = trim(strip_tags($valor));
+
+    if ($una_linea) {
+        $valor = trim(
+            preg_replace('/[\r\n\t]+/', ' ', $valor)
+        );
+    }
+
+    return $valor;
 }
+
 
 // Anti-spam: campo oculto "sitio_web" que un humano nunca llena.
 // (Agrega en el formulario: <input type="text" name="sitio_web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px">)
@@ -63,16 +87,46 @@ $perfil         = campo("perfil");
 $nombre         = campo("nombre");
 $empresa        = campo("empresa");
 $cargo          = campo("cargo");
-$email          = filter_var(campo("email"), FILTER_SANITIZE_EMAIL);
+$email          = campo("email", 254);
 $telefono       = campo("telefono", 50);
 $pais           = campo("pais", 60);
 $mensaje        = campo("mensaje", 5000, false);
 $privacidad     = campo("privacidad", 5);       // "SI" si acepta el tratamiento (obligatoria)
 $comunicaciones = campo("comunicaciones", 5);   // "SI" si autoriza comunicaciones comerciales (opcional)
 
-// Validación: sin consentimiento principal no se procesa nada
-if ($nombre === "" || $email === "" || $mensaje === ""
-    || !filter_var($email, FILTER_VALIDATE_EMAIL) || $privacidad !== "SI") {
+
+// ---------- VALIDACIÓN DE DATOS ----------
+
+$perfiles_validos = [
+    "Marca o fabricante",
+    "Cliente: supermercado, almacén, HORECA",
+    "Proveedor de servicios"
+];
+
+$paises_validos = [
+    "Chile",
+    "Perú",
+    "Argentina",
+    "Otro"
+];
+
+if (
+    $nombre === "" ||
+    $email === "" ||
+    $mensaje === "" ||
+    !filter_var($email, FILTER_VALIDATE_EMAIL) ||
+    !in_array($perfil, $perfiles_validos, true) ||
+    !in_array($pais, $paises_validos, true) ||
+    $privacidad !== "SI" ||
+    !in_array($comunicaciones, ["", "SI"], true)
+) {
+    header("Location: ../contacto.html?error=1");
+    exit;
+}
+
+// ---------- CONTROL DE ENVÍOS REPETITIVOS ----------
+
+if (!permitirEnvio($carpeta_registro, 5, 600)) {
     header("Location: ../contacto.html?error=1");
     exit;
 }

@@ -2748,4 +2748,67 @@
   } else {
     init();
   }
+
+
+// ============================================
+// CONTACTO - PREVENCIÓN DE ENVÍOS DUPLICADOS
+// ============================================
+
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("contactForm");
+
+  if (!form) return;
+
+  const boton = form.querySelector('button[type="submit"]');
+
+  if (!boton) return;
+
+  let enviando = false;
+  const textoOriginal = boton.textContent;
+
+  const textos = {
+    es: "Enviando mensaje...",
+    en: "Sending message...",
+    pt: "Enviando mensagem..."
+  };
+
+  form.addEventListener("submit", function (event) {
+    if (enviando) {
+      event.preventDefault();
+      return;
+    }
+
+    enviando = true;
+
+    const idioma = document.documentElement.lang
+      .toLowerCase()
+      .split("-")[0];
+
+    boton.disabled = true;
+    boton.setAttribute("aria-busy", "true");
+    boton.textContent = textos[idioma] || textos.es;
+  });
+
+  // Restablecer el botón al volver mediante el navegador.
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted && enviando) {
+      enviando = false;
+      boton.disabled = false;
+      boton.removeAttribute("aria-busy");
+
+      const idioma = document.documentElement.lang
+        .toLowerCase()
+        .split("-")[0];
+
+      const originales = {
+        es: "Enviar mensaje",
+        en: "Send message",
+        pt: "Enviar mensagem"
+      };
+
+      boton.textContent = originales[idioma] || textoOriginal;
+    }
+  });
+});
+
 })();

@@ -573,3 +573,11 @@ html[data-lang="en"] .lang-switch .lang-en {
     grid-template-columns: 1fr;
   }
 }
+
+/* Estado de envío del formulario */
+
+#contactForm button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  pointer-events: none;
+}
