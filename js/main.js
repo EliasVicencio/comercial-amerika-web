@@ -328,7 +328,7 @@
       'db.occ3.ph': '[FOTO: lata en la góndola o cooler de conveniencia]',
       'db.cta2.title': '¿Quieres vender DrinkBall en tu negocio?',
       'db.label': 'Cócteles Listos para Beber (RTD) · Comary',
-      'db.signature': 'Una marca Comary · Comercializada en Chile por Comercial Amerika',
+      'db.signature': 'Importa y distribuye: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Región Metropolitana, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirigiendo a formulario de contacto Comercial Amerika...',
       'db.abv': "Graduación alcohólica: 10%–14% vol.",
@@ -365,7 +365,7 @@
       'pm.tagline': '"Ligero, refrescante y hecho para celebrar." Una propuesta pensada para transformar los encuentros cotidianos en momentos especiales, con una personalidad fresca y llena de estilo.',
       'pm.abv': "Graduación alcohólica: 6% vol.",
       'pm.exclusive': 'Exclusiva Chile: Comercial Amerika',
-      'pm.signature': 'Una marca Comary · Distribuida en Chile por Comercial Amerika',
+      'pm.signature': 'Importa y distribuye: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Región Metropolitana, Chile.',
       'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
       'pm.promo.badge': 'Comary Brasil • Desde 1952',
       'pm.promo.title': 'Más color, brillo y actitud en cada brindis',
@@ -892,7 +892,7 @@
       'db.occ3.ph': '[PHOTO: can on the shelf or in a convenience cooler]',
       'db.cta2.title': 'Want to sell DrinkBall in your business?',
       'db.label': 'Ready-to-Drink Cocktails (RTD) · Comary',
-      'db.signature': 'A Comary brand · Marketed in Chile by Comercial Amerika',
+      'db.signature': 'Imported and distributed by: Comercial Amerika SpA · Tax ID 78.474.378-0 · Colina, Metropolitan Region, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirecting to the Comercial Amerika contact form...',
       'db.ed.flavors': '10 Flavors',
@@ -929,7 +929,7 @@
       'pm.tagline': '"Light, refreshing and made to celebrate." An offering designed to turn everyday gatherings into special moments, with a fresh personality full of style.',
       'pm.abv': "Alcohol content: 6% vol.",
       'pm.exclusive': 'Exclusive in Chile: Comercial Amerika',
-      'pm.signature': 'A Comary brand · Distributed in Chile by Comercial Amerika',
+      'pm.signature': 'Imported and distributed by: Comercial Amerika SpA · Tax ID 78.474.378-0 · Colina, Metropolitan Region, Chile.',
       'pm.caption': 'PINK MOON · MOMENTS TO CELEBRATE',
       'pm.promo.badge': 'Comary Brazil • Since 1952',
       'pm.promo.title': 'More color, sparkle and attitude in every toast',
@@ -1598,7 +1598,7 @@
 
       // ---------- Informações comerciais ----------
       'db.label': 'Coquetéis Prontos para Beber (RTD) · Comary',
-      'db.signature': 'Uma marca Comary · Comercializada no Chile pela Comercial Amerika',
+      'db.signature': 'Importa e distribui: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Região Metropolitana, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
 
       'db.abv': "Teor alcoólico: 10%–14% vol.",
@@ -1616,7 +1616,7 @@
       'pm.abv': "Teor alcoólico: 6% vol.",
       'pm.exclusive': 'Exclusividade no Chile: Comercial Amerika',
 
-      'pm.signature': 'Uma marca Comary · Distribuída no Chile pela Comercial Amerika',
+      'pm.signature': 'Importa e distribui: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Região Metropolitana, Chile.',
       'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
 
       // ---------- Apresentação ----------
