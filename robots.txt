@@ -1,5 +1,7 @@
-
 User-agent: *
 Allow: /
+
+Disallow: /php/
+Disallow: /docs/
 
 Sitemap: https://www.comercialamerika.cl/sitemap.xml
