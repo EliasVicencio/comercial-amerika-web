@@ -213,6 +213,11 @@
         <div id="formAlert" class="form-alert"></div>
 
         <form action="php/enviar.php" method="POST">
+          <!-- Campo antispam: los visitantes no deben completarlo. -->
+          <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
+            <label for="sitio_web">Sitio web (dejar vacío)</label>
+            <input type="text" name="sitio_web" id="sitio_web" tabindex="-1" autocomplete="off">
+          </div>
 
           <!-- 1) ¿Quién escribe? Campo "Soy…" para segmentar el mensaje.
                El <option> traducido mantiene el value en español para el PHP. -->
