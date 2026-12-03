@@ -47,22 +47,30 @@
       'wa.aria': 'Escríbenos por WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
-      'page.index.title': 'Desarrollo y distribución de marcas de consumo masivo | Comercial Amerika SpA',
-      'page.index.desc': 'Potenciamos marcas de alimentos y bebidas en Chile: desarrollo, posicionamiento, distribución y ejecución en punto de venta. Más de 30 años de experiencia.',
-      'page.brands.title': 'Nuestras marcas | Comercial Amerika SpA',
-      'page.brands.desc': 'Portafolio de marcas de Comercial Amerika: DrinkBall y Pink Moon, cócteles listos para beber de Comary, Brasil. Desarrollo de marcas y distribución en Chile.',
-      'page.about.title': 'Quiénes somos | Comercial Amerika SpA',
-      'page.about.desc': 'Potenciadora de marcas de consumo masivo con más de 30 años de experiencia. Conoce la historia de Comercial Amerika SpA, su misión, visión y valores.',
-      'page.route.title': 'Route to market | Comercial Amerika SpA',
-      'page.route.desc': 'Llevamos tu marca del origen a la góndola: importación, normativa, estrategia por canal, distribución y activación en el punto de venta. Una sola contraparte para todo el camino.',
-      'page.contact.title': 'Contáctanos | Comercial Amerika SpA',
-      'page.contact.desc': 'Contáctanos: si eres una marca que busca distribuidor o un cliente que quiere comprar, te respondemos en menos de 24 horas hábiles. Colina, Región Metropolitana, Chile.',
-      'page.team.title': 'Equipo directivo | Comercial Amerika SpA',
-      'page.team.desc': 'Conoce al equipo directivo de Comercial Amerika SpA y a las personas detrás de nuestras marcas.',
-      'page.drinkball.title': 'DrinkBall | Comercial Amerika SpA',
-      'page.drinkball.desc': 'DrinkBall: cócteles listos para beber (RTD) de Comary, Brasil, distribuidos en exclusividad para Chile por Comercial Amerika. Innovación y actitud.',
-      'page.pinkmoon.title': 'Pink Moon | Comercial Amerika SpA',
-      'page.pinkmoon.desc': 'Pink Moon: bebida frisante de Comary, Brasil, distribuida en exclusividad para Chile por Comercial Amerika. Experiencia y estilo.',
+      
+      'page.index.title': 'Importación y distribución de marcas en Chile | Comercial Amerika',
+      'page.index.desc': 'Desarrollamos, importamos y distribuimos marcas de alimentos y bebidas en Chile, con estrategia comercial, posicionamiento y ejecución en punto de venta.',
+
+      'page.brands.title': 'Portafolio de marcas | Comercial Amerika',
+      'page.brands.desc': 'Conoce nuestro portafolio de marcas de alimentos y bebidas: DrinkBall, Pink Moon, Comary y Vieira. Desarrollo y distribución de marcas en Chile.',
+
+      'page.about.title': 'Quiénes somos | Comercial Amerika',
+      'page.about.desc': 'Conoce Comercial Amerika, empresa especializada en el desarrollo y posicionamiento de marcas de consumo masivo en Chile. Nuestra historia, misión y valores.',
+
+      'page.route.title': 'Desarrollo y distribución de marcas | Comercial Amerika',
+      'page.route.desc': 'Soluciones para marcas en Chile: importación, gestión normativa, estrategia comercial por canal, distribución y ejecución en punto de venta.',
+
+      'page.contact.title': 'Contacto comercial y distribución | Comercial Amerika',
+      'page.contact.desc': '¿Buscas un distribuidor en Chile o incorporar nuevas marcas a tu negocio? Contacta al equipo comercial de Comercial Amerika.',
+
+      'page.team.title': 'Equipo directivo | Comercial Amerika',
+      'page.team.desc': 'Conoce al equipo directivo de Comercial Amerika y a las personas que lideran el desarrollo y la distribución de nuestras marcas.',
+
+      'page.drinkball.title': 'DrinkBall Chile – Cócteles RTD | Comercial Amerika',
+      'page.drinkball.desc': 'Conoce DrinkBall, marca brasileña de cócteles listos para beber de Comary. Portafolio e información comercial para distribuidores y negocios en Chile.',
+
+      'page.pinkmoon.title': 'Pink Moon Chile – Bebidas frisantes | Comercial Amerika',
+      'page.pinkmoon.desc': 'Conoce Pink Moon, marca brasileña de bebidas frisantes de Comary. Portafolio e información comercial para distribuidores y negocios en Chile.',
 
       // ---------- Inicio ----------
       'hero.label': 'Chile · Perú · Argentina',
@@ -611,22 +619,30 @@
       'wa.aria': 'Message us on WhatsApp',
 
       // ---------- Page titles / SEO ----------
-      'page.index.title': 'Development and distribution of consumer brands | Comercial Amerika SpA',
-      'page.index.desc': 'We empower food and beverage brands in Chile: development, positioning, distribution and point-of-sale execution. Over 30 years of experience.',
-      'page.brands.title': 'Our brands | Comercial Amerika SpA',
-      'page.brands.desc': 'Comercial Amerika brand portfolio: DrinkBall and Pink Moon, ready-to-drink cocktails from Comary, Brazil. Brand development and distribution in Chile.',
-      'page.about.title': 'About us | Comercial Amerika SpA',
-      'page.about.desc': 'Brand accelerator with more than 30 years of experience developing, positioning and growing consumer brands in Chile. Meet Comercial Amerika SpA\'s story, mission, vision and values.',
-      'page.route.title': 'Route to market | Comercial Amerika SpA',
-      'page.route.desc': 'We take your brand from origin to shelf: importing, regulations, channel strategy, distribution and point-of-sale activation. One partner for the whole journey.',
-      'page.contact.title': 'Contact us | Comercial Amerika SpA',
-      'page.contact.desc': 'Contact us: whether you are a brand looking for a distributor or a customer looking to buy, we reply within 24 business hours. Colina, Metropolitan Region, Chile.',
-      'page.team.title': 'Management team | Comercial Amerika SpA',
-      'page.team.desc': 'Meet the management team of Comercial Amerika SpA and the people behind our brands.',
-      'page.drinkball.title': 'DrinkBall | Comercial Amerika SpA',
-      'page.drinkball.desc': 'DrinkBall: ready-to-drink cocktails (RTD) from Comary, Brazil, distributed exclusively in Chile by Comercial Amerika. Innovation and attitude.',
-      'page.pinkmoon.title': 'Pink Moon | Comercial Amerika SpA',
-      'page.pinkmoon.desc': 'Pink Moon: frisante sparkling drink from Comary, Brazil, distributed exclusively in Chile by Comercial Amerika. Experience and style.',
+      
+      'page.index.title': 'Brand Import and Distribution in Chile | Comercial Amerika',
+      'page.index.desc': 'We develop, import and distribute food and beverage brands in Chile through commercial strategy, brand positioning and point-of-sale execution.',
+
+      'page.brands.title': 'Brand Portfolio | Comercial Amerika',
+      'page.brands.desc': 'Discover our food and beverage brand portfolio: DrinkBall, Pink Moon, Comary and Vieira. Brand development and distribution in Chile.',
+
+      'page.about.title': 'About Us | Comercial Amerika',
+      'page.about.desc': 'Meet Comercial Amerika, a company specializing in consumer brand development and positioning in Chile. Discover our history, mission and values.',
+
+      'page.route.title': 'Brand Development and Distribution | Comercial Amerika',
+      'page.route.desc': 'Solutions for brands in Chile: importing, regulatory management, channel strategy, distribution and point-of-sale execution.',
+
+      'page.contact.title': 'Commercial and Distribution Inquiries | Comercial Amerika',
+      'page.contact.desc': 'Looking for a distributor in Chile or new brands for your business? Get in touch with the Comercial Amerika sales team.',
+
+      'page.team.title': 'Management Team | Comercial Amerika',
+      'page.team.desc': 'Meet the Comercial Amerika management team and the people leading the development and distribution of our brands.',
+
+      'page.drinkball.title': 'DrinkBall Chile – RTD Cocktails | Comercial Amerika',
+      'page.drinkball.desc': 'Discover DrinkBall, a Brazilian ready-to-drink cocktail brand from Comary. Product portfolio and commercial information for businesses in Chile.',
+
+      'page.pinkmoon.title': 'Pink Moon Chile – Sparkling Beverages | Comercial Amerika',
+      'page.pinkmoon.desc': 'Discover Pink Moon, a Brazilian lightly sparkling beverage brand from Comary. Product portfolio and commercial information for businesses in Chile.',
 
       // ---------- Home ----------
       'hero.label': 'Chile · Peru · Argentina',
@@ -1178,22 +1194,30 @@
       'wa.aria': 'Fale conosco pelo WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
-      'page.index.title': 'Desenvolvimento e distribuição de marcas de bens de consumo | Comercial Amerika SpA',
-      'page.index.desc': 'Impulsionamos marcas de alimentos e bebidas no Chile: desenvolvimento, posicionamento, distribuição e execução no ponto de venda. Mais de 30 anos de experiência.',
-      'page.brands.title': 'Nossas marcas | Comercial Amerika SpA',
-      'page.brands.desc': 'Portfólio de marcas da Comercial Amerika: DrinkBall e Pink Moon, bebidas prontas para beber da Comary, Brasil. Desenvolvimento de marcas e distribuição no Chile.',
-      'page.about.title': 'Quem somos | Comercial Amerika SpA',
-      'page.about.desc': 'Empresa especializada no desenvolvimento de marcas de bens de consumo, com mais de 30 anos de experiência. Conheça nossa história, missão, visão e valores.',
-      'page.route.title': 'Route to market | Comercial Amerika SpA',
-      'page.route.desc': 'Levamos sua marca da origem à gôndola: importação, regulamentação, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro para toda a jornada.',
-      'page.contact.title': 'Fale conosco | Comercial Amerika SpA',
-      'page.contact.desc': 'Entre em contato: se você representa uma marca que procura um distribuidor ou um cliente que deseja comprar, respondemos em menos de 24 horas úteis. Colina, Região Metropolitana, Chile.',
-      'page.team.title': 'Equipe executiva | Comercial Amerika SpA',
-      'page.team.desc': 'Conheça a equipe executiva da Comercial Amerika SpA e as pessoas por trás de nossas marcas.',
-      'page.drinkball.title': 'DrinkBall | Comercial Amerika SpA',
-      'page.drinkball.desc': 'DrinkBall: coquetéis prontos para beber (RTD) da Comary, Brasil, distribuídos com exclusividade no Chile pela Comercial Amerika. Inovação e atitude.',
-      'page.pinkmoon.title': 'Pink Moon | Comercial Amerika SpA',
-      'page.pinkmoon.desc': 'Pink Moon: bebida frisante da Comary, Brasil, distribuída com exclusividade no Chile pela Comercial Amerika. Experiência e estilo.',
+      
+      'page.index.title': 'Importação e distribuição de marcas no Chile | Comercial Amerika',
+      'page.index.desc': 'Desenvolvemos, importamos e distribuímos marcas de alimentos e bebidas no Chile, com estratégia comercial, posicionamento e execução no ponto de venda.',
+
+      'page.brands.title': 'Portfólio de marcas | Comercial Amerika',
+      'page.brands.desc': 'Conheça nosso portfólio de marcas de alimentos e bebidas: DrinkBall, Pink Moon, Comary e Vieira. Desenvolvimento e distribuição de marcas no Chile.',
+
+      'page.about.title': 'Quem somos | Comercial Amerika',
+      'page.about.desc': 'Conheça a Comercial Amerika, empresa especializada no desenvolvimento e posicionamento de marcas de bens de consumo no Chile. Nossa história, missão e valores.',
+
+      'page.route.title': 'Desenvolvimento e distribuição de marcas | Comercial Amerika',
+      'page.route.desc': 'Soluções para marcas no Chile: importação, gestão regulatória, estratégia comercial por canal, distribuição e execução no ponto de venda.',
+
+      'page.contact.title': 'Contato comercial e distribuição | Comercial Amerika',
+      'page.contact.desc': 'Procura um distribuidor no Chile ou novas marcas para seu negócio? Entre em contato com a equipe comercial da Comercial Amerika.',
+
+      'page.team.title': 'Equipe executiva | Comercial Amerika',
+      'page.team.desc': 'Conheça a equipe executiva da Comercial Amerika e as pessoas que lideram o desenvolvimento e a distribuição de nossas marcas.',
+
+      'page.drinkball.title': 'DrinkBall Chile – Coquetéis RTD | Comercial Amerika',
+      'page.drinkball.desc': 'Conheça DrinkBall, marca brasileira de coquetéis prontos para beber da Comary. Portfólio e informações comerciais para empresas no Chile.',
+
+      'page.pinkmoon.title': 'Pink Moon Chile – Bebidas frisantes | Comercial Amerika',
+      'page.pinkmoon.desc': 'Conheça Pink Moon, marca brasileira de bebidas frisantes da Comary. Portfólio e informações comerciais para empresas no Chile.',
 
       // ---------- Página inicial ----------
       'hero.label': 'Chile · Peru · Argentina',
