@@ -1861,3 +1861,8 @@ html[data-lang="en"] .lang-switch summary .lang-current.lang-en {
   }
 
 }
+
+.brand-hero > .sanitary-warning {
+  border: 2px solid #ffffff;
+  box-sizing: border-box;
+}
