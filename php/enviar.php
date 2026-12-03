@@ -81,7 +81,7 @@ $fecha_iso = date("c");                    // 2026-11-02T14:35:10-03:00
 $fecha_txt = date("d-m-Y H:i:s") . " (hora de Chile)";
 $acepta_com = ($comunicaciones === "SI");
 
-// ---------- 1) Registro permanente del consentimiento ----------
+// ---------- 1) Registro temporal de consentimiento; depuracion CLI ----------
 $registro = array(
     "fecha_hora"                 => $fecha_iso,
     "version_texto"              => $version_consentimiento,
@@ -93,14 +93,25 @@ $registro = array(
 );
 
 $guardado = false;
-if (is_dir($carpeta_registro) || @mkdir($carpeta_registro, 0750, true)) {
-    $archivo = $carpeta_registro . "/consentimientos-" . date("Y") . ".jsonl";
-    $linea   = json_encode($registro, JSON_UNESCAPED_UNICODE) . "\n";
-    $guardado = (@file_put_contents($archivo, $linea, FILE_APPEND | LOCK_EX) !== false);
+if (is_dir($carpeta_registro) || @mkdir($carpeta_registro, 0700, true)) {
+    // Candado comun al registro y al proceso CLI de depuracion.
+    $candado = @fopen($carpeta_registro . "/consentimientos.lock", "c");
+    if ($candado && @flock($candado, LOCK_EX)) {
+        $archivo = $carpeta_registro . "/consentimientos-" . date("Y") . ".jsonl";
+        $linea = json_encode($registro, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) . "\n";
+        if (@file_put_contents($archivo, $linea, FILE_APPEND | LOCK_EX) === strlen($linea)) {
+            @chmod($archivo, 0600);
+            $guardado = true;
+        }
+        flock($candado, LOCK_UN);
+    }
+    if ($candado) fclose($candado);
 }
 if (!$guardado) {
-    // No bloqueamos al usuario, pero queda aviso en el log de errores y en el correo
-    error_log("AMERIKA: no se pudo escribir el registro de consentimiento en $carpeta_registro");
+    // No enviar datos personales si no podemos conservar la evidencia del consentimiento.
+    error_log("AMERIKA: fallo el registro del consentimiento; envio detenido.");
+    header("Location: ../contacto.html?error=1");
+    exit;
 }
 
 // ---------- 2) Correo ----------
@@ -109,7 +120,7 @@ $detalle .= "  Aceptación del tratamiento de datos: SI (casilla marcada por el 
 $detalle .= "  Comunicaciones comerciales: " . ($acepta_com ? "SI (autorizadas)" : "NO (no autorizadas)") . "\n";
 $detalle .= "  Fecha y hora de recepción: $fecha_txt\n";
 $detalle .= "  Versión del texto aceptado: $version_consentimiento\n";
-$detalle .= "  Registro permanente guardado: " . ($guardado ? "SI" : "NO - REVISAR EL SERVIDOR") . "\n";
+$detalle .= "  Registro del consentimiento guardado: " . ($guardado ? "SI" : "NO - REVISAR EL SERVIDOR") . "\n";
 
 $cuerpo  = "Nuevo mensaje desde el sitio web de Comercial Amerika SpA\n\n";
 $cuerpo .= "Perfil (Soy...): $perfil\n";
