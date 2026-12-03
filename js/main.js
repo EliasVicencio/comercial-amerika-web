@@ -144,9 +144,9 @@
       'about.ded5.title': 'Ejecución en el punto de venta',
       'about.ded5.text': 'Activamos la marca donde se decide la compra: lanzamientos, degustaciones, exhibiciones y trade marketing para que rote y se vuelva a comprar.',
       'about.mission': 'Misión',
-      'about.mission.text': 'Impulsamos marcas de alimentos y bebidas para que alcancen su máximo potencial. Combinamos estrategia comercial, ejecución en terreno y una relación cercana para conectar productos de calidad con los consumidores que los buscan, generando valor para nuestros clientes, aliados y equipos.',
+      'about.mission.text': "Brindar soluciones comerciales de alto valor, por medio de un servicio excepcional y una gestión eficiente de ventas, conectando productos de calidad con las necesidades de nuestros clientes y consumidores, para garantizar su satisfacción.",
       'about.vision': 'Visión',
-      'about.vision.text': 'Ser la potenciadora de marcas de referencia en Chile y la región, reconocida por convertir marcas con potencial en negocios sólidos y por la calidad de las relaciones que construimos con fabricantes, clientes y consumidores.',
+      'about.vision.text': "Ser referente en excelencia comercial, tanto en el mercado nacional como internacional, reconocidos por nuestra capacidad en el desarrollo y posicionamiento de marcas, la innovación en ventas y la fidelización de nuestros clientes y consumidores.",
       'about.why.title': 'Por qué Amerika',
       'about.why.text': 'Nuestra diferencia no está en <em>qué</em> vendemos, sino en <em>cómo</em> hacemos crecer una marca. Combinamos inteligencia de mercado, velocidad para detectar tendencias y una relación de asesoría —no solo de venta— con las marcas y los clientes con los que trabajamos.',
       'about.why1': 'Inteligencia de mercado',
@@ -305,7 +305,7 @@
       'db.f2.name': 'Mate Limao Spritz',
       'db.f2.desc': 'Hojas de mate y limón · Clásicos',
       'db.f3.name': 'Torta de Limao',
-      'db.f3.desc': 'Crema Chantilly y Limón · Tropical',
+      'db.f3.desc': "Crema chantilly y limón · Cremosos",
       'db.f4.name': 'Caipiríssima',
       'db.f4.desc': 'Limón y menta · El clásico brasileño listo para servir.',
       'db.f5.name': 'Summer Blue',
@@ -331,7 +331,7 @@
       'db.signature': 'Una marca Comary · Comercializada en Chile por Comercial Amerika',
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirigiendo a formulario de contacto Comercial Amerika...',
-      'db.abv': '⚠ Graduación alcohólica: 10% - 14% Vol.',
+      'db.abv': "Graduación alcohólica: 10%–14% vol.",
       'db.format': 'Formato oficial: 300 ml · Exclusiva Chile: Comercial Amerika',
       'db.explore': 'Ver los 10 sabores',
       'db.port.label': 'Portafolio Oficial Comary',
@@ -358,12 +358,12 @@
       'db.f9.name': 'Milkshake Morango',
       'db.f9.desc': 'Frutilla cremosa · Dulzor equilibrado y cuerpo suave.',
       'db.f10.name': 'Doce de Leite',
-      'db.f10.desc': 'Manjar · El favorito latinoamericano hecho cóctel cremoso.',
+      'db.f10.desc': "Doce de Leite · Manjar cremoso",
 
       // ---------- Pink Moon ----------
-      'pm.label': 'Vinos Frisantes & Lifestyle · Comary',
+      'pm.label': "Bebidas frisantes · Comary",
       'pm.tagline': '"Ligero, refrescante y hecho para celebrar." Una propuesta pensada para transformar los encuentros cotidianos en momentos especiales, con una personalidad fresca y llena de estilo.',
-      'pm.abv': '⚠ Graduación alcohólica: 6% Vol.',
+      'pm.abv': "Graduación alcohólica: 6% vol.",
       'pm.exclusive': 'Exclusiva Chile: Comercial Amerika',
       'pm.signature': 'Una marca Comary · Distribuida en Chile por Comercial Amerika',
       'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
@@ -535,8 +535,8 @@
       'close.text': 'Cuéntanos de tu producto y te mostramos cómo llevarlo a la góndola en Chile.',
       'route.map.title': 'Chile · proyección Perú y Argentina',
       'route.map.sub': 'Centro Operativo Principal: Colina, Región Metropolitana',
-      'about.mission.short': 'Potenciamos marcas de calidad para que crezcan, se posicionen y lleguen a más consumidores.',
-      'about.vision.short': 'Ser la potenciadora de marcas de referencia en Chile y la región.',
+      'about.mission.short': "Conectamos productos de calidad con las personas, con servicio excepcional y ventas eficientes.",
+      'about.vision.short': "Ser referentes en excelencia comercial, dentro y fuera de Chile.",
       'about.values.title': 'Nuestros valores',
       'about.v1.title': 'Excelencia',
       'about.v1.text': 'Hacemos las cosas bien, con método, medición y estándares altos.',
@@ -574,6 +574,8 @@
       'gb.coming.desc': 'Estamos explorando nuevas oportunidades y marcas para seguir conectando mercados.',
       // ---------- Advertencia sanitaria Ley 21.363 ----------
       'legal.warning.aria': 'Advertencia sanitaria',
+      'legal.importer': "Importa y distribuye: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Región Metropolitana, Chile.",
+      'legal.minor': "Venta prohibida a menores de 18 años.",
       'legal.warning.title': 'ADVERTENCIA',
       'legal.warning.text': 'EL CONSUMO NOCIVO DE ALCOHOL DAÑA TU SALUD.',
     },
@@ -706,9 +708,9 @@
       'about.ded5.title': 'Point-of-sale execution',
       'about.ded5.text': 'We activate the brand where the purchase decision happens: launches, tastings, displays and trade marketing to drive rotation and repeat purchase.',
       'about.mission': 'Mission',
-      'about.mission.text': 'We empower food and beverage brands to reach their full potential. We combine commercial strategy, hands-on execution and close relationships to connect quality products with the consumers looking for them, creating value for our clients, partners and teams.',
+      'about.mission.text': "Provide high-value commercial solutions through exceptional service and efficient sales management, connecting quality products with the needs of our customers and consumers to ensure their satisfaction.",
       'about.vision': 'Vision',
-      'about.vision.text': 'To be the benchmark brand accelerator in Chile and the region, recognized for turning brands with potential into solid businesses and for the quality of the relationships we build with manufacturers, customers and consumers.',
+      'about.vision.text': "Be a benchmark for commercial excellence in domestic and international markets, recognized for our ability to develop and position brands, innovate in sales and build customer and consumer loyalty.",
       'about.why.title': 'Why Amerika',
       'about.why.text': 'Our difference is not in <em>what</em> we sell, but in <em>how</em> we grow a brand. We combine market intelligence, speed to spot trends and an advisory relationship —not just a sales one— with the brands and clients we work with.',
       'about.why1': 'Market intelligence',
@@ -867,7 +869,7 @@
       'db.f2.name': 'Mate Limao Spritz',
       'db.f2.desc': 'Mate leaves and lime · Classics',
       'db.f3.name': 'Torta de Limao',
-      'db.f3.desc': 'Chantilly cream and lemon · Tropical',
+      'db.f3.desc': "Chantilly cream and lemon · Creamy",
       'db.f4.name': 'Caipiríssima',
       'db.f4.desc': 'Lime and mint · The Brazilian classic, ready to serve',
       'db.f5.name': 'Summer Blue',
@@ -894,7 +896,7 @@
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirecting to the Comercial Amerika contact form...',
       'db.ed.flavors': '10 Flavors',
-      'db.abv': '⚠ Alcohol by volume: 10% - 14% ABV',
+      'db.abv': "Alcohol content: 10%–14% vol.",
       'db.format': 'Official format: 300 ml · Exclusive in Chile: Comercial Amerika',
       'db.explore': 'Explore all 10 flavors',
       'db.port.label': 'Official Comary Portfolio',
@@ -920,12 +922,12 @@
       'db.f9.name': 'Strawberry Milkshake',
       'db.f9.desc': 'Creamy strawberry · Balanced sweetness and smooth body.',
       'db.f10.name': 'Doce de Leite',
-      'db.f10.desc': 'Caramel milk · The Latin American favorite turned creamy cocktail.',
+      'db.f10.desc': "Doce de Leite · Creamy milk caramel",
 
       // ---------- Pink Moon ----------
-      'pm.label': 'Sparkling Wines & Lifestyle · Comary',
+      'pm.label': "Sparkling beverages · Comary",
       'pm.tagline': '"Light, refreshing and made to celebrate." An offering designed to turn everyday gatherings into special moments, with a fresh personality full of style.',
-      'pm.abv': '⚠ Alcohol by volume: 6% ABV',
+      'pm.abv': "Alcohol content: 6% vol.",
       'pm.exclusive': 'Exclusive in Chile: Comercial Amerika',
       'pm.signature': 'A Comary brand · Distributed in Chile by Comercial Amerika',
       'pm.caption': 'PINK MOON · MOMENTS TO CELEBRATE',
@@ -1043,8 +1045,8 @@
       'route.lbl.soporte': 'Ongoing support',
       'route.map.badge': 'Chile, with expansion plans for Peru and Argentina',
       'cookies.reject': 'Reject',
-      'about.mission.short': 'We empower quality brands to grow, position themselves and reach more consumers.',
-      'about.vision.short': 'To be the benchmark brand accelerator in Chile and the region.',
+      'about.mission.short': "We connect quality products with people through exceptional service and efficient sales.",
+      'about.vision.short': "To be a benchmark for commercial excellence in Chile and beyond.",
       'about.values.title': 'Our values',
       'about.v1.title': 'Excellence',
       'about.v1.text': 'We do things right, with method, measurement and high standards.',
@@ -1137,6 +1139,8 @@
       'gb.coming.desc': 'We are exploring new opportunities and brands to continue connecting markets.',
       // ---------- Health warning ----------
       'legal.warning.aria': 'Health warning',
+      'legal.importer': "Imported and distributed by: Comercial Amerika SpA · Tax ID 78.474.378-0 · Colina, Metropolitan Region, Chile.",
+      'legal.minor': "Sale prohibited to persons under 18 years of age.",
       'legal.warning.title': 'WARNING',
       'legal.warning.text': 'HARMFUL ALCOHOL CONSUMPTION DAMAGES YOUR HEALTH.',
     },
@@ -1291,10 +1295,10 @@
       'about.ded5.text': 'Ativamos a marca onde a decisão de compra acontece: lançamentos, degustações, exposições e trade marketing para gerar giro e recompra.',
 
       'about.mission': 'Missão',
-      'about.mission.text': 'Impulsionamos marcas de alimentos e bebidas para que alcancem seu máximo potencial. Combinamos estratégia comercial, execução em campo e relacionamento próximo para conectar produtos de qualidade aos consumidores que os procuram, gerando valor para nossos clientes, parceiros e equipes.',
+      'about.mission.text': "Oferecer soluções comerciais de alto valor, por meio de um serviço excepcional e uma gestão eficiente de vendas, conectando produtos de qualidade às necessidades de nossos clientes e consumidores, para garantir sua satisfação.",
 
       'about.vision': 'Visão',
-      'about.vision.text': 'Ser referência no desenvolvimento de marcas no Chile e na região, reconhecida por transformar marcas com potencial em negócios sólidos e pela qualidade dos relacionamentos que construímos com fabricantes, clientes e consumidores.',
+      'about.vision.text': "Ser referência em excelência comercial nos mercados nacional e internacional, reconhecidos pela capacidade de desenvolver e posicionar marcas, pela inovação em vendas e pela fidelização de clientes e consumidores.",
 
       'about.why.title': 'Por que Amerika',
       'about.why.text': 'Nossa diferença não está no <em>que</em> vendemos, mas em <em>como</em> fazemos uma marca crescer. Combinamos inteligência de mercado, agilidade para identificar tendências e uma relação de consultoria — não apenas de vendas — com as marcas e os clientes com os quais trabalhamos.',
@@ -1522,7 +1526,7 @@
       'db.f2.desc': 'Folhas de mate e limão · Clássicos',
 
       'db.f3.name': 'Torta de Limao',
-      'db.f3.desc': 'Creme chantilly e limão · Tropical',
+      'db.f3.desc': "Creme chantilly e limão · Cremosos",
 
       'db.f4.name': 'Caipiríssima',
       'db.f4.desc': 'Limão e hortelã · O clássico brasileiro pronto para servir.',
@@ -1543,7 +1547,7 @@
       'db.f9.desc': 'Morango cremoso · Doçura equilibrada e corpo suave.',
 
       'db.f10.name': 'Doce de Leite',
-      'db.f10.desc': 'Doce de leite · O favorito latino-americano transformado em um coquetel cremoso.',
+      'db.f10.desc': "Doce de Leite · Doce de leite cremoso",
 
       // ---------- Imagens ----------
       'db.f.ph1': '[PACKSHOT: lata Caipiríssima]',
@@ -1597,7 +1601,7 @@
       'db.signature': 'Uma marca Comary · Comercializada no Chile pela Comercial Amerika',
       'db.caption': 'DRINKBALL · READY TO DRINK',
 
-      'db.abv': '⚠ Teor alcoólico: 10% - 14% Vol.',
+      'db.abv': "Teor alcoólico: 10%–14% vol.",
       'db.format': 'Formato oficial: 300 ml · Exclusividade no Chile: Comercial Amerika',
 
       'db.explore': 'Conheça os 10 sabores',
@@ -1605,11 +1609,11 @@
       'db.toast': 'Redirecionando para o formulário de contato da Comercial Amerika...',
 
       // ---------- Pink Moon ----------
-      'pm.label': 'Vinhos Frisantes & Lifestyle · Comary',
+      'pm.label': "Bebidas frisantes · Comary",
 
       'pm.tagline': '"Leve, refrescante e feito para celebrar." Uma proposta pensada para transformar encontros cotidianos em momentos especiais, com uma personalidade fresca e cheia de estilo.',
 
-      'pm.abv': '⚠ Teor alcoólico: 6% Vol.',
+      'pm.abv': "Teor alcoólico: 6% vol.",
       'pm.exclusive': 'Exclusividade no Chile: Comercial Amerika',
 
       'pm.signature': 'Uma marca Comary · Distribuída no Chile pela Comercial Amerika',
@@ -1669,9 +1673,9 @@
       'close.text': 'Conte-nos sobre seu produto e mostraremos como levá-lo às gôndolas do Chile.',
 
       // ---------- Missão e visão ----------
-      'about.mission.short': 'Impulsionamos marcas de qualidade para que cresçam, se posicionem e alcancem mais consumidores.',
+      'about.mission.short': "Conectamos produtos de qualidade às pessoas, com serviço excepcional e vendas eficientes.",
 
-      'about.vision.short': 'Ser referência no desenvolvimento de marcas no Chile e na região.',
+      'about.vision.short': "Ser referência em excelência comercial dentro e fora do Chile.",
 
       // ---------- Nossos valores ----------
       'about.values.title': 'Nossos valores',
@@ -1911,6 +1915,8 @@
       'gb.coming.desc': 'Estamos explorando novas oportunidades e marcas para continuar conectando mercados.',
       // ---------- Advertência sanitária ----------
       'legal.warning.aria': 'Advertência sanitária',
+      'legal.importer': "Importa e distribui: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Região Metropolitana, Chile.",
+      'legal.minor': "Venda proibida a menores de 18 anos.",
       'legal.warning.title': 'ADVERTÊNCIA',
       'legal.warning.text': 'O CONSUMO NOCIVO DE ÁLCOOL PREJUDICA SUA SAÚDE.',
     }
