@@ -170,11 +170,10 @@
       'about.ally.comary.name': 'Comary',
       'about.ally.vieira': 'Portugal · Desde 1943',
       'about.ally.vieira.name': 'Vieira',
-      'about.ally.eyebrow': 'Nuestra red de colaboración',
-      'about.ally.comary.description': 'Compañía brasileña de bebidas con más de siete décadas de trayectoria. Cuenta con un portafolio multicategoría y marcas reconocidas, combinando experiencia industrial, innovación y conocimiento del mercado para llegar a diferentes consumidores y ocasiones de consumo.',
-      'about.ally.vieira.description': 'Empresa portuguesa con una larga tradición en la industria alimentaria. Especializada en la elaboración de galletas, almendras y caramelos, combina tradición, calidad e innovación para desarrollar productos que llegan a diferentes mercados internacionales.',
-      'about.ally.visit': 'Conocer empresa',
-      'about.ally.closing': 'Creemos en las relaciones que generan valor a largo plazo: conectamos experiencia internacional con oportunidades reales de crecimiento en el mercado chileno.',
+
+
+
+
       'about.team.title': 'Nuestro equipo',
       'about.team.text': 'Un equipo que ha gestionado marcas y canales en multinacionales de consumo masivo, ahora al servicio del crecimiento de tu marca.',
       'about.team.cta': 'Conocer al equipo',
@@ -231,7 +230,7 @@
       'route.step1.title': 'Evaluación de la marca y del mercado',
       'route.step1.text': 'Analizamos el potencial de tu producto, la competencia local y las oportunidades reales en cada canal antes de dar un solo paso.',
       'route.step2.title': 'Registros y cumplimiento normativo',
-      'route.step2.text': 'Gestionamos registros, autorizaciones y requisitos normativos para comercializar tu producto en Chile, incluyendo etiquetado y sellos locales adaptados desde el origen.',
+
       "route.step2.text": "Gestionamos registros, autorizaciones y requisitos normativos para comercializar tu producto en Chile, incluyendo etiquetado y sellos locales adaptados desde origen.",
       'route.step3.title': 'Estrategia comercial y precios por canal',
       'route.step3.text': 'Definimos la arquitectura de precios, el surtido óptimo y un plan promocional a la medida de cada cliente.',
@@ -742,11 +741,10 @@
       'about.ally.comary.name': 'Comary',
       'about.ally.vieira': 'Portugal · Since 1943',
       'about.ally.vieira.name': 'Vieira',
-      'about.ally.eyebrow': 'Our collaboration network',
-      'about.ally.comary.description': 'A Brazilian beverage company with more than seven decades of experience. Its multi-category portfolio and recognized brands combine industrial expertise, innovation and market knowledge to reach different consumers and consumption occasions.',
-      'about.ally.vieira.description': 'A Portuguese company with a long tradition in the food industry. Specializing in biscuits, almonds and candies, it combines tradition, quality and innovation to develop products that reach different international markets.',
-      'about.ally.visit': 'Visit company website',
-      'about.ally.closing': 'We believe in relationships that create long-term value: connecting international expertise with real growth opportunities in the Chilean market.',
+
+
+
+
       'about.team.title': 'Management team',
       'about.team.text': 'A team that has managed brands and channels at multinational consumer goods companies, now at the service of your brand\'s growth.',
       'about.team.cta': 'Meet the team',
@@ -799,7 +797,7 @@
       'route.srv2.text': 'We sort out Chilean labeling and registrations from the country of origin, without slowing your market entry.',
       'route.srv3.title': 'Sales and rotation reports',
       'route.srv3.text': 'Regular sales and rotation reports so you decide with data, not intuition.',
-      "route.step2.text": "We manage registrations, authorizations and regulatory requirements to sell your product in Chile, including local labeling and seals adapted at origin.",
+
       'route.steps.title': 'How we work with your brand',
       'route.step1.title': 'Brand and market assessment',
       'route.step1.text': "We analyze your product's potential, local competition and real opportunities in every channel before taking a single step.",
@@ -1966,7 +1964,7 @@
     {
       src: 'img/movimiento/6 (1).svg',
       alt: 'Pink Moon',
-      href: 'pink-moon.html'
+      href: 'pinkmoon.html'
     },
     {
       src: 'img/movimiento/vieira.svg',
@@ -2014,7 +2012,7 @@
 
   function storeLanguage(lang) {
     try {
-      window.localStorage.setItem(STORAGE_KEY, lang);
+      if (window.localStorage.getItem(STORAGE_KEY) !== lang) window.localStorage.setItem(STORAGE_KEY, lang);
     } catch (error) { /* sin almacenamiento: igual se aplica en esta página */ }
   }
 
@@ -2041,44 +2039,47 @@
       const value = getTranslation(safeLang, el.getAttribute('data-i18n'));
       if (value === null) return;
       if (el.tagName === 'TITLE') {
-        el.textContent = value;
+        if (el.textContent !== value) el.textContent = value;
       } else {
-        el.innerHTML = value;
+        if (el.innerHTML !== value) el.innerHTML = value;
       }
     });
 
     // Placeholders de inputs y textareas
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
       const value = getTranslation(safeLang, el.getAttribute('data-i18n-placeholder'));
-      if (value !== null) el.setAttribute('placeholder', value);
+      if (value !== null && el.getAttribute('placeholder') !== value) el.setAttribute('placeholder', value);
     });
 
     // Meta etiquetas (description, og:description, etc.)
     document.querySelectorAll('[data-i18n-content]').forEach(function (el) {
       const value = getTranslation(safeLang, el.getAttribute('data-i18n-content'));
-      if (value !== null) el.setAttribute('content', value);
+      if (value !== null && el.getAttribute('content') !== value) el.setAttribute('content', value);
     });
 
     // Atributos aria-label
     document.querySelectorAll('[data-i18n-aria-label]').forEach(function (el) {
       const value = getTranslation(safeLang, el.getAttribute('data-i18n-aria-label'));
-      if (value !== null) el.setAttribute('aria-label', value);
+      if (value !== null && el.getAttribute('aria-label') !== value) el.setAttribute('aria-label', value);
     });
 
     // Estado visual de los botones ES / EN / PT
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       const isActive = btn.dataset.lang === safeLang;
-      btn.classList.toggle('active', isActive);
-      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      if (btn.classList.contains('active') !== isActive) btn.classList.toggle('active', isActive);
+      if (btn.getAttribute('aria-pressed') !== String(isActive)) btn.setAttribute('aria-pressed', String(isActive));
     });
 
-    document.documentElement.setAttribute('lang', safeLang);
-    document.documentElement.setAttribute('data-lang', safeLang);
+    if (document.documentElement.getAttribute('lang') !== safeLang) document.documentElement.setAttribute('lang', safeLang);
+    if (document.documentElement.getAttribute('data-lang') !== safeLang) document.documentElement.setAttribute('data-lang', safeLang);
 
     // Actualizar el idioma declarado en los metadatos
     const ogLocale = document.querySelector('meta[property="og:locale"]');
 
-    if (ogLocale) {
+    if (ogLocale && ogLocale.getAttribute('content') !== (
+        safeLang === 'pt' ? 'pt_BR' :
+          safeLang === 'en' ? 'en_US' : 'es_CL'
+      )) {
       ogLocale.setAttribute(
         'content',
         safeLang === 'pt' ? 'pt_BR' :
@@ -2428,45 +2429,47 @@
      los bloques "suben" suavemente al entrar en pantalla.
      Aplica las clases automáticamente, sin tocar el HTML. */
   function initScrollReveal() {
-    // Accesibilidad: quien pide menos movimiento, ve todo estático
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    /* Corrección del cliente: en celular el contenido aparecía "casi
-       transparente" hasta hacer scroll. Solución de dos partes:
-       1) en pantallas chicas la animación no se aplica (todo visible);
-       2) en desktop, un temporizador de seguridad revela todo igual
-          aunque el observador nunca se dispare. */
-    const esMovil = window.matchMedia('(max-width: 767px)').matches;
+    if (window.matchMedia('(max-width: 767px)').matches) return;
+    if (!('IntersectionObserver' in window)) return;
 
     const objetivos = document.querySelectorAll(
       '.section > .container, .page-hero > .container, .cta-banner-inner, .impact-banner-inner'
     );
 
-    if (esMovil) return; // sin animación en móvil: el contenido se ve siempre
+    if (!objetivos.length) return;
 
-    objetivos.forEach(function (bloque) {
-      bloque.classList.add('reveal');
-    });
-
-    // Red de seguridad: a los 1.5 s todo el contenido queda visible
-    setTimeout(function () {
-      objetivos.forEach(function (bloque) {
-        bloque.classList.add('reveal-in');
-      });
-    }, 1500);
+    const pendientes = new Set(objetivos);
+    let temporizador;
 
     const observador = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (entrada) {
-        if (entrada.isIntersecting) {
-          entrada.target.classList.add('reveal-in');
-          observador.unobserve(entrada.target); // solo una vez por bloque
-        }
+        if (!entrada.isIntersecting) return;
+
+        entrada.target.classList.add('reveal-in');
+        observador.unobserve(entrada.target);
+        pendientes.delete(entrada.target);
       });
-    }, { threshold: 0.12 });   /* se activa cuando ~12% del bloque se ve */
+
+      if (!pendientes.size) {
+        clearTimeout(temporizador);
+        observador.disconnect();
+      }
+    }, { threshold: 0.12 });
 
     objetivos.forEach(function (bloque) {
+      bloque.classList.add('reveal');
       observador.observe(bloque);
     });
+
+    temporizador = setTimeout(function () {
+      pendientes.forEach(function (bloque) {
+        bloque.classList.add('reveal-in');
+      });
+
+      pendientes.clear();
+      observador.disconnect();
+    }, 1500);
   }
 
   /* ------------------------------------------
@@ -2476,15 +2479,31 @@
      ------------------------------------------ */
   function initNavbarScroll() {
     const header = document.querySelector('.header');
+
     if (!header || !document.querySelector('.hero-showcase')) return;
 
+    let pendiente = false;
+    let estadoAnterior = null;
+
     function actualizar() {
-      // Un poco más de la mitad del primer bloque: ahí el navbar pasa a blanco
-      header.classList.toggle('scrolled', window.scrollY > 30);
+      const estado = window.scrollY > 30;
+
+      if (estado !== estadoAnterior) {
+        header.classList.toggle('scrolled', estado);
+        estadoAnterior = estado;
+      }
+
+      pendiente = false;
     }
 
     actualizar();
-    window.addEventListener('scroll', actualizar, { passive: true });
+
+    window.addEventListener('scroll', function () {
+      if (pendiente) return;
+
+      pendiente = true;
+      window.requestAnimationFrame(actualizar);
+    }, { passive: true });
   }
 
   /* ------------------------------------------
@@ -2496,20 +2515,71 @@
     if (!el) return;
 
     const mensajes = ['hero.rot1', 'hero.rot2', 'hero.rot3'];
+    const movimiento = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    );
+
     let indice = 0;
+    let intervalo = null;
+    let fundido = null;
+
+    function actualizarTexto() {
+      const texto = window.AmerikaI18n.getTranslation(
+        mensajes[indice]
+      );
+
+      if (texto !== null && el.textContent !== texto) {
+        el.textContent = texto;
+      }
+    }
+
+    function detener() {
+      clearInterval(intervalo);
+      clearTimeout(fundido);
+
+      intervalo = null;
+      fundido = null;
+      el.style.opacity = '1';
+    }
 
     function mostrarSiguiente() {
-      // fundido de salida -> cambio de texto -> fundido de entrada
+      if (document.hidden || movimiento.matches) return;
+
       el.style.opacity = '0';
-      setTimeout(function () {
-        el.textContent = window.AmerikaI18n.getTranslation(mensajes[indice]);
-        el.style.opacity = '1';
+
+      fundido = setTimeout(function () {
         indice = (indice + 1) % mensajes.length;
+        actualizarTexto();
+        el.style.opacity = '1';
+        fundido = null;
       }, 400);
     }
 
-    mostrarSiguiente();
-    setInterval(mostrarSiguiente, 4000);
+    function iniciar() {
+      detener();
+
+      if (movimiento.matches) indice = 0;
+
+      actualizarTexto();
+
+      if (!document.hidden && !movimiento.matches) {
+        intervalo = setInterval(mostrarSiguiente, 4000);
+      }
+    }
+
+    document.addEventListener(
+      'visibilitychange',
+      iniciar
+    );
+
+    document.addEventListener(
+      'amerika:languagechange',
+      actualizarTexto
+    );
+
+    movimiento.addEventListener('change', iniciar);
+
+    iniciar();
   }
 
   /* NOSOTROS: stepper "A qué nos dedicamos" (distribución tipo referencia,
@@ -2579,30 +2649,7 @@
         }
       }
 
-      // Desplazamiento automático de las etapas en móviles
-      if (window.innerWidth <= 1024) {
-        const contenedor = document.querySelector('.ns-pills');
 
-        if (contenedor) {
-          const etapaActiva = contenedor.querySelector('.ns-pill.is-active');
-
-          if (etapaActiva) {
-            const posicion =
-              etapaActiva.offsetLeft -
-              contenedor.offsetLeft -
-              (contenedor.clientWidth - etapaActiva.offsetWidth) / 2;
-
-            const reducirMovimiento = window.matchMedia(
-              '(prefers-reduced-motion: reduce)'
-            ).matches;
-
-            contenedor.scrollTo({
-              left: Math.max(0, posicion),
-              behavior: reducirMovimiento ? 'auto' : 'smooth'
-            });
-          }
-        }
-      }
 
 
       // línea de progreso: 20% por etapa
@@ -2740,7 +2787,6 @@
      ARRANQUE
      ------------------------------------------ */
   function init() {
-    if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons();
     initLanguageButtons();
     initMobileMenu();
     initTeamModal();

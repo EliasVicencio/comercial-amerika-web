@@ -1,42 +1,73 @@
+
 # ============================================
-# .gitignore - Comercial Amerika (sitio estático)
+# COMERCIAL AMERIKA - GITIGNORE
 # ============================================
 
-# --- Imágenes de respaldo / limpieza no publicada ---
-_img-no-usadas/
-
-# --- Documentos internos (no van al sitio público) ---
-*.pdf
-*.md
-
-# --- Sistema operativo ---
+# Sistema operativo
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# --- Editores ---
+# Editores
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# --- Backups y temporales locales ---
+# Dependencias locales
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Respaldos y temporales
+backups/
+_backup/
+_img-no-usadas/
+tmp/
 *.bak
 *.tmp
 *~
-_backup/
-tmp/
 
-# --- Node (por si agregamos build tools algún día) ---
-node_modules/
-package-lock.json
+# Documentos internos locales
+/*.pdf
+/*.md
+!/README.md
 
-# --- Logs ---
-*.log
-
-# --- Datos sensibles / credenciales (nunca subir) ---
+# Credenciales y configuraciones privadas
+.env
+.env.*
 *-secret.php
 config.local.*
 credentials.*
-.env
-.env.*
+*.pem
+*.key
+
+# Registros privados
+registro_consentimientos/
+correos_prueba.txt
+*.jsonl
+*.log
+
+# Previsualizaciones
+preview_idiomas/
+preview_imagenes/
+
+# Informes de auditoria
+informes_lighthouse/
+informes_dom/
+informes_funcionales/
+
+# Resultados generados por scripts
+scripts/informe_*.json
+scripts/translations.json
+scripts/exportar_traducciones.json
+scripts/diagnostico_*.txt
+scripts/diagnostico_*.json
+
+# Paquetes de distribucion
+dist/
+entrega/
+
+# Herramientas experimentales fuera del alcance
+scripts/preparar_navegacion_idiomas.py

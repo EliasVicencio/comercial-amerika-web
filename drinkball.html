@@ -52,21 +52,19 @@
   <meta name="twitter:image:alt" content="Comercial Amerika SpA">
 
   <!-- GOOGLE FONTS -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lato:wght@400;700;900&display=swap"
-    rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet">
+
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+
+
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/drinkball.css?v=2">
 
-  
+
   <!-- DATOS ESTRUCTURADOS: DRINKBALL -->
   <script type="application/ld+json">
   {
@@ -102,7 +100,7 @@
   <header class="header">
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="Comercial Amerika">
-        <img src="img/logo.webp" alt="Comercial Amerika SpA" width="120" height="auto">
+        <img src="img/logo.webp" alt="Comercial Amerika SpA" width="120" height="23">
       </a>
 
       <div class="nav-drawer" id="mobileNavigation">
@@ -218,7 +216,7 @@
 
     <!-- Imagen de fondo -->
     <div class="brand-hero-background" aria-hidden="true">
-      <img src="img/drinkball02.webp" alt="" fetchpriority="high">
+      <img src="img/drinkball02.webp" alt="" fetchpriority="high" loading="eager" width="476" height="712">
     </div>
 
     <!-- Oscurecimiento -->
@@ -309,7 +307,7 @@
       <div class="brands-grid" id="flavorsGrid">
         <!-- 1. Piña Bolada -->
         <div class="product-card" data-category="tropical">
-          <img src="img/pina-bolada.webp" alt="DrinkBall Piña Bolada" loading="lazy">
+          <img src="img/pina-bolada.webp" alt="DrinkBall Piña Bolada" loading="lazy" decoding="async" width="710" height="801">
           <h3 data-i18n="db.f1.name">Piña Bolada</h3>
           <p data-i18n="db.f1.desc">Piña y coco · Tropical</p>
           <span class="product-meta">300 ml · 10% vol.</span>
@@ -317,7 +315,7 @@
 
         <!-- 2. Mate Limao Spritz -->
         <div class="product-card" data-category="classic">
-          <img src="img/mate-limao-spritz.webp" alt="DrinkBall Mate Limao Spritz" loading="lazy">
+          <img src="img/mate-limao-spritz.webp" alt="DrinkBall Mate Limao Spritz" loading="lazy" decoding="async" width="478" height="538">
           <h3 data-i18n="db.f2.name">Mate Limao Spritz</h3>
           <p data-i18n="db.f2.desc">Hojas de mate y limón · Clásicos</p>
           <span class="product-meta">300 ml · 10% vol.</span>
@@ -325,7 +323,7 @@
 
         <!-- 3. Torta de Limao -->
         <div class="product-card" data-category="creamy">
-          <img src="img/torta-de-limao.webp" alt="DrinkBall Torta de Limao" loading="lazy">
+          <img src="img/torta-de-limao.webp" alt="DrinkBall Torta de Limao" loading="lazy" decoding="async" width="715" height="809">
           <h3 data-i18n="db.f3.name">Torta de Limao</h3>
           <p data-i18n="db.f3.desc">Crema chantilly y limón · Cremosos</p>
           <span class="product-meta">300 ml · 10% vol.</span>
@@ -333,7 +331,7 @@
 
         <!-- 4. Caipiríssima -->
         <div class="product-card" data-category="tropical">
-          <img src="img/caipirissima.webp" alt="DrinkBall Caipiríssima" loading="lazy">
+          <img src="img/caipirissima.webp" alt="DrinkBall Caipiríssima" loading="lazy" decoding="async" width="710" height="802">
           <h3 data-i18n="db.f4.name">Caipiríssima</h3>
           <p data-i18n="db.f4.desc">Limón y menta · El clásico brasileño listo para servir.</p>
           <span class="product-meta">300 ml · 12% vol.</span>
@@ -341,7 +339,7 @@
 
         <!-- 5. Summer Blue -->
         <div class="product-card" data-category="tropical">
-          <img src="img/summer-blue.webp" alt="Summer Blue" loading="lazy">
+          <img src="img/summer-blue.webp" alt="Summer Blue" loading="lazy" decoding="async" width="717" height="805">
           <h3 data-i18n="db.f5.name">Summer Blue</h3>
           <p data-i18n="db.f5.desc">Maracuyá y menta · Frescura herbal de playa.</p>
           <span class="product-meta">300 ml · 10% vol.</span>
@@ -349,7 +347,7 @@
 
         <!-- 6. Tropical Sunset -->
         <div class="product-card" data-category="tropical">
-          <img src="img/tropical-sunset.webp" alt="Tropical Sunset" loading="lazy">
+          <img src="img/tropical-sunset.webp" alt="Tropical Sunset" loading="lazy" decoding="async" width="718" height="811">
           <h3 data-i18n="db.f6.name">Tropical Sunset</h3>
           <p data-i18n="db.f6.desc">Jengibre y limón · Inspirado en el icónico Moscow Mule.</p>
           <span class="product-meta">300 ml · 12% vol.</span>
@@ -357,7 +355,7 @@
 
         <!-- 7. Banana Split -->
         <div class="product-card" data-category="creamy">
-          <img src="img/banana-split.webp" alt="DrinkBall Banana Split" loading="lazy">
+          <img src="img/banana-split.webp" alt="DrinkBall Banana Split" loading="lazy" decoding="async" width="710" height="799">
           <h3 data-i18n="db.f7.name">Banana Split</h3>
           <p data-i18n="db.f7.desc">Plátano y crema · Textura aterciopelada e indulgente.</p>
           <span class="product-meta">300 ml · 14% vol.</span>
@@ -365,7 +363,7 @@
 
         <!-- 8. Milkshake Chocolate -->
         <div class="product-card" data-category="creamy">
-          <img src="img/milkshake-chocolate.webp" alt="DrinkBall Milkshake Chocolate" loading="lazy">
+          <img src="img/milkshake-chocolate.webp" alt="DrinkBall Milkshake Chocolate" loading="lazy" decoding="async" width="719" height="807">
           <h3 data-i18n="db.f8.name">Milkshake Chocolate</h3>
           <p data-i18n="db.f8.desc">Chocolate cremoso · Cacao intenso con notas lácteas.</p>
           <span class="product-meta">300 ml · 14% vol.</span>
@@ -373,7 +371,7 @@
 
         <!-- 9. Milkshake Morango -->
         <div class="product-card" data-category="creamy">
-          <img src="img/milkshake-morango.webp" alt="DrinkBall Milkshake Morango" loading="lazy">
+          <img src="img/milkshake-morango.webp" alt="DrinkBall Milkshake Morango" loading="lazy" decoding="async" width="717" height="807">
           <h3 data-i18n="db.f9.name">Milkshake Morango</h3>
           <p data-i18n="db.f9.desc">Frutilla cremosa · Dulzor equilibrado y cuerpo suave.</p>
           <span class="product-meta">300 ml · 14% vol.</span>
@@ -381,7 +379,7 @@
 
         <!-- 10. Doce de Leite -->
         <div class="product-card" data-category="creamy">
-          <img src="img/doce-de-leite.webp" alt="DrinkBall Doce de Leite" loading="lazy">
+          <img src="img/doce-de-leite.webp" alt="DrinkBall Doce de Leite" loading="lazy" decoding="async" width="712" height="799">
           <h3 data-i18n="db.f10.name">Doce de Leite</h3>
           <p data-i18n="db.f10.desc">Doce de Leite · Manjar cremoso</p>
           <span class="product-meta">300 ml · 14% vol.</span>
@@ -402,7 +400,7 @@
       <div class="cards-grid">
         <div class="card">
           <div class="hero-image">
-            <img src="img/playa.webp" alt="Terraza y verano chileno" loading="lazy">
+            <img src="img/playa.webp" alt="Terraza y verano chileno" loading="lazy" decoding="async" width="600" height="399">
           </div>
           <h3 data-i18n="db.occ1.title">Terraza y Verano Chileno</h3>
           <p data-i18n="db.occ1.text">Atardecer, cooler con hielo y botellas de 300 ml listas para abrir y compartir sin
@@ -411,7 +409,7 @@
 
         <div class="card">
           <div class="hero-image">
-            <img src="img/coctel.webp" alt="Servido en vaso con hielo" loading="lazy">
+            <img src="img/coctel.webp" alt="Servido en vaso con hielo" loading="lazy" decoding="async" width="600" height="400">
           </div>
           <h3 data-i18n="db.occ2.title">Servido en Vaso / Coctelería Real</h3>
           <p data-i18n="db.occ2.text">Recetas equilibradas con graduación alcohólica real (10% - 14%), ideales para
@@ -420,7 +418,7 @@
 
         <div class="card">
           <div class="hero-image">
-            <img src="img/supermercados.webp" alt="Canal HORECA y Retail" loading="lazy">
+            <img src="img/supermercados.webp" alt="Canal HORECA y Retail" loading="lazy" decoding="async" width="881" height="588">
           </div>
           <h3 data-i18n="db.occ3.title">Canal HORECA y Retail</h3>
           <p data-i18n="db.occ3.text">Alto impacto visual en góndolas de supermercados, tiendas de conveniencia,
@@ -446,7 +444,7 @@
         <!-- IDENTIDAD CORPORATIVA -->
         <div class="footer-brand-column">
           <img src="img/logo.webp" alt="Logo de Comercial Amerika SpA" class="footer-logo"
-            onerror="this.style.display='none'">
+            onerror="this.style.display='none'" loading="lazy" decoding="async" width="472" height="91">
           <p class="footer-description" data-i18n="footer.description">
             Potenciamos marcas y conectamos productos con nuevos mercados. Desarrollamos oportunidades comerciales
             para impulsar su crecimiento.
@@ -454,17 +452,19 @@
 
           <div class="footer-contact">
             <p>
-              <i data-lucide="mail" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" focusable="false" aria-hidden="true" ><rect width="20" height="16" x="2" y="4" rx="2" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
               <span>contacto@comercialamerika.cl</span>
             </p>
 
             <p>
-              <i data-lucide="phone" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" focusable="false" aria-hidden="true" ><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
               <span>+56 9 5610 0329</span>
             </p>
 
             <p class="footer-contact-location">
-              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" focusable="false" aria-hidden="true" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></svg>
               <span data-i18n="footer.location">Colina, Región Metropolitana · Chile</span>
             </p>
           </div>
@@ -533,24 +533,11 @@
   </div>
 
   <!-- JavaScript principal (traducciones, menú, banner de cookies, control de edad, toast) -->
-  <script src="js/main.js?v=9"></script>
+  <script src="js/main.js?v=4cbc9488c044"></script>
 
-  <!-- Biblioteca Lucide (iconos, ej: flecha del selector de idioma) -->
-  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-  <script>
-    (function () {
-      function renderLucideIcons() {
-        if (window.lucide && typeof window.lucide.createIcons === "function") {
-          window.lucide.createIcons({ attrs: { "stroke-width": 1.8 } });
-        }
-      }
-      if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", renderLucideIcons, { once: true });
-      } else {
-        renderLucideIcons();
-      }
-    })();
-  </script>
+
+
+
 </body>
 
 </html>

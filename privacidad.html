@@ -69,13 +69,11 @@
   <meta name="twitter:image:alt" content="Comercial Amerika SpA">
 
   <!-- GOOGLE FONTS -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+
+
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
 
   <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
@@ -164,7 +162,8 @@
   <!-- ========== CONTENIDO LEGAL ========== -->
   <main class="legal-page">
     <div class="container">
-      <a href="index.html" class="legal-back"><i data-lucide="arrow-left"></i><span data-i18n="ns.first">Volver al inicio</span></a>
+      <a href="index.html" class="legal-back"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left" focusable="false" ><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" /></svg><span data-i18n="ns.first">Volver al inicio</span></a>
       <h1 data-i18n="privacy.h1">Política de privacidad</h1>
       <section class="legal-sec">
         <h2 data-i18n="privacy.s1.title">Responsable</h2>
@@ -214,7 +213,7 @@
         <!-- IDENTIDAD CORPORATIVA -->
         <div class="footer-brand-column">
           <img src="img/logo.webp" alt="Logo de Comercial Amerika SpA" class="footer-logo"
-            onerror="this.style.display='none'">
+            onerror="this.style.display='none'" loading="lazy" decoding="async" width="472" height="91">
           <p class="footer-description" data-i18n="footer.description">
             Potenciamos marcas y conectamos productos con nuevos mercados. Desarrollamos oportunidades comerciales
             para impulsar su crecimiento.
@@ -222,17 +221,19 @@
 
           <div class="footer-contact">
             <p>
-              <i data-lucide="mail" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" focusable="false" aria-hidden="true" ><rect width="20" height="16" x="2" y="4" rx="2" />
+  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
               <span>contacto@comercialamerika.cl</span>
             </p>
 
             <p>
-              <i data-lucide="phone" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" focusable="false" aria-hidden="true" ><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
               <span>+56 9 5610 0329</span>
             </p>
 
             <p class="footer-contact-location">
-              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" focusable="false" aria-hidden="true" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></svg>
               <span data-i18n="footer.location">Colina, Región Metropolitana · Chile</span>
             </p>
           </div>
@@ -295,19 +296,8 @@
     </div>
   </div>
 
-  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-  <script src="js/main.js?v=8"></script>
-  <script>
-    (function () {
-      function renderLucideIcons() {
-        if (window.lucide && typeof window.lucide.createIcons === "function") {
-          window.lucide.createIcons({ attrs: { "stroke-width": 1.8 } });
-        } else {
-          setTimeout(renderLucideIcons, 400);
-        }
-      }
-      renderLucideIcons();
-    })();
-  </script>
+
+  <script src="js/main.js?v=4cbc9488c044"></script>
+
 </body>
 </html>

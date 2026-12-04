@@ -9,6 +9,32 @@ Options -Indexes -MultiViews
 
 RewriteEngine On
 
+# ============================================
+# PROTECCION DE DIRECTORIOS INTERNOS
+# ============================================
+
+RewriteRule ^(\.git|docs|scripts|backups|_backup|node_modules|registro_consentimientos|preview_[^/]+|informes_[^/]+|dist|entrega)(/|$) - [F,L,NC]
+
+# ============================================
+# PROTECCION DE ARCHIVOS SENSIBLES
+# ============================================
+
+<FilesMatch "(?i)^(\.ht.*|\.git.*|\.env.*|package(-lock)?\.json|vercel\.json|config\.local\..*|credentials\..*|.*-secret\.php)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)\.(bak|log|jsonl|sql|pem|key|md|tmp)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(depurar_consentimientos|rate_limit)\.php$">
+    Require all denied
+</FilesMatch>
+
+# ============================================
+# URLS LIMPIAS
+# ============================================
+
 # Redirigir index.html a la raiz
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
 RewriteRule ^index\.html$ / [R=301,L]
@@ -25,10 +51,28 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+)$ $1.html [L]
 
-# Bloquear acceso a documentacion interna
-RewriteRule ^docs(?:/|$) - [F,L,NC]
+# ============================================
+# CABECERAS DE SEGURIDAD
+# ============================================
 
-# Bloquear archivos de configuracion
-<FilesMatch "^(\.htaccess|\.gitignore|\.env.*|vercel\.json)$">
-    Require all denied
-</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# ============================================
+# COMPRESION DE RECURSOS
+# ============================================
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>

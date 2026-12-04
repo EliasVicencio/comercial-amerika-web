@@ -1331,3 +1331,19 @@ img {
   border: 2px solid #ffffff;
   box-sizing: border-box;
 }
+
+/* Optimización de renderizado en dispositivos móviles */
+@media (max-width: 767px) {
+    .age-modal {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+
+    .brand-hero-background img {
+        animation: none;
+    }
+
+    .brand-hero-scroll span {
+        animation: none;
+    }
+}
