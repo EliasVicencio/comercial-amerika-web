@@ -47,7 +47,7 @@
       'wa.aria': 'Escríbenos por WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
-      
+
       'page.index.title': 'Importación y distribución de marcas en Chile | Comercial Amerika',
       'page.index.desc': 'Desarrollamos, importamos y distribuimos marcas de alimentos y bebidas en Chile, con estrategia comercial, posicionamiento y ejecución en punto de venta.',
 
@@ -424,7 +424,7 @@
       'privacy.s7.title': 'Seguridad y registro de consentimiento',
       'privacy.s7.text': "El formulario remite los mensajes al correo corporativo e intenta almacenar fuera de la carpeta pública una constancia de fecha, hora, versión del consentimiento, nombre, correo y preferencias de comunicaciones. Si falla el registro del consentimiento, el formulario detiene el envío y muestra un aviso de error. Los controles operativos de acceso, respaldo y eliminación deben verificarse con el proveedor de alojamiento.",
       'privacy.s8.title': 'Medición y cookies',
-      'privacy.s8.text': "El sitio ofrece controles para aceptar o rechazar cookies de medición. El sistema está configurado para cargar Google Analytics después de la aceptación. Consulta la <a href=\"cookies.html\">Política de cookies</a> para más información.",
+      'privacy.s8.text': "Utilizamos Google Analytics 4 mediante Google Tag Manager para fines estadísticos, previa aceptación del usuario. Puedes retirar tu consentimiento en cualquier momento desde nuestra <a href=\"cookies.html\">política de cookies</a>.",
       'privacy.s9.title': 'Cambios en la política',
       'privacy.s9.text': "Esta política describe el tratamiento conforme a la <strong>Ley 19.628 vigente</strong>. La Ley 21.719, modificada por la Ley 21.855, tiene entrada en vigor diferida al <strong>15 de octubre de 2027</strong>. Revisaremos la política si cambian las operaciones o la normativa aplicable.",
       'privacy.version': "Versión 1.1 · 3 de diciembre de 2026 · Comercial Amerika SpA",
@@ -435,9 +435,9 @@
       'cookiep.s1.title': '1. Qué son las cookies',
       'cookiep.s1.text': 'Las cookies son pequeños archivos de texto que los sitios web almacenan en el dispositivo del usuario cuando los visita. Se utilizan para recordar preferencias, mejorar la experiencia de navegación y obtener información estadística sobre el uso del sitio.',
       'cookiep.s2.title': '2. Tipos de cookies que utilizamos',
-      'cookiep.s2.text': '<strong>Cookies técnicas:</strong> necesarias para el funcionamiento básico del sitio web y no requieren el consentimiento del usuario. <strong>Cookies de análisis o medición:</strong> nos permiten cuantificar el número de usuarios y realizar la medición y análisis estadístico de la utilización que hacen los usuarios del sitio web (Google Analytics 4 y Google Tag Manager).',
+      'cookiep.s2.text': "<strong>Almacenamiento técnico:</strong> permite recordar el idioma, la mayoría de edad y las preferencias de cookies. <strong>Cookies de medición:</strong> Google Analytics 4, gestionado mediante Google Tag Manager, permite analizar estadísticamente el uso del sitio. La medición requiere consentimiento previo. No utilizamos estas herramientas para personalización publicitaria.<br><br><strong>Cookie temporal de conversión:</strong> la cookie amerika_lead_confirmed permite contabilizar una consulta comercial cuando el sistema de correo acepta su envío y has autorizado la medición. Tiene una duración máxima de 120 segundos y se elimina al procesar la confirmación. No contiene datos personales introducidos en el formulario.",
       'cookiep.s3.title': '3. Gestión de cookies',
-      'cookiep.s3.text': 'Al llegar por primera vez, el aviso de cookies te permite <strong>aceptar</strong> o <strong>rechazar</strong> las cookies de medición antes de que se instale alguna. Puedes cambiar tu decisión borrando los datos del sitio en tu navegador o configurándolo para rechazar las cookies; si las desactivas, algunas funciones podrían no estar disponibles. Más información sobre el tratamiento de tus datos en la <a href="privacidad.html">política de privacidad</a>.',
+      'cookiep.s3.text': "Puedes aceptar o rechazar las cookies de medición antes de su activación. Para cambiar tu decisión o retirar tu consentimiento, utiliza el botón disponible a continuación. Rechazar la medición no impide navegar por el sitio. Consulta nuestra <a href=\"privacidad.html\">política de privacidad</a>.",
       'cookiep.s4.title': '4. Actualización de la política',
       'cookiep.s4.text': 'Comercial Amerika SpA se reserva el derecho de modificar esta política de cookies para adaptarla a novedades legislativas o cambios en nuestras prácticas. Recomendamos revisar esta política periódicamente.',
       'footer.cookies': 'Política de cookies',
@@ -459,7 +459,8 @@
       'consent.r6.val': "Puedes solicitar información o acceso, rectificación, eliminación y bloqueo, y oponerte al uso de tus datos para publicidad. Escribe a contacto@comercialamerika.cl con el asunto «Protección de datos personales». Consulta la <a href=\"privacidad.html\">política de privacidad</a>.",
       'consent.accept': 'Aceptar y continuar',
       'contact.form.comms': 'Autorizo el envío de comunicaciones comerciales, ofertas y novedades de Comercial Amerika SpA por medios electrónicos (Email/WhatsApp). Opcional.',
-      'cookies.text': 'Usamos cookies de medición (Google Analytics) para entender cómo se usa el sitio y mejorarlo. Puedes aceptar o rechazar; más detalles en la <a href="privacidad.html">política de privacidad</a>.',
+      'cookies.text': "Usamos Google Analytics mediante Google Tag Manager para medir el uso del sitio, únicamente con tu consentimiento. Puedes aceptar o rechazar la medición. Consulta nuestra <a href=\"cookies.html\">política de cookies</a>.",
+      'cookies.manage': "Gestionar preferencias de cookies",
       'cookies.accept': 'Aceptar',
       // ---------- Nosotros: stepper (textos ES) ----------
       'ns.l1': '1. Importación',
@@ -645,7 +646,7 @@
       'wa.aria': 'Message us on WhatsApp',
 
       // ---------- Page titles / SEO ----------
-      
+
       'page.index.title': 'Brand Import and Distribution in Chile | Comercial Amerika',
       'page.index.desc': 'We develop, import and distribute food and beverage brands in Chile through commercial strategy, brand positioning and point-of-sale execution.',
 
@@ -1022,7 +1023,7 @@
       'privacy.s7.title': '7. Security and consent record',
       'privacy.s7.text': "The form emails messages to the company and attempts to store a record outside the public website folder, containing date, time, consent version, name, email and marketing preference. If storing the consent record fails, the form stops submission and displays an error. Access, backup and deletion processes must be verified with the hosting provider.",
       'privacy.s8.title': '8. Measurement and cookies',
-      'privacy.s8.text': "The website offers controls to accept or reject analytics cookies. The system is configured to load Google Analytics after acceptance. See the <a href=\"cookies.html\">Cookie Policy</a> for details.",
+      'privacy.s8.text': "We use Google Analytics 4 through Google Tag Manager for statistical purposes, subject to user consent. You can withdraw your consent at any time through our <a href=\"cookies.html\">cookie policy</a>.",
       'privacy.s9.title': '9. Changes to this policy',
       'privacy.s9.text': "This policy describes processing under <strong>Law 19,628, currently in force</strong>. Law 21,719, amended by Law 21,855, is scheduled to take effect on <strong>October 15, 2027</strong>. We will revise the policy if our operations or applicable legislation change.",
       'privacy.version': "Version 1.1 · December 3, 2026 · Comercial Amerika SpA",
@@ -1033,9 +1034,9 @@
       'cookiep.s1.title': '1. What cookies are',
       'cookiep.s1.text': 'Cookies are small text files that websites store on the user\'s device when they visit them. They are used to remember preferences, improve the browsing experience and obtain statistical information about site usage.',
       'cookiep.s2.title': '2. Types of cookies we use',
-      'cookiep.s2.text': '<strong>Technical cookies:</strong> necessary for the basic functioning of the website and do not require the user\'s consent. <strong>Analytics or measurement cookies:</strong> they allow us to quantify the number of users and carry out the measurement and statistical analysis of how users use the website (Google Analytics 4 and Google Tag Manager).',
+      'cookiep.s2.text': "<strong>Technical storage:</strong> remembers language, age confirmation and cookie preferences. <strong>Analytics cookies:</strong> Google Analytics 4, managed through Google Tag Manager, enables statistical analysis of website usage. Analytics requires prior consent. We do not use these tools for advertising personalization.<br><br><strong>Temporary conversion cookie:</strong> the amerika_lead_confirmed cookie allows a business inquiry to be counted when the mail system accepts it for sending and you have authorized analytics. It has a maximum lifetime of 120 seconds and is deleted when the confirmation is processed. It does not contain personal data entered in the form.",
       'cookiep.s3.title': '3. Cookie management',
-      'cookiep.s3.text': 'On your first visit, the cookie notice lets you <strong>accept</strong> or <strong>reject</strong> measurement cookies before any of them is installed. You can change your decision by clearing the site data in your browser or configuring it to reject cookies; if you disable them, some features may not be available. More information about the processing of your data in the <a href="privacidad.html">privacy policy</a>.',
+      'cookiep.s3.text': "You can accept or reject analytics cookies before they are activated. To change your decision or withdraw your consent, use the button below. Rejecting analytics does not prevent you from browsing the website. See our <a href=\"privacidad.html\">privacy policy</a>.",
       'cookiep.s4.title': '4. Updates to this policy',
       'cookiep.s4.text': 'Comercial Amerika SpA reserves the right to modify this cookie policy to adapt it to legislative developments or changes in our practices. We recommend reviewing this policy periodically.',
       'footer.cookies': 'Cookie policy',
@@ -1057,7 +1058,8 @@
       'consent.r6.val': "You may request information or access, correction, deletion and blocking, and object to advertising use. Email contacto@comercialamerika.cl with the subject 'Personal data protection'. See our <a href=\"privacidad.html\">privacy policy</a>.",
       'consent.accept': 'Accept and continue',
       'contact.form.comms': 'I authorize the sending of commercial communications, offers and news from Comercial Amerika SpA via electronic means (Email/WhatsApp). Optional.',
-      'cookies.text': 'We use measurement cookies (Google Analytics) to understand how the site is used and improve it. You can accept or reject; details in the <a href="privacidad.html">privacy policy</a>.',
+      'cookies.text': "We use Google Analytics through Google Tag Manager to measure website usage, only with your consent. You can accept or reject analytics. See our <a href=\"cookies.html\">cookie policy</a>.",
+      'cookies.manage': "Manage cookie preferences",
       'cookies.accept': 'Accept',
       'bg.badge': 'Exclusive portfolio for Chile',
       'bg.view.label': 'Switch gallery view',
@@ -1246,7 +1248,7 @@
       'wa.aria': 'Fale conosco pelo WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
-      
+
       'page.index.title': 'Importação e distribuição de marcas no Chile | Comercial Amerika',
       'page.index.desc': 'Desenvolvemos, importamos e distribuímos marcas de alimentos e bebidas no Chile, com estratégia comercial, posicionamento e execução no ponto de venda.',
 
@@ -1580,7 +1582,8 @@
       // ---------- Cookies ----------
       'footer.cookies': 'Política de cookies',
 
-      'cookies.text': 'Utilizamos cookies de medição (Google Analytics) para entender como o site é utilizado e aprimorá-lo. Você pode aceitar ou recusar; mais detalhes na <a href="privacidad.html">política de privacidade</a>.',
+      'cookies.text': "Utilizamos o Google Analytics por meio do Google Tag Manager para medir o uso do site, somente com seu consentimento. Você pode aceitar ou recusar a medição. Consulte nossa <a href=\"cookies.html\">política de cookies</a>.",
+      'cookies.manage': "Gerenciar preferências de cookies",
 
       'cookies.accept': 'Aceitar',
       'cookies.reject': 'Recusar',
@@ -1801,7 +1804,7 @@
       'privacy.s7.text': "O formulário envia mensagens ao e-mail corporativo e tenta salvar fora da pasta pública um registro de data, hora, versão de consentimento, nome, e-mail e preferência comercial. Se o registro do consentimento falhar, o envio é interrompido e o formulário mostra um erro. Os processos de acesso, backup e exclusão devem ser verificados com o provedor de hospedagem.",
 
       'privacy.s8.title': 'Medição e cookies',
-      'privacy.s8.text': "O site oferece controles para aceitar ou rejeitar cookies analíticos. O sistema está configurado para carregar o Google Analytics após a aceitação. Consulte a <a href=\"cookies.html\">Política de cookies</a>.",
+      'privacy.s8.text': "Utilizamos o Google Analytics 4 por meio do Google Tag Manager para fins estatísticos, mediante consentimento do usuário. Você pode retirar seu consentimento a qualquer momento em nossa <a href=\"cookies.html\">política de cookies</a>.",
 
       'privacy.s9.title': 'Alterações na política',
       'privacy.s9.text': "Esta política descreve o tratamento conforme a <strong>Lei 19.628 atualmente vigente</strong>. A Lei 21.719, modificada pela Lei 21.855, está prevista para entrar em vigor em <strong>15 de outubro de 2027</strong>. Revisaremos a política quando mudarem as operações ou a legislação aplicável.",
@@ -1820,10 +1823,10 @@
       'cookiep.s1.text': 'Cookies são pequenos arquivos de texto que os sites armazenam no dispositivo do usuário quando são visitados. São utilizados para lembrar preferências, melhorar a experiência de navegação e obter informações estatísticas sobre o uso do site.',
 
       'cookiep.s2.title': '2. Tipos de cookies que utilizamos',
-      'cookiep.s2.text': '<strong>Cookies técnicos:</strong> necessários para o funcionamento básico do site e que não exigem o consentimento do usuário. <strong>Cookies de análise ou medição:</strong> permitem quantificar o número de usuários e realizar a medição e a análise estatística da utilização do site pelos usuários (Google Analytics 4 e Google Tag Manager).',
+      'cookiep.s2.text': "<strong>Armazenamento técnico:</strong> permite lembrar o idioma, a confirmação de maioridade e as preferências de cookies. <strong>Cookies de medição:</strong> o Google Analytics 4, gerenciado pelo Google Tag Manager, permite analisar estatisticamente o uso do site. A medição exige consentimento prévio. Não utilizamos essas ferramentas para personalização publicitária.<br><br><strong>Cookie temporário de conversão:</strong> o cookie amerika_lead_confirmed permite contabilizar uma consulta comercial quando o sistema de e-mail aceita seu envio e você autorizou a medição. Tem duração máxima de 120 segundos e é eliminado ao processar a confirmação. Não contém dados pessoais inseridos no formulário.",
 
       'cookiep.s3.title': '3. Gerenciamento de cookies',
-      'cookiep.s3.text': 'Ao acessar o site pela primeira vez, o aviso de cookies permite <strong>aceitar</strong> ou <strong>recusar</strong> os cookies de medição antes que sejam instalados. Você pode alterar sua decisão excluindo os dados do site em seu navegador ou configurando-o para recusar cookies; caso os desative, algumas funcionalidades poderão não estar disponíveis. Mais informações sobre o tratamento de seus dados na <a href="privacidad.html">política de privacidade</a>.',
+      'cookiep.s3.text': "Você pode aceitar ou recusar os cookies de medição antes de sua ativação. Para alterar sua decisão ou retirar seu consentimento, utilize o botão abaixo. Recusar a medição não impede a navegação no site. Consulte nossa <a href=\"privacidad.html\">política de privacidade</a>.",
 
       'cookiep.s4.title': '4. Atualização da política',
       'cookiep.s4.text': 'A Comercial Amerika SpA reserva-se o direito de modificar esta política de cookies para adaptá-la a novidades legislativas ou alterações em nossas práticas. Recomendamos revisar esta política periodicamente.',
@@ -2192,7 +2195,15 @@
   function initLanguageButtons() {
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
+        const idiomaAnterior = currentLang;
+
         setLanguage(btn.dataset.lang);
+
+        if (idiomaAnterior !== currentLang) {
+          trackAmerikaEvent('language_change', {
+            site_language: currentLang
+          });
+        }
 
         // Cerrar el desplegable después de seleccionar
         const dropdown = btn.closest('.lang-switch');
@@ -2421,7 +2432,7 @@
   /* ------------------------------------------
      AVISO DE COOKIES (todas las páginas)
      La primera vez, muestra la barra y guarda la decisión
-     en localStorage ("amerika-cookies-v1": aceptada / rechazada).
+     en localStorage ("amerika-cookies-v2": aceptada / rechazada).
      Con una decisión guardada, la barra ya no vuelve a aparecer,
      pero puede reabrirse con el enlace "Política de cookies"
      del pie de página (data-cookies-open).
@@ -2429,42 +2440,271 @@
      los visitantes vuelven a ver el aviso (p. ej. si cambia la
      política), y nunca se arrastran decisiones de pruebas viejas.
      ------------------------------------------ */
-  const COOKIES_KEY = 'amerika-cookies-v1';
+  const COOKIES_KEY = 'amerika-cookies-v2';
 
   /* ------------------------------------------
      GOOGLE ANALYTICS 4 (con consentimiento previo)
      El script de GA solo se instala si el usuario
      aceptó las cookies de medición en el aviso.
-     REEMPLAZA 'G-XXXXXXXXXX' por tu ID de medición
-     real de Google Analytics (formato G-XXXXXXXXXX).
+     Integracion mediante Google Tag Manager y Consent Mode v2.
      ------------------------------------------ */
-  // >>> REEMPLAZA por tu ID de medición real de Google Analytics 4 (formato G-XXXXXXXXXX) <<<
-  const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+
+  const GTM_CONTAINER_ID = 'GTM-TM44HMKB';
+  const GA_MEASUREMENT_ID = 'G-3Z4SPSK7TP';
+
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
+  };
+
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  window['ga-disable-' + GA_MEASUREMENT_ID] = true;
 
   function loadGoogleAnalytics() {
-    // Sin ID configurado (o ya cargado) no instalamos nada
-    if (GA_MEASUREMENT_ID === 'G-XXXXXXXXXX') return;
-    if (document.getElementById('ga-script')) return;
 
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', GA_MEASUREMENT_ID, { anonymize_ip: true });
+    // Evitar contaminar las estadisticas de produccion.
+    const hostsPermitidos = [
+      'comercialamerika.cl',
+      'www.comercialamerika.cl'
+    ];
+
+    if (!hostsPermitidos.includes(location.hostname)) {
+      return;
+    }
+
+    if (document.getElementById('gtm-script')) {
+      return;
+    }
+
+    window['ga-disable-' + GA_MEASUREMENT_ID] = false;
+
+    window.gtag('consent', 'update', {
+      analytics_storage: 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+
+    window.dataLayer.push({
+      'gtm.start': Date.now(),
+      event: 'gtm.js'
+    });
 
     const script = document.createElement('script');
-    script.id = 'ga-script';
+
+    script.id = 'gtm-script';
     script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+    script.src =
+      'https://www.googletagmanager.com/gtm.js?id=' +
+      GTM_CONTAINER_ID;
+
     document.head.appendChild(script);
   }
 
+  function revokeGoogleAnalytics() {
+
+    window['ga-disable-' + GA_MEASUREMENT_ID] = true;
+
+    window.gtag('consent', 'update', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+
+
+
+    const estabaCargado =
+      !!document.getElementById('gtm-script');
+
+    const nombres = document.cookie
+      .split(';')
+      .map(cookie => cookie.split('=')[0].trim())
+      .filter(nombre =>
+        /^(_ga($|_)|_gid$|_gat($|_))/.test(nombre)
+      );
+
+    const dominios = [
+      '',
+      location.hostname,
+      'comercialamerika.cl',
+      '.comercialamerika.cl'
+    ];
+
+    nombres.forEach(nombre => {
+      dominios.forEach(dominio => {
+        document.cookie =
+          nombre +
+          '=; Max-Age=0; Path=/' +
+          (dominio ? '; Domain=' + dominio : '');
+      });
+    });
+
+    if (estabaCargado) {
+      location.reload();
+    }
+  }
+
+
+  /* ------------------------------------------
+     EVENTOS COMERCIALES - GOOGLE ANALYTICS
+     Solo con consentimiento de medicion.
+     No se envian datos personales.
+     ------------------------------------------ */
+
+  function trackAmerikaEvent(nombre, parametros = {}) {
+
+    const eventosPermitidos = [
+      'generate_lead',
+      'click_whatsapp',
+      'click_email',
+      'click_phone',
+      'brand_interest',
+      'language_change',
+      'methodology_click'
+    ];
+
+    if (!eventosPermitidos.includes(nombre)) return;
+
+    try {
+      if (
+        window.localStorage.getItem(COOKIES_KEY)
+        !== 'aceptada'
+      ) return;
+    } catch (e) {
+      return;
+    }
+
+    if (!document.getElementById('gtm-script')) return;
+
+    if (window['ga-disable-' + GA_MEASUREMENT_ID]) {
+      return;
+    }
+
+    if (!Array.isArray(window.dataLayer)) return;
+
+    const datos = {
+      event: nombre,
+      brand_name: undefined,
+      site_language: undefined
+    };
+
+    if (
+      ['drinkball', 'pinkmoon'].includes(
+        parametros.brand_name
+      )
+    ) {
+      datos.brand_name = parametros.brand_name;
+    }
+
+    if (
+      ['es', 'en', 'pt'].includes(
+        parametros.site_language
+      )
+    ) {
+      datos.site_language = parametros.site_language;
+    }
+
+    window.dataLayer.push(datos);
+  }
+
+  function initAnalyticsEvents() {
+
+    document.addEventListener('click', function (e) {
+
+      if (!(e.target instanceof Element)) return;
+
+      const enlace = e.target.closest('a[href]');
+
+      if (!enlace) return;
+
+      const href = enlace.getAttribute('href') || '';
+
+      let url;
+
+      try {
+        url = new URL(href, window.location.href);
+      } catch (error) {
+        return;
+      }
+
+      // WHATSAPP
+      if (
+        url.protocol === 'https:' &&
+        ['wa.me', 'api.whatsapp.com'].includes(
+          url.hostname
+        )
+      ) {
+        trackAmerikaEvent('click_whatsapp');
+        return;
+      }
+
+      // CORREO ELECTRONICO
+      if (url.protocol === 'mailto:') {
+        trackAmerikaEvent('click_email');
+        return;
+      }
+
+      // TELEFONO
+      if (url.protocol === 'tel:') {
+        trackAmerikaEvent('click_phone');
+        return;
+      }
+
+      // Solo enlaces internos desde aqui.
+      if (url.origin !== window.location.origin) return;
+
+      const pagina = url.pathname
+        .split('/')
+        .pop()
+        .replace(/\.html$/i, '');
+
+      // INTERES COMERCIAL POR MARCA
+      const marca = url.searchParams.get('marca');
+
+      if (
+        pagina === 'contacto' &&
+        ['drinkball', 'pinkmoon'].includes(marca)
+      ) {
+        trackAmerikaEvent('brand_interest', {
+          brand_name: marca
+        });
+        return;
+      }
+
+      // METODOLOGIA COMERCIAL
+      if (
+        pagina === 'routemarket' &&
+        url.hash === '#metodologia'
+      ) {
+        trackAmerikaEvent('methodology_click');
+      }
+
+    }, true);
+  }
+
   function initCookieBanner() {
+    initAnalyticsEvents();
     const banner = document.getElementById('cbCard');
     if (!banner) return; // la página no incluye el aviso
 
     const btnAccept = document.getElementById('cbAccept');
     const btnReject = document.getElementById('cbReject');
+
+    document.querySelectorAll('[data-cookies-open]')
+      .forEach(function (boton) {
+        boton.addEventListener('click', function () {
+          banner.hidden = false;
+          if (btnReject) btnReject.focus();
+        });
+      });
 
     function leerDecision() {
       try { return window.localStorage.getItem(COOKIES_KEY); } catch (e) { return null; }
@@ -2499,6 +2739,7 @@
     });
     if (btnReject) btnReject.addEventListener('click', function () {
       guardarDecision('rechazada');
+      revokeGoogleAnalytics();
       // Rechazado: no se instala NINGÚN script de medición
     });
 
@@ -2831,11 +3072,62 @@
   /* ------------------------------------------
      AVISO DEL FORMULARIO DE CONTACTO
      ------------------------------------------ */
+
+  function trackConfirmedLead() {
+
+    const parametros = new URLSearchParams(
+      window.location.search
+    );
+
+    const confirmado = document.cookie
+      .split(';')
+      .some(cookie =>
+        cookie.trim() === 'amerika_lead_confirmed=1'
+      );
+
+    if (!confirmado) return;
+
+    // Consumir una sola vez, incluso sin consentimiento.
+    document.cookie =
+      'amerika_lead_confirmed=; Max-Age=0; Path=/; Secure; SameSite=Lax';
+
+    if (parametros.get('enviado') !== '1') return;
+
+    trackAmerikaEvent('generate_lead');
+  }
+
+  function initFormAnalyticsConsent() {
+    const form = document.getElementById('contactForm');
+    const campo = document.getElementById('analyticsConsent');
+
+    if (!form || !campo) return;
+
+    form.addEventListener('submit', function () {
+      campo.value = '0';
+
+      try {
+        if (
+          localStorage.getItem(COOKIES_KEY) === 'aceptada' &&
+          ['comercialamerika.cl', 'www.comercialamerika.cl']
+            .includes(location.hostname) &&
+          !window['ga-disable-' + GA_MEASUREMENT_ID]
+        ) {
+          campo.value = '1';
+        }
+      } catch (e) {
+        campo.value = '0';
+      }
+    });
+  }
+
   function initFormAlert() {
+    initFormAnalyticsConsent();
     const alerta = document.getElementById('formAlert');
     if (!alerta) return;
 
     if (window.location.search.indexOf('enviado=1') !== -1) {
+
+      trackConfirmedLead();
       alerta.innerHTML = getTranslation(currentLang, 'contact.alert.success');
       alerta.className = 'form-alert success';
       window.history.replaceState({}, '', 'contacto');

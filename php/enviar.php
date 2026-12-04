@@ -214,6 +214,18 @@ if ($modo_prueba_local && $es_local) {
         $enviado = false;
     } else {
         $enviado = @mail($destinatario, $asunto, $cuerpo, $headers);
+
+        // Confirmacion temporal de un envio real.
+        // No contiene datos personales.
+        if ($enviado && ($_POST["analytics_consent"] ?? "") === "1") {
+            setcookie("amerika_lead_confirmed", "1", [
+                "expires" => time() + 120,
+                "path" => "/",
+                "secure" => true,
+                "httponly" => false,
+                "samesite" => "Lax"
+            ]);
+        }
     }
 }
 
