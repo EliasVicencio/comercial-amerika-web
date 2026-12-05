@@ -307,31 +307,35 @@
       'db.history': "DrinkBall es la línea de cócteles listos para beber (RTD) de <strong>Comary</strong>, fabricante brasileño de bebidas. Comercial Amerika importa y distribuye la marca en Chile.",
       'db.portfolio.title': '10 sabores listos para disfrutar',
       'db.portfolio.note': 'Sabores conocidos de la línea DrinkBall (formatos por confirmar con Comary).',
-      'db.f1.name': 'Piña Bolada',
+      'db.f1.name': 'Piña Colada',
       'db.f1.desc': 'Piña y coco · Tropical',
-      'db.f2.name': 'Mate Limao Spritz',
+      'db.f2.name': 'Spritz de Mate y Limón',
       'db.f2.desc': 'Hojas de mate y limón · Clásicos',
-      'db.f3.name': 'Torta de Limao',
+      'db.f3.name': 'Tarta de Limón',
       'db.f3.desc': "Crema chantilly y limón · Cremosos",
-      'db.f4.name': 'Caipiríssima',
+      'db.f4.name': 'Caipiriña',
       'db.f4.desc': 'Limón y menta · El clásico brasileño listo para servir.',
-      'db.f5.name': 'Summer Blue',
+      'db.f5.name': 'Verano Azul',
       'db.f5.desc': 'Maracuyá y menta · Frescura herbal de playa.',
+      'db.f6.name': 'Atardecer Tropical',
+      'db.f8.name': 'Batido de Chocolate',
+      'db.f9.name': 'Batido de Frutilla',
+      'db.f10.name': 'Manjar',
       'db.f.ph1': '[PACKSHOT: lata Caipiríssima]',
       'db.f.ph2': '[PACKSHOT: lata Mate Limao Spritz]',
       'db.f.ph3': '[PACKSHOT: lata Piña Bolada]',
       'db.f.ph4': '[PACKSHOT: lata Banana Split]',
       'db.f.ph5': '[PACKSHOT: lata Doce de Leite]',
       'db.occasion.title': 'Ocasión de consumo',
-      'db.occasion.note': 'Fiestas, playa, festivales y reuniones. Donde quieras y cuando quieras, solo quita la tapa y a relajarse.',
-      'db.occ1.title': 'Terraza y Verano Chileno',
-      'db.occ1.text': 'Atardecer, cooler con hielo y botellas de 300 ml listas para abrir y compartir sin preparación previa.',
+      'db.occasion.note': 'Cócteles listos para servir, sin complicaciones.',
+      'db.occ1.title': 'Terrazas y atardeceres',
+      'db.occ1.text': 'Formato práctico para encuentros al aire libre.',
       'db.occ1.ph': '[FOTO: consumo en terraza frente al mar]',
-      'db.occ2.title': 'Servido en Vaso / Coctelería Real',
-      'db.occ2.text': 'Recetas equilibradas con graduación alcohólica real (10% - 14%), ideales para servir con hielo y garnish.',
+      'db.occ2.title': 'Coctelería sin complicaciones',
+      'db.occ2.text': 'Listo para servir, directamente o con hielo.',
       'db.occ2.ph': '[FOTO: servido en vaso con hielo y decoración]',
-      'db.occ3.title': 'Canal HORECA y Retail',
-      'db.occ3.text': 'Alto impacto visual en góndolas de supermercados, tiendas de conveniencia, botillerías y canal tradicional.',
+      'db.occ3.title': 'Encuentros y celebraciones',
+      'db.occ3.text': 'Una variedad de sabores para distintas ocasiones.',
       'db.occ3.ph': '[FOTO: lata en la góndola o cooler de conveniencia]',
       'db.cta2.title': '¿Quieres vender DrinkBall en tu negocio?',
       'db.label': 'Cócteles Listos para Beber (RTD) · Comary',
@@ -356,16 +360,16 @@
       'db.ed.s2': 'Graduación ABV',
       'db.ed.s3': 'Tropicales y Cremosos',
       'db.ed.flavors': '10 Sabores',
-      'db.f6.name': 'Tropical Sunset',
+      'db.f6.name': 'Atardecer Tropical',
       'db.f6.desc': 'Jengibre y limón · Inspirado en el icónico Moscow Mule.',
       'db.f7.name': 'Banana Split',
       'db.f7.desc': 'Plátano y crema · Textura aterciopelada e indulgente.',
-      'db.f8.name': 'Milkshake Chocolate',
+      'db.f8.name': 'Batido de Chocolate',
       'db.f8.desc': 'Chocolate cremoso · Cacao intenso con notas lácteas.',
-      'db.f9.name': 'Milkshake Morango',
+      'db.f9.name': 'Batido de Frutilla',
       'db.f9.desc': 'Frutilla cremosa · Dulzor equilibrado y cuerpo suave.',
-      'db.f10.name': 'Doce de Leite',
-      'db.f10.desc': "Doce de Leite · Manjar cremoso",
+      'db.f10.name': 'Manjar',
+      'db.f10.desc': 'Manjar cremoso · Textura suave.',
 
       // ---------- Pink Moon ----------
       'pm.label': "Bebidas frisantes · Comary",
@@ -389,7 +393,7 @@
       'pm.p4.name': 'Zero Alcohol & Red Draft',
       'pm.p4.desc': 'Alternativas con personalidad y distintos perfiles de sabor.',
       'pm.occasion.title': 'Cada momento tiene su propio brillo',
-      'pm.occasion.note': 'Dale color a tus encuentros con la frescura y personalidad de Pink Moon.',
+      'pm.occasion.note': 'Descubre la frescura y personalidad de Pink Moon.',
       'pm.occ1.title': 'Brindis y celebraciones',
       'pm.occ1.text': 'Burbujas suaves y distintos formatos.',
       'pm.occ2.title': 'Terrazas y atardeceres',
@@ -918,15 +922,15 @@
       'db.f.ph4': '[PACKSHOT: Banana Split can]',
       'db.f.ph5': '[PACKSHOT: Doce de Leite can]',
       'db.occasion.title': 'Consumption occasion',
-      'db.occasion.note': 'Parties, the beach, festivals, and get-togethers. Wherever and whenever you like—just take off the lid and relax.',
-      'db.occ1.title': 'Terrace & Chilean Summer',
-      'db.occ1.text': 'Sunset, an ice-filled cooler and 300 ml bottles ready to open and share, no preparation needed.',
+      'db.occasion.note': 'Ready-to-serve cocktails, without the hassle.',
+      'db.occ1.title': 'Terraces and sunsets',
+      'db.occ1.text': 'A convenient format for outdoor gatherings.',
       'db.occ1.ph': '[PHOTO: consumption on a seaside terrace]',
-      'db.occ2.title': 'Served in a Glass / Real Cocktail',
-      'db.occ2.text': 'Balanced recipes with real alcohol content (10% - 14%), ideal served with ice and garnish.',
+      'db.occ2.title': 'Cocktails made simple',
+      'db.occ2.text': 'Ready to serve, straight or over ice.',
       'db.occ2.ph': '[PHOTO: served in a glass with ice and garnish]',
-      'db.occ3.title': 'HORECA & Retail Channel',
-      'db.occ3.text': 'High visual impact on supermarket shelves, convenience stores, liquor stores and the traditional channel.',
+      'db.occ3.title': 'Gatherings and celebrations',
+      'db.occ3.text': 'A variety of flavors for different occasions.',
       'db.occ3.ph': '[PHOTO: can on the shelf or in a convenience cooler]',
       'db.cta2.title': 'Want to sell DrinkBall in your business?',
       'db.label': 'Ready-to-Drink Cocktails (RTD) · Comary',
@@ -988,7 +992,7 @@
       'pm.p4.name': 'Zero Alcohol & Red Draft',
       'pm.p4.desc': 'Distinctive alternatives with different flavor profiles.',
       'pm.occasion.title': 'Every moment has its own sparkle',
-      'pm.occasion.note': 'Bring color to your gatherings with the freshness and personality of Pink Moon.',
+      'pm.occasion.note': 'Discover the freshness and personality of Pink Moon.',
       'pm.occ1.title': 'Toasts and celebrations',
       'pm.occ1.text': 'Soft bubbles and a variety of formats.',
       'pm.occ2.title': 'Terraces and sunsets',
@@ -1643,21 +1647,21 @@
       'db.filter.creamy': 'Cremosos e Milkshakes (4)',
 
       // ---------- Ocasiões de consumo ----------
-      'db.occasion.title': 'Ocasiões de consumo',
-      'db.occasion.note': 'Festas, praia, festivais e encontros. Onde e quando quiser, basta abrir e relaxar.',
+      'db.occasion.title': 'Um coquetel para cada momento',
+      'db.occasion.note': 'Coquetéis prontos para servir, sem complicações.',
 
-      'db.occ.label': 'Experiência e Ponto de Venda',
+      'db.occ.label': 'Ocasiões de consumo',
 
-      'db.occ1.title': 'Terraço e Verão Chileno',
-      'db.occ1.text': 'Pôr do sol, cooler com gelo e garrafas de 300 ml prontas para abrir e compartilhar, sem necessidade de preparo.',
+      'db.occ1.title': 'Terraços e pôr do sol',
+      'db.occ1.text': 'Formato prático para encontros ao ar livre.',
       'db.occ1.ph': '[FOTO: consumo em terraço à beira-mar]',
 
-      'db.occ2.title': 'Servido no Copo / Coquetelaria Autêntica',
-      'db.occ2.text': 'Receitas equilibradas com teor alcoólico de 10% a 14%, ideais para servir com gelo e decoração.',
+      'db.occ2.title': 'Coquetelaria sem complicações',
+      'db.occ2.text': 'Pronto para servir, puro ou com gelo.',
       'db.occ2.ph': '[FOTO: servido em copo com gelo e decoração]',
 
-      'db.occ3.title': 'Canal HORECA e Varejo',
-      'db.occ3.text': 'Alto impacto visual nas gôndolas de supermercados, lojas de conveniência, lojas de bebidas e no canal tradicional.',
+      'db.occ3.title': 'Encontros e celebrações',
+      'db.occ3.text': 'Uma variedade de sabores para diferentes ocasiões.',
       'db.occ3.ph': '[FOTO: lata na gôndola ou cooler de conveniência]',
 
       // ---------- Inovação e experiência ----------
@@ -1728,7 +1732,7 @@
 
       // ---------- Ocasiões de consumo ----------
       'pm.occasion.title': 'Cada momento tem seu próprio brilho',
-      'pm.occasion.note': 'Dê cor aos seus encontros com o frescor e a personalidade de Pink Moon.',
+      'pm.occasion.note': 'Descubra o frescor e a personalidade de Pink Moon.',
 
       'pm.occ1.title': 'Brindes e celebrações',
       'pm.occ1.text': 'Borbulhas suaves e diferentes formatos.',
@@ -2690,6 +2694,42 @@
     initAnalyticsEvents();
     const banner = document.getElementById('cbCard');
     if (!banner) return; // la página no incluye el aviso
+
+    // Ajustar WhatsApp según la altura del banner de cookies
+    function actualizarPosicionWhatsApp() {
+      const altura = banner.hidden
+        ? 0
+        : banner.getBoundingClientRect().height;
+
+      document.documentElement.style.setProperty(
+        '--cookie-banner-height',
+        `${altura}px`
+      );
+    }
+
+    const observadorCookies = new MutationObserver(
+      actualizarPosicionWhatsApp
+    );
+
+    observadorCookies.observe(banner, {
+      attributes: true,
+      attributeFilter: ['hidden']
+    });
+
+    if ('ResizeObserver' in window) {
+      const observadorAltura = new ResizeObserver(
+        actualizarPosicionWhatsApp
+      );
+
+      observadorAltura.observe(banner);
+    }
+
+    window.addEventListener(
+      'resize',
+      actualizarPosicionWhatsApp
+    );
+
+    actualizarPosicionWhatsApp();
 
     const btnAccept = document.getElementById('cbAccept');
     const btnReject = document.getElementById('cbReject');

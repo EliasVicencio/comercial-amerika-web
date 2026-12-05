@@ -3155,3 +3155,21 @@ html[data-lang="en"] .lang-switch .lang-en {
   }
 
 }
+
+/* Ajuste de márgenes del hero en dispositivos móviles */
+
+@media (max-width: 767px) {
+  .nx-hero .nx-hero-copy {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding-inline: 20px;
+  }
+
+  .nx-hero-copy .nx-lead {
+    max-width: 100%;
+    text-align: justify;
+    text-align-last: left;
+    overflow-wrap: break-word;
+  }
+}

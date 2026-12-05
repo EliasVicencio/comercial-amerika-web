@@ -1623,3 +1623,18 @@ p:not(.section-label, .age-badge, .brand-hero-lead)
 .btn.btn-outline {
   border-radius: 999px !important;
 }
+
+/* ============================================
+   WHATSAPP - POSICIÓN DINÁMICA SOBRE COOKIES
+   ============================================ */
+
+a.whatsapp-float {
+  bottom: calc(1.5rem + var(--cookie-banner-height, 0px)) !important;
+  transition: bottom 0.3s ease, transform var(--transition);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.whatsapp-float {
+    transition: none;
+  }
+}
