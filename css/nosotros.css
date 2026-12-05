@@ -3089,3 +3089,69 @@ html[data-lang="en"] .lang-switch .lang-en {
   }
 
 }
+
+/* ============================================
+   NOSOTROS - JUSTIFICACIÓN DE TEXTOS
+   Ajustes solicitados por el cliente
+   ============================================ */
+
+/* Portada */
+.nx-hero-copy .nx-lead,
+.page-hero p,
+.ns-intro p {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Misión, visión y contenido corporativo */
+.nx-mv p,
+.mv-box p,
+.nx-head p,
+.ns-heading p,
+.card p,
+.feature-item p {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Valores corporativos */
+.nx-value p,
+.ns-value p {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Modelo de negocio y etapas */
+#nsCardDesc,
+.ns-tag-desc {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Aliados estratégicos */
+.nx-allies-intro,
+.nx-ally-info p,
+.nx-allies-closing p {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Nuestro equipo */
+.nx-team p,
+.nx-team-heading p,
+.nx-person-info .nx-person-description {
+  text-align: justify;
+  text-align-last: left;
+}
+
+/* Legibilidad en tarjetas estrechas de móviles */
+@media (max-width: 520px) {
+
+  .nx-person-info .nx-person-description,
+  .nx-value p,
+  .ns-value p,
+  .feature-item p {
+    text-align: left;
+  }
+
+}

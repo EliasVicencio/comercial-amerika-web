@@ -83,7 +83,7 @@ html {
 
 body {
   font-family: var(--font-main);
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.6;
   color: var(--color-text);
   background-color: var(--color-cream);
@@ -131,10 +131,9 @@ h3 { font-size: 1.25rem; }
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-orange);
+  color: var(--color-navy);
   margin-bottom: 0.75rem;
 }
-
 /* ---------- Layout ---------- */
 .container {
   width: 100%;
@@ -1120,15 +1119,15 @@ main, section, header, footer {
 .header .logo,
 .header .nav a {
   font-family: var(--font-main);
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--color-navy);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0D2240;
   transition: color 0.4s ease, font-weight 0.2s ease;
 }
 
 .header .nav a:hover,
 .header .nav a.active {
-  color: var(--color-green);
+  color: #0D2240;
   font-weight: 700;
 }
 
@@ -1196,7 +1195,8 @@ main, section, header, footer {
 
 /* Color de los enlaces activos */
 .header .nav a.active::after {
-  background: #438db5 !important;
+  background: #52B044 !important;
+  height: 3px;
 }
 
 /* Selector de idiomas */
@@ -1551,4 +1551,75 @@ main, section, header, footer {
     pointer-events: none;
   }
 
+}
+
+/* ============================================
+   JUSTIFICACIÓN GLOBAL DE TEXTOS
+   Comercial Amerika
+   ============================================ */
+
+/* Párrafos del contenido principal */
+:is(main, .section, .page-hero, .brand-hero)
+p:not(.section-label, .age-badge, .brand-hero-lead)
+:not(.nx-person-experience)
+:not(.nx-person-info > p)
+:not(header *, footer *, .sanitary-warning *, .cb-card *, .custom-modal *) {
+  text-align: justify !important;
+  text-align-last: left;
+}
+
+/* Biografías y descripciones específicas */
+.nx-person-info .nx-person-description,
+.nx-hero-copy .nx-lead,
+.brand-hero-copy .brand-hero-lead,
+#nsCardDesc,
+.ns-tag-desc {
+  text-align: justify !important;
+  text-align-last: left;
+}
+
+/* Legibilidad en tarjetas estrechas de móviles */
+@media (max-width: 520px) {
+
+  .nx-person-info .nx-person-description,
+  .nx-value p,
+  .ns-value p,
+  .feature-item p {
+    text-align: left;
+  }
+
+}
+
+/* ============================================
+   TEXTOS DESTACADOS - AZUL CORPORATIVO
+   Ajuste solicitado por el cliente
+   ============================================ */
+
+.section-label,
+.nx-eyebrow,
+.nx-eyebrow-blue {
+  color: var(--color-navy);
+}
+
+/* Palabras destacadas en párrafos sobre fondos claros */
+.card p strong,
+.path-card p strong,
+.highlight-box p strong,
+.feature-item p strong {
+  color: var(--color-navy);
+}
+
+/* Conservar contraste en portadas de marcas */
+.brand-hero .section-label {
+  color: #ffffff;
+}
+
+/* ============================================
+   UNIFICACIÓN DE BOTONES COMERCIALES
+   ============================================ */
+
+.btn.btn-primary,
+.btn.btn-dark,
+.btn.btn-outline {
+  border-radius: 999px !important;
 }

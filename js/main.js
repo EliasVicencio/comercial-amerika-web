@@ -43,7 +43,7 @@
       'footer.allbrands': 'Todas nuestras marcas',
       'footer.info.title': 'Información',
       'footer.contactinfo': 'Información de contacto',
-      'footer.description': 'Potenciamos marcas y conectamos productos con nuevos mercados. Desarrollamos oportunidades comerciales para impulsar su crecimiento.',
+      'footer.description': 'Conectamos marcas con nuevos mercados para acelerar su crecimiento.',
       'wa.aria': 'Escríbenos por WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
@@ -85,10 +85,10 @@
       'impact.cta': 'Ver portafolio',
       'hero.image': '[VIDEO CORTO O CARRUSEL: góndola con productos · bodega en Colina · brindis con DrinkBall]',
       'paths.brand.title': 'Soy una marca o fabricante',
-      'paths.brand.text': 'Busco un socio comercial para posicionar mi marca de alimentos o bebidas en Chile.',
+      'paths.brand.text': 'Busco un socio comercial para posicionar mi marca en Chile.',
       'paths.brand.cta': 'Ver cómo trabajamos',
       'paths.client.title': 'Soy cliente',
-      'paths.client.text': 'Quiero comprar para mi supermercado, almacén, tienda de conveniencia o negocio HORECA.',
+      'paths.client.text': 'Quiero comprar para mi supermercado, almacén, tienda de conveniencia HORECA u otro negocio.',
       'paths.client.cta': 'Quiero comprar',
       'stats.years.lbl': 'años en consumo masivo',
       'stats.countries.lbl': 'países',
@@ -132,11 +132,11 @@
 
       // ---------- Quiénes somos ----------
       'about.label': 'Quiénes somos',
-      'about.h1': 'Somos la potenciadora que convierte marcas con potencial en marcas que crecen',
+      'about.h1': 'Somos una empresa que convierte marcas con potencial en marcas que crecen',
       'about.image': '[FOTO / VIDEO CORPORATIVO]',
       'about.history.title': 'Nuestra historia',
       'about.history.p1': '<strong>Comercial Amerika SpA</strong> es una empresa chilena que desarrolla, posiciona y distribuye marcas de alimentos y bebidas, llevándolas desde el origen hasta el consumidor de Chile y la Región Andina.',
-      'about.history.p2': 'Llevamos más de 30 años liderando equipos comerciales en multinacionales de consumo masivo, en Chile y en el extranjero. Hoy ponemos esa experiencia al servicio de fabricantes que no buscan solo un distribuidor: buscan un socio que desarrolle su marca, la posicione y la haga crecer.',
+      'about.history.p2': 'Somos una empresa que busca crecer de manera sostenible en el mercado regional. Tenemos más de 25 años liderando equipos de alto desempeño en multinacionales de consumo masivo, tanto en Chile como el extranjero. Hoy buscamos poner toda esta experiencia al servicio de fabricantes, marcas u empresas que quieren crecer con un distribuidor como socio comercial, logístico y operacional que desarrolle el posicionamiento +crecimiento de su negocio.',
       'about.dedicated.title': 'Cómo potenciamos tu marca',
       'about.dedicated.sub': 'Cada etapa suma. Gestionamos el camino completo, desde el origen hasta la góndola, para que tu marca llegue más lejos.',
       'about.mission.eyebrow': 'Propósito',
@@ -185,7 +185,7 @@
       "about.ally.closing": "Creemos en las relaciones que generan valor a largo plazo: conectamos experiencia internacional con oportunidades reales de crecimiento en el mercado chileno.",
       'role.commercial': 'Gerente Comercial',
       'role.ceo': 'Gerente General',
-      'role.community': 'Community Manager',
+      'role.community': 'Gerente de Trade & Marketing',
       'role.supply': 'Jefe De abastecimiento',
       'eq.eyebrow': 'COMERCIAL AMERIKA',
       'eq.h1': 'Las personas que potencian tus marcas',
@@ -201,7 +201,7 @@
 
       // ---------- Route to market ----------
       'route.h1': 'Tu marca, del origen a la góndola',
-      'route.intro': 'Potenciamos tu marca en cada etapa del camino al mercado: importación, cumplimiento normativo, estrategia por canal, distribución y activación en punto de venta. Una sola contraparte, enfocada en hacer crecer tu marca.',
+      'route.intro': 'Gestión integral de tu marca: del origen al punto de venta. Optimizamos toda tu cadena de valor comercial: importación, cumplimiento normativo, estrategia multicanal, distribución y ejecución en el punto de venta. Un único socio estratégico dedicado a escalar tu rentabilidad y participación de mercado',
       'route.channels.title': 'Canales que atendemos',
       'route.ch1.title': 'Supermercados',
       'route.ch1.text': 'Llegamos a supermercados nacionales y regionales del país, asegurando exhibición, disponibilidad y una ejecución impecable en cada sala.',
@@ -227,17 +227,17 @@
       'route.srv3.title': 'Reportes de venta y rotación',
       'route.srv3.text': 'Reportes periódicos de venta y rotación para decidir con datos, no con intuición.',
       'route.steps.title': 'Cómo trabajamos con tu marca',
-      'route.step1.title': 'Evaluación de la marca y del mercado',
+      'route.step1.title': 'Diagnostico de la marca y del mercado',
       'route.step1.text': 'Analizamos el potencial de tu producto, la competencia local y las oportunidades reales en cada canal antes de dar un solo paso.',
-      'route.step2.title': 'Registros y cumplimiento normativo',
+      'route.step2.title': 'Levantamiento de normas y cumplimiento normativo',
 
       "route.step2.text": "Gestionamos registros, autorizaciones y requisitos normativos para comercializar tu producto en Chile, incluyendo etiquetado y sellos locales adaptados desde origen.",
       'route.step3.title': 'Estrategia comercial y precios por canal',
       'route.step3.text': 'Definimos la arquitectura de precios, el surtido óptimo y un plan promocional a la medida de cada cliente.',
       'route.step4.title': 'Ingreso a cadenas y distribución eficiente',
       'route.step4.text': 'Negociamos la entrada al retail y aseguramos distribución continua desde nuestro centro logístico en Colina.',
-      'route.step5.title': 'Ejecución en punto de venta y marketing',
-      'route.step5.text': 'Activaciones, lanzamientos, degustaciones y trade marketing para impulsar la rotación y la recompra.',
+      'route.step5.title': 'Marketing y Trade',
+      'route.step5.text': 'Ejecución estrategica y promocional en puntos de venta de todos los canales del mercado. Foco en sell Out',
       'route.model.title': 'Modelo de acuerdo transparente:',
       'route.model.text': ' Las condiciones comerciales (márgenes, plazos y compromisos de servicio) se conversan en reunión con cada marca.',
       'route.trends.title': 'Lo que vemos en el mercado',
@@ -335,7 +335,7 @@
       'db.occ3.ph': '[FOTO: lata en la góndola o cooler de conveniencia]',
       'db.cta2.title': '¿Quieres vender DrinkBall en tu negocio?',
       'db.label': 'Cócteles Listos para Beber (RTD) · Comary',
-      'db.signature': 'Importa y distribuye: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Región Metropolitana, Chile.',
+      'db.signature': 'Importa y distribuye: Comercial Amerika SpA · Colina, Región Metropolitana, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirigiendo a formulario de contacto Comercial Amerika...',
       'db.abv': "Graduación alcohólica: 10%–14% vol.",
@@ -372,34 +372,30 @@
       'pm.tagline': '"Ligero, refrescante y hecho para celebrar." Una propuesta pensada para transformar los encuentros cotidianos en momentos especiales, con una personalidad fresca y llena de estilo.',
       'pm.abv': "Graduación alcohólica: 6% vol.",
       'pm.exclusive': "Importador en Chile: Comercial Amerika",
-      'pm.signature': 'Importa y distribuye: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Región Metropolitana, Chile.',
+      'pm.signature': 'Importa y distribuye: Comercial Amerika SpA · Colina, Región Metropolitana, Chile.',
       'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
       'pm.promo.badge': 'Comary Brasil • Desde 1952',
       'pm.promo.title': 'Más color, brillo y actitud en cada brindis',
       'pm.promo.text': 'Con un perfil versátil y agradable, Pink Moon combina ligereza, frescura y personalidad en una propuesta diseñada para compartir buenos momentos. Una marca que traduce el estilo de vida joven, social y espontáneo de quienes celebran la vida con más color, brillo y actitud. Con una graduación alcohólica suave, sabor equilibrado y un perfil sencillo, Pink Moon ofrece una experiencia agradable, versátil y refrescante. Sus sabores combinan ligereza y personalidad, lo que convierte el producto en ideal para quienes buscan una bebida práctica, sabrosa y perfecta para compartir buenos momentos.',
       'pm.history': 'Con un perfil versátil y agradable, <strong>Pink Moon</strong> combina ligereza, frescura y personalidad en una propuesta diseñada para compartir buenos momentos. Una marca que traduce el estilo de vida joven, social y espontáneo de quienes celebran la vida con más color, brillo y actitud. Producida por <strong>Comary</strong> (Brasil, desde 1952) y potenciada en exclusiva en Chile por <strong>Comercial Amerika</strong>.',
       'pm.portfolio.title': 'Portafolio Oficial Pink Moon',
-      'pm.portfolio.note': 'Variedad de perfiles refrescantes adaptados para cada ocasión y canal de distribución.',
-      'pm.p1.formats': '750ml • Lata 310ml • 275ml',
+      'pm.portfolio.note': 'Distintos sabores, una misma personalidad.',
       'pm.p1.name': 'Rosado (Rosé)',
-      'pm.p1.desc': 'El clásico de la marca. Coloración rosada delicada, burbujas suaves y notas de frutos rojos y flores. Formato Botella 750ml, Lata 310ml y 275ml.',
-      'pm.p2.formats': '750ml • Lata 310ml',
-      'pm.p2.name': 'Melocotón (Pêssego)',
-      'pm.p2.desc': 'Fresco toque de durazno con la vivacidad del frisante suave. Ideal bien helado para tardes de terraza. Formato 750ml y Lata 310ml.',
-      'pm.p3.formats': '750ml • 275ml',
+      'pm.p1.desc': 'Burbujas suaves y delicadas notas de frutos rojos y flores. Formatos: 750 ml, 310 ml y 275 ml.',
+      'pm.p2.name': 'Durazno (Pêssego)',
+      'pm.p2.desc': 'Frescura y suaves notas de durazno. Formatos: 750 ml y 310 ml.',
       'pm.p3.name': 'Blanco (Blanc)',
-      'pm.p3.desc': 'Perfil limpio, equilibrado y muy refrescante. Notas cítricas y tropicales sutiles. Disponible en 750ml y 275ml.',
-      'pm.p4.formats': '0.0% Alcohol • Red Draft',
-      'pm.p4.name': 'Zero Álcool & Red Draft',
-      'pm.p4.desc': 'Opciones sin alcohol y coctelería ligera para sumar a todos tus invitados a la celebración sin perder el estilo Pink Moon.',
-      'pm.occasion.title': 'De lo cotidiano a las grandes celebraciones',
-      'pm.occasion.note': 'Cobertura completa de categorías y momentos de consumo con una experiencia sin complicaciones.',
-      'pm.occ1.title': 'Fiestas y Encuentros',
-      'pm.occ1.text': 'El formato ideal en lata o botella para compartir con amigos, con un sabor equilibrado que agrada a todos los paladares.',
-      'pm.occ2.title': 'Terraza / After Office',
-      'pm.occ2.text': 'Luz cálida de atardecer, buena música y la frescura de un frisante servido siempre bien helado.',
-      'pm.occ3.title': 'Canal HORECA y Retail',
-      'pm.occ3.text': "Propuesta comercial orientada a supermercados, tiendas de conveniencia, botillerías y canal tradicional chileno.",
+      'pm.p3.desc': 'Perfil fresco y equilibrado, con notas cítricas y tropicales. Formatos: 750 ml y 275 ml.',
+      'pm.p4.name': 'Zero Alcohol & Red Draft',
+      'pm.p4.desc': 'Alternativas con personalidad y distintos perfiles de sabor.',
+      'pm.occasion.title': 'Cada momento tiene su propio brillo',
+      'pm.occasion.note': 'Dale color a tus encuentros con la frescura y personalidad de Pink Moon.',
+      'pm.occ1.title': 'Brindis y celebraciones',
+      'pm.occ1.text': 'Burbujas suaves y distintos formatos.',
+      'pm.occ2.title': 'Terrazas y atardeceres',
+      'pm.occ2.text': 'Frescura y un perfil ligero.',
+      'pm.occ3.title': 'Brunch y encuentros',
+      'pm.occ3.text': 'Variedades para distintos gustos, incluidas opciones sin alcohol.',
       'pm.cta2.title': '¿Quieres comercializar Pink Moon en tu negocio?',
 
       // ---------- Ficha comercial (común a ambas marcas) ----------
@@ -519,32 +515,32 @@
       'bg.country.es': 'España',
       'route.lbl.multicanal': 'Estrategia Multicanal',
       'route.lbl.infra': 'Infraestructura',
-    "home.selection.title": "Identificamos marcas con potencial",
-    'how.selection.text': "Seleccionamos marcas mediante una metodología de diez criterios que nos permite identificar, analizar y detectar su potencial de desarrollo en Chile y la región.",
-    'how.selection.link': "Conoce nuestra metodología",
-    'route.selection.label': "Selección estratégica",
-    'route.selection.title': "Nuestra metodología de selección de marcas",
-    'route.selection.intro': "Evaluamos oportunidades de desarrollo mediante una metodología que considera diez etapas de análisis y selección.",
-    'route.selection.item1.title': "Definición estratégica",
-    'route.selection.item1.text': "Categorías, mercados y canales objetivo.",
-    'route.selection.item2.title': "Búsqueda de oportunidades",
-    'route.selection.item2.text': "Identificación de marcas internacionales.",
-    'route.selection.item3.title': "Viabilidad inicial",
-    'route.selection.item3.text': "Requisitos comerciales, normativos y operativos.",
-    'route.selection.item4.title': "Éxito en origen",
-    'route.selection.item4.text': "Trayectoria y desempeño en su mercado de origen.",
-    'route.selection.item5.title': "Potencial de mercado",
-    'route.selection.item5.text': "Demanda, competencia y consumidor local.",
-    'route.selection.item6.title': "Viabilidad económica",
-    'route.selection.item6.text': "Rentabilidad y competitividad comercial.",
-    'route.selection.item7.title': "Alianza con fabricantes",
-    'route.selection.item7.text': "Capacidad y condiciones de colaboración.",
-    'route.selection.item8.title': "Evaluación integral",
-    'route.selection.item8.text': "Análisis comparativo de oportunidades.",
-    'route.selection.item9.title': "Validación comercial",
-    'route.selection.item9.text': "Pruebas de mercado y aceptación comercial.",
-    'route.selection.item10.title': "Selección estratégica",
-    'route.selection.item10.text': "Priorización y seguimiento de oportunidades.",
+      "home.selection.title": "Identificamos marcas con potencial",
+      'how.selection.text': "Sabemos cuándo una marca está lista para despegar. Analizamos tu producto bajo 10 pilares estratégicos para identificar sus mejores oportunidades de venta y expansión regional.",
+      'how.selection.link': "Conoce nuestra metodología",
+      'route.selection.label': "Selección estratégica",
+      'route.selection.title': "Nuestra metodología de selección de marcas",
+      'route.selection.intro': "Evaluamos oportunidades de desarrollo mediante una metodología que considera diez etapas de análisis y selección.",
+      'route.selection.item1.title': "Definición estratégica",
+      'route.selection.item1.text': "Categorías, mercados y canales objetivo.",
+      'route.selection.item2.title': "Búsqueda de oportunidades",
+      'route.selection.item2.text': "Identificación de marcas internacionales.",
+      'route.selection.item3.title': "Viabilidad inicial",
+      'route.selection.item3.text': "Requisitos comerciales, normativos y operativos.",
+      'route.selection.item4.title': "Éxito en origen",
+      'route.selection.item4.text': "Trayectoria y desempeño en su mercado de origen.",
+      'route.selection.item5.title': "Potencial de mercado",
+      'route.selection.item5.text': "Demanda, competencia y consumidor local.",
+      'route.selection.item6.title': "Viabilidad económica",
+      'route.selection.item6.text': "Rentabilidad y competitividad comercial.",
+      'route.selection.item7.title': "Alianza con fabricantes",
+      'route.selection.item7.text': "Capacidad y condiciones de colaboración.",
+      'route.selection.item8.title': "Evaluación integral",
+      'route.selection.item8.text': "Análisis comparativo de oportunidades.",
+      'route.selection.item9.title': "Validación comercial",
+      'route.selection.item9.text': "Pruebas de mercado y aceptación comercial.",
+      'route.selection.item10.title': "Selección estratégica",
+      'route.selection.item10.text': "Priorización y seguimiento de oportunidades.",
 
       'route.lbl.proceso': 'Proceso Integrado',
       'route.lbl.soporte': 'Soporte Continuo',
@@ -553,8 +549,8 @@
       'cta.brand': 'Potencia tu marca',
       'cta.buy': 'Quiero comprar',
       'cta.meeting': 'Agenda una reunión',
-      'stats.n1': '+30',
-      'stats.n1.lbl': 'años de experiencia en consumo masivo',
+      'stats.n1': '+25',
+      'stats.n1.lbl': 'años de experiencia de equipo en consumo masivo',
       'stats.n2': '6',
       'stats.n2.lbl': 'canales de venta',
       'stats.n3': '2',
@@ -642,7 +638,7 @@
       'footer.allbrands': 'All our brands',
       'footer.info.title': 'Information',
       'footer.contactinfo': 'Contact information',
-      'footer.description': 'We empower brands and connect products with new markets. We develop commercial opportunities to drive their growth.',
+      'footer.description': 'We connect brands with new markets to accelerate their growth.',
       'wa.aria': 'Message us on WhatsApp',
 
       // ---------- Page titles / SEO ----------
@@ -684,10 +680,10 @@
       'impact.title': 'Brands that sell themselves',
       'impact.cta': 'See the portfolio',
       'paths.brand.title': 'I am a brand or manufacturer',
-      'paths.brand.text': 'I am looking for a business partner to position my food or beverage brand in Chile.',
+      'paths.brand.text': 'I am looking for a business partner to position my brand in Chile.',
       'paths.brand.cta': 'See how we work',
       'paths.client.title': 'I am a customer',
-      'paths.client.text': 'I want to buy for my supermarket, grocery store, convenience store or HORECA business.',
+      'paths.client.text': 'I want to buy for my supermarket, grocery store, convenience store, HORECA or distribution business.',
       'paths.client.cta': 'I want to buy',
       'stats.years.lbl': 'years in mass consumption',
       'stats.countries.lbl': 'countries',
@@ -731,11 +727,11 @@
 
       // ---------- About us ----------
       'about.label': 'About us',
-      'about.h1': 'We are the brand accelerator that turns potential into growth',
+      'about.h1': 'We are a company that transforms brands with potential into brands that grow.',
       'about.image': '[CORPORATE PHOTO / VIDEO]',
       'about.history.title': 'Our history',
       'about.history.p1': '<strong>Comercial Amerika SpA</strong> is a Chilean company that develops, positions and distributes food and beverage brands, taking them from origin to the consumer in Chile and the Andean Region.',
-      'about.history.p2': 'We were born from more than 30 years leading commercial teams at multinational consumer goods companies, in Chile and abroad. Today we put that experience at the service of manufacturers who are not just looking for a distributor, but for a partner to develop, position and grow their brand.',
+      'about.history.p2': 'We are a company seeking sustainable growth within the regional market. We bring over 25 years of experience leading high-performance teams at multinational consumer goods companies, both in Chile and abroad. We now aim to leverage this extensive experience to support manufacturers, brands, and businesses that wish to grow by partnering with a distributor—one that acts as a commercial, logistical, and operational ally to drive both the market positioning and the growth of their business.',
       'about.dedicated.title': 'How we accelerate your brand',
       'about.dedicated.sub': 'Every stage adds up. We manage the entire journey, from origin to shelf, so your brand goes further.',
       'about.mission.eyebrow': 'Purpose',
@@ -784,7 +780,7 @@
       "about.ally.closing": "We believe in relationships that create long-term value: connecting international experience with real growth opportunities in the Chilean market.",
       'role.commercial': 'Commercial Manager',
       'role.ceo': 'General Manager',
-      'role.community': 'Community Manager',
+      'role.community': 'Trade & Marketing Manager',
       'role.supply': 'Supply Manager',
       'eq.eyebrow': 'COMERCIAL AMERIKA',
       'eq.h1': 'The people who power your brands',
@@ -800,7 +796,7 @@
 
       // ---------- Route to market ----------
       'route.h1': 'Your brand, from origin to shelf',
-      'route.intro': 'We boost your brand at every stage of the journey to market: importation, regulatory compliance, channel-specific strategy, distribution, and point-of-sale activation. A single partner, focused on growing your brand.',
+      'route.intro': 'Comprehensive brand management: from origin to point of sale. We optimize your entire commercial value chain—including importation, regulatory compliance, multichannel strategy, distribution, and execution at the point of sale. A single strategic partner dedicated to scaling your profitability and market share.',
       'route.channels.title': 'Channels we serve',
       'route.ch1.title': 'Supermarkets',
       'route.ch1.text': 'We work with the country\'s leading chains and regional supermarkets, ensuring display, availability and flawless execution in every store.',
@@ -829,14 +825,14 @@
       'route.steps.title': 'How we work with your brand',
       'route.step1.title': 'Brand and market assessment',
       'route.step1.text': "We analyze your product's potential, local competition and real opportunities in every channel before taking a single step.",
-      'route.step2.title': 'Registrations and regulatory compliance',
+      'route.step2.title': 'Identification of standards and regulatory compliance',
       'route.step2.text': 'We manage registrations, authorizations and regulatory requirements to market your product in Chile, including local labeling and seals adapted at origin.',
       'route.step3.title': 'Commercial strategy and channel pricing',
       'route.step3.text': 'We define the price architecture, the right assortment and a promotional plan tailored to each customer.',
       'route.step4.title': 'Entry into retail chains and efficient distribution',
       'route.step4.text': 'We negotiate retail entry and ensure continuous distribution from our logistics center in Colina.',
-      'route.step5.title': 'Point-of-sale execution and marketing',
-      'route.step5.text': 'Activations, launches, tastings and trade marketing to drive rotation and repeat purchase.',
+      'route.step5.title': 'Marketing & Trade',
+      'route.step5.text': 'Strategic execution and promotional activities in all market channels. Focus on sell-out.',
       'route.model.title': 'Transparent agreement model:',
       'route.model.text': ' Commercial terms (margins, deadlines and service commitments) are discussed in a meeting with each brand.',
       'route.trends.title': 'What we see in the market',
@@ -934,7 +930,7 @@
       'db.occ3.ph': '[PHOTO: can on the shelf or in a convenience cooler]',
       'db.cta2.title': 'Want to sell DrinkBall in your business?',
       'db.label': 'Ready-to-Drink Cocktails (RTD) · Comary',
-      'db.signature': 'Imported and distributed by: Comercial Amerika SpA · Tax ID 78.474.378-0 · Colina, Metropolitan Region, Chile.',
+      'db.signature': 'Imported and distributed by: Comercial Amerika SpA · Colina, Metropolitan Region, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
       'db.toast': 'Redirecting to the Comercial Amerika contact form...',
       'db.ed.flavors': '10 Flavors',
@@ -971,34 +967,34 @@
       'pm.tagline': '"Light, refreshing and made to celebrate." An offering designed to turn everyday gatherings into special moments, with a fresh personality full of style.',
       'pm.abv': "Alcohol content: 6% vol.",
       'pm.exclusive': "Importer in Chile: Comercial Amerika",
-      'pm.signature': 'Imported and distributed by: Comercial Amerika SpA · Tax ID 78.474.378-0 · Colina, Metropolitan Region, Chile.',
+      'pm.signature': 'Imported and distributed by: Comercial Amerika SpA · Colina, Metropolitan Region, Chile.',
       'pm.caption': 'PINK MOON · MOMENTS TO CELEBRATE',
       'pm.promo.badge': 'Comary Brazil • Since 1952',
       'pm.promo.title': 'More color, sparkle and attitude in every toast',
       'pm.promo.text': 'With a versatile and appealing profile, Pink Moon combines lightness, freshness, and personality in an offering designed for sharing good times. It is a brand that captures the youthful, social, and spontaneous lifestyle of those who celebrate life with extra color, sparkle, and attitude. Featuring a mild alcohol content, a balanced flavor, and an accessible profile, Pink Moon delivers a pleasant, versatile, and refreshing experience. Its flavors blend lightness with character, making it the ideal choice for those seeking a convenient, tasty drink—perfect for sharing good moments.',
       'pm.history': 'With a versatile and pleasant profile, <strong>Pink Moon</strong> combines lightness, freshness and personality in a proposal designed for sharing good times. A brand that reflects the young, social and spontaneous lifestyle of those who celebrate life with more color, sparkle and attitude. Produced by <strong>Comary</strong> (Brazil, since 1952) and distributed exclusively in Chile by <strong>Comercial Amerika</strong>.',
       'pm.portfolio.title': 'Official Pink Moon Portfolio',
-      'pm.portfolio.note': 'A variety of refreshing profiles tailored for every occasion and distribution channel.',
+      'pm.portfolio.note': 'Different flavors, one unique personality.',
       'pm.p1.formats': '750ml • Can 310ml • 275ml',
-      'pm.p1.name': 'Rosé (Rosado)',
-      'pm.p1.desc': 'The brand classic. Delicate pink hue, soft bubbles and notes of red berries and flowers. Available in 750ml Bottle, 310ml Can and 275ml.',
+      'pm.p1.name': 'Rosé',
+      'pm.p1.desc': 'Soft bubbles and delicate notes of red berries and flowers. Available in 750 ml, 310 ml and 275 ml.',
       'pm.p2.formats': '750ml • Can 310ml',
-      'pm.p2.name': 'Peach (Pêssego)',
-      'pm.p2.desc': 'Fresh peach touch paired with the liveliness of a soft sparkling drink. Ideal ice-cold for terrace afternoons. 750ml and 310ml Can formats.',
+      'pm.p2.name': 'Peach',
+      'pm.p2.desc': 'Refreshing and delicate peach notes. Available in 750 ml and 310 ml.',
       'pm.p3.formats': '750ml • 275ml',
       'pm.p3.name': 'White (Blanc)',
-      'pm.p3.desc': 'Clean, balanced and deeply refreshing profile with subtle citrus and tropical notes. Available in 750ml and 275ml.',
+      'pm.p3.desc': 'A fresh, balanced profile with citrus and tropical notes. Available in 750 ml and 275 ml.',
       'pm.p4.formats': '0.0% Alcohol • Red Draft',
       'pm.p4.name': 'Zero Alcohol & Red Draft',
-      'pm.p4.desc': 'Alcohol-free and light cocktail options to include every guest in the celebration without losing the Pink Moon style.',
-      'pm.occasion.title': 'From everyday moments to big celebrations',
-      'pm.occasion.note': 'Full coverage of categories and consumption occasions with a hassle-free experience.',
-      'pm.occ1.title': 'Parties & Gatherings',
-      'pm.occ1.text': 'The ideal can or bottle format to share with friends, featuring a balanced flavor that pleases every palate.',
-      'pm.occ2.title': 'Terrace / After Office',
-      'pm.occ2.text': 'Warm sunset light, great music and the freshness of a sparkling drink always served ice-cold.',
-      'pm.occ3.title': 'HORECA & Retail Channel',
-      'pm.occ3.text': "A commercial offering aimed at supermarkets, convenience stores, liquor stores and Chile's traditional retail channel.",
+      'pm.p4.desc': 'Distinctive alternatives with different flavor profiles.',
+      'pm.occasion.title': 'Every moment has its own sparkle',
+      'pm.occasion.note': 'Bring color to your gatherings with the freshness and personality of Pink Moon.',
+      'pm.occ1.title': 'Toasts and celebrations',
+      'pm.occ1.text': 'Soft bubbles and a variety of formats.',
+      'pm.occ2.title': 'Terraces and sunsets',
+      'pm.occ2.text': 'A fresh and light profile.',
+      'pm.occ3.title': 'Brunch and gatherings',
+      'pm.occ3.text': 'Varieties for different tastes, including alcohol-free options.',
       'pm.cta2.title': 'Want to sell Pink Moon in your business?',
 
       // ---------- Commercial sheet (common to both brands) ----------
@@ -1084,32 +1080,32 @@
       'bg.country.es': 'Spain',
       'route.lbl.multicanal': 'Multichannel strategy',
       'route.lbl.infra': 'Infrastructure',
-    "home.selection.title": "We identify brands with potential",
-    'how.selection.text': "We select brands using a ten-criteria methodology to identify, analyze and assess their growth potential in Chile and the region.",
-    'how.selection.link': "Discover our methodology",
-    'route.selection.label': "Strategic selection",
-    'route.selection.title': "Our brand selection methodology",
-    'route.selection.intro': "We assess growth opportunities through a methodology that considers ten stages of analysis and selection.",
-    'route.selection.item1.title': "Strategic definition",
-    'route.selection.item1.text': "Target categories, markets and channels.",
-    'route.selection.item2.title': "Opportunity discovery",
-    'route.selection.item2.text': "Identification of international brands.",
-    'route.selection.item3.title': "Initial feasibility",
-    'route.selection.item3.text': "Commercial, regulatory and operational requirements.",
-    'route.selection.item4.title': "Success in the home market",
-    'route.selection.item4.text': "Track record and performance in the home market.",
-    'route.selection.item5.title': "Market potential",
-    'route.selection.item5.text': "Demand, competition and local consumers.",
-    'route.selection.item6.title': "Economic feasibility",
-    'route.selection.item6.text': "Profitability and commercial competitiveness.",
-    'route.selection.item7.title': "Manufacturer partnerships",
-    'route.selection.item7.text': "Capacity and conditions for collaboration.",
-    'route.selection.item8.title': "Comprehensive assessment",
-    'route.selection.item8.text': "Comparative analysis of opportunities.",
-    'route.selection.item9.title': "Commercial validation",
-    'route.selection.item9.text': "Market testing and commercial acceptance.",
-    'route.selection.item10.title': "Strategic selection",
-    'route.selection.item10.text': "Prioritization and monitoring of opportunities.",
+      "home.selection.title": "We identify brands with potential",
+      'how.selection.text': "We know when a brand is ready to take off. We analyze your product based on 10 strategic pillars to identify its best opportunities for sales and regional expansion.",
+      'how.selection.link': "Discover our methodology",
+      'route.selection.label': "Strategic selection",
+      'route.selection.title': "Our brand selection methodology",
+      'route.selection.intro': "We assess growth opportunities through a methodology that considers ten stages of analysis and selection.",
+      'route.selection.item1.title': "Strategic definition",
+      'route.selection.item1.text': "Target categories, markets and channels.",
+      'route.selection.item2.title': "Opportunity discovery",
+      'route.selection.item2.text': "Identification of international brands.",
+      'route.selection.item3.title': "Initial feasibility",
+      'route.selection.item3.text': "Commercial, regulatory and operational requirements.",
+      'route.selection.item4.title': "Success in the home market",
+      'route.selection.item4.text': "Track record and performance in the home market.",
+      'route.selection.item5.title': "Market potential",
+      'route.selection.item5.text': "Demand, competition and local consumers.",
+      'route.selection.item6.title': "Economic feasibility",
+      'route.selection.item6.text': "Profitability and commercial competitiveness.",
+      'route.selection.item7.title': "Manufacturer partnerships",
+      'route.selection.item7.text': "Capacity and conditions for collaboration.",
+      'route.selection.item8.title': "Comprehensive assessment",
+      'route.selection.item8.text': "Comparative analysis of opportunities.",
+      'route.selection.item9.title': "Commercial validation",
+      'route.selection.item9.text': "Market testing and commercial acceptance.",
+      'route.selection.item10.title': "Strategic selection",
+      'route.selection.item10.text': "Prioritization and monitoring of opportunities.",
 
       'route.lbl.proceso': 'Integrated process',
       'route.lbl.soporte': 'Ongoing support',
@@ -1131,8 +1127,8 @@
       'cta.brand': 'Boost your brand',
       'cta.buy': 'I want to buy',
       'cta.meeting': 'Book a meeting',
-      'stats.n1': '+30',
-      'stats.n1.lbl': 'years of experience in mass consumption',
+      'stats.n1': '+25',
+      'stats.n1.lbl': 'years of experience of the team in mass consumption',
       'stats.n2': '6',
       'stats.n2.lbl': 'sales channels',
       'stats.n3': '2',
@@ -1244,7 +1240,7 @@
       'footer.allbrands': 'Todas as nossas marcas',
       'footer.info.title': 'Informações',
       'footer.contactinfo': 'Informações de contato',
-      'footer.description': 'Impulsionamos marcas e conectamos produtos a novos mercados. Desenvolvemos oportunidades comerciais para promover seu crescimento.',
+      'footer.description': 'Conectamos marcas a novos mercados para acelerar seu crescimento.',
       'wa.aria': 'Fale conosco pelo WhatsApp',
 
       // ---------- Títulos de página / SEO ----------
@@ -1288,10 +1284,10 @@
 
       // ---------- Caminhos comerciais ----------
       'paths.brand.title': 'Sou uma marca ou fabricante',
-      'paths.brand.text': 'Busco um parceiro comercial para posicionar minha marca de alimentos ou bebidas no Chile.',
+      'paths.brand.text': 'Busco um parceiro comercial para posicionar minha marca no Chile.',
       'paths.brand.cta': 'Veja como trabalhamos',
       'paths.client.title': 'Sou cliente',
-      'paths.client.text': 'Quero comprar para meu supermercado, mercearia, loja de conveniência ou negócio HORECA.',
+      'paths.client.text': 'Quero comprar para meu supermercado, mercearia, loja de conveniência, HORECA ou outro negócio.',
       'paths.client.cta': 'Quero comprar',
 
       // ---------- Indicadores ----------
@@ -1347,11 +1343,11 @@
 
       // ---------- Quem somos ----------
       'about.label': 'Quem somos',
-      'about.h1': 'Somos a empresa que transforma marcas com potencial em marcas que crescem',
+      'about.h1': 'Somos uma empresa que transforma marcas com potencial em marcas que crescem.',
       'about.image': '[FOTO / VÍDEO INSTITUCIONAL]',
       'about.history.title': 'Nossa história',
       'about.history.p1': '<strong>Comercial Amerika SpA</strong> é uma empresa chilena que desenvolve, posiciona e distribui marcas de alimentos e bebidas, levando-as da origem até os consumidores do Chile e da Região Andina.',
-      'about.history.p2': 'Há mais de 30 anos lideramos equipes comerciais em multinacionais de bens de consumo, no Chile e no exterior. Hoje colocamos essa experiência a serviço de fabricantes que não buscam apenas um distribuidor: buscam um parceiro que desenvolva, posicione e faça sua marca crescer.',
+      'about.history.p2': 'Somos uma empresa que busca crescer de forma sustentável no mercado regional. Contamos com mais de 25 anos de experiência na liderança de equipes de alto desempenho em multinacionais do setor de bens de consumo, tanto no Chile quanto no exterior. Hoje, buscamos colocar toda essa experiência a serviço de fabricantes, marcas ou empresas que desejam crescer contando com um distribuidor como parceiro comercial, logístico e operacional, capaz de desenvolver o posicionamento e o crescimento do seu negócio.',
       'about.dedicated.title': 'Como impulsionamos sua marca',
       'about.dedicated.sub': 'Cada etapa faz a diferença. Gerenciamos todo o percurso, da origem à gôndola, para que sua marca vá mais longe.',
       'about.mission.eyebrow': 'Propósito',
@@ -1411,7 +1407,7 @@
 
       'role.commercial': 'Gerente Comercial',
       'role.ceo': 'Diretor-Geral',
-      'role.community': 'Community Manager',
+      'role.community': 'Gerente de Trade e Marketing',
       'role.supply': 'Responsável pelo Abastecimento',
 
       'eq.eyebrow': 'COMERCIAL AMERIKA',
@@ -1427,7 +1423,7 @@
       'eq.linkedin': 'Ver perfil no LinkedIn',
       // ---------- Route to market ----------
       'route.h1': 'Sua marca, da origem à gôndola',
-      'route.intro': 'Impulsionamos sua marca em cada etapa do caminho até o mercado: importação, conformidade regulatória, estratégia por canal, distribuição e ativação no ponto de venda. Um único parceiro, focado no crescimento de sua marca.',
+      'route.intro': 'Gestão integral de marcas: da origem ao ponto de venda. Otimizamos toda a sua cadeia de valor comercial — incluindo importação, conformidade regulatória, estratégia multicanal, distribuição e execução no ponto de venda. Um único parceiro estratégico dedicado a ampliar sua lucratividade e sua participação de mercado.',
 
       'route.channels.title': 'Canais que atendemos',
 
@@ -1480,10 +1476,10 @@
       // ---------- Etapas comerciais ----------
       'route.steps.title': 'Como trabalhamos com sua marca',
 
-      'route.step1.title': 'Avaliação da marca e do mercado',
+      'route.step1.title': 'Diagnóstico da marca e do mercado',
       'route.step1.text': 'Analisamos o potencial de seu produto, a concorrência local e as oportunidades reais em cada canal antes de dar o primeiro passo.',
 
-      'route.step2.title': 'Registros e conformidade regulatória',
+      'route.step2.title': 'Levantamento de normas e cumplimento normativo',
       'route.step2.text': 'Gerenciamos registros, autorizações e requisitos regulatórios para comercializar seu produto no Chile, incluindo rotulagem e selos locais adaptados desde a origem.',
 
       'route.step3.title': 'Estratégia comercial e preços por canal',
@@ -1492,8 +1488,8 @@
       'route.step4.title': 'Entrada nas redes varejistas e distribuição eficiente',
       'route.step4.text': 'Negociamos a entrada no varejo e garantimos a distribuição contínua a partir de nosso centro logístico em Colina.',
 
-      'route.step5.title': 'Execução no ponto de venda e marketing',
-      'route.step5.text': 'Ativações, lançamentos, degustações e trade marketing para impulsionar o giro e a recompra.',
+      'route.step5.title': 'Marketing & Trade',
+      'route.step5.text': 'Execução estratégica e promocional em pontos de venda de todos os canais do mercado. Foco em sell-out.',
 
       'route.model.title': 'Modelo de acordo transparente:',
       'route.model.text': ' As condições comerciais (margens, prazos e compromissos de serviço) são discutidas em reunião com cada marca.',
@@ -1677,7 +1673,7 @@
 
       // ---------- Informações comerciais ----------
       'db.label': 'Coquetéis Prontos para Beber (RTD) · Comary',
-      'db.signature': 'Importa e distribui: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Região Metropolitana, Chile.',
+      'db.signature': 'Importa e distribui: Comercial Amerika SpA · Colina, Região Metropolitana, Chile.',
       'db.caption': 'DRINKBALL · READY TO DRINK',
 
       'db.abv': "Teor alcoólico: 10%–14% vol.",
@@ -1695,7 +1691,7 @@
       'pm.abv': "Teor alcoólico: 6% vol.",
       'pm.exclusive': "Importador no Chile: Comercial Amerika",
 
-      'pm.signature': 'Importa e distribui: Comercial Amerika SpA · RUT 78.474.378-0 · Colina, Região Metropolitana, Chile.',
+      'pm.signature': 'Importa e distribui: Comercial Amerika SpA · Colina, Região Metropolitana, Chile.',
       'pm.caption': 'PINK MOON · MOMENTOS PARA CELEBRAR',
 
       // ---------- Apresentação ----------
@@ -1708,40 +1704,40 @@
 
       // ---------- Portfólio ----------
       'pm.portfolio.title': 'Portfólio Oficial Pink Moon',
-      'pm.portfolio.note': 'Variedade de perfis refrescantes adaptados a cada ocasião e canal de distribuição.',
+      'pm.portfolio.note': 'Sabores diferentes, uma mesma personalidade.',
 
       // ---------- Rosé ----------
       'pm.p1.formats': '750ml • Lata 310ml • 275ml',
       'pm.p1.name': 'Rosé',
-      'pm.p1.desc': 'O clássico da marca. Coloração rosada delicada, borbulhas suaves e notas de frutas vermelhas e flores. Disponível em garrafa de 750ml, lata de 310ml e 275ml.',
+      'pm.p1.desc': 'Borbulhas suaves e delicadas notas de frutas vermelhas e flores. Formatos: 750 ml, 310 ml e 275 ml.',
 
       // ---------- Pêssego ----------
       'pm.p2.formats': '750ml • Lata 310ml',
       'pm.p2.name': 'Pêssego',
-      'pm.p2.desc': 'Toque fresco de pêssego com a vivacidade de um frisante suave. Ideal para servir bem gelado em tardes no terraço. Disponível em 750ml e lata de 310ml.',
+      'pm.p2.desc': 'Frescor e suaves notas de pêssego. Formatos: 750 ml e 310 ml.',
 
       // ---------- Blanc ----------
       'pm.p3.formats': '750ml • 275ml',
       'pm.p3.name': 'Branco (Blanc)',
-      'pm.p3.desc': 'Perfil limpo, equilibrado e muito refrescante. Notas cítricas e tropicais sutis. Disponível em 750ml e 275ml.',
+      'pm.p3.desc': 'Perfil fresco e equilibrado, com notas cítricas e tropicais. Formatos: 750 ml e 275 ml.',
 
       // ---------- Zero Álcool e Red Draft ----------
       'pm.p4.formats': '0,0% Álcool • Red Draft',
       'pm.p4.name': 'Zero Álcool & Red Draft',
-      'pm.p4.desc': 'Opções sem álcool e coquetelaria leve para incluir todos os seus convidados na celebração, sem perder o estilo Pink Moon.',
+      'pm.p4.desc': 'Alternativas com personalidade e diferentes perfis de sabor.',
 
       // ---------- Ocasiões de consumo ----------
-      'pm.occasion.title': 'Do cotidiano às grandes celebrações',
-      'pm.occasion.note': 'Cobertura completa de categorias e momentos de consumo com uma experiência descomplicada.',
+      'pm.occasion.title': 'Cada momento tem seu próprio brilho',
+      'pm.occasion.note': 'Dê cor aos seus encontros com o frescor e a personalidade de Pink Moon.',
 
-      'pm.occ1.title': 'Festas e Encontros',
-      'pm.occ1.text': 'O formato ideal em lata ou garrafa para compartilhar com amigos, com um sabor equilibrado que agrada a todos os paladares.',
+      'pm.occ1.title': 'Brindes e celebrações',
+      'pm.occ1.text': 'Borbulhas suaves e diferentes formatos.',
 
-      'pm.occ2.title': 'Terraço / After Office',
-      'pm.occ2.text': 'A luz acolhedora do pôr do sol, boa música e o frescor de um frisante servido sempre bem gelado.',
+      'pm.occ2.title': 'Terraços e pôr do sol',
+      'pm.occ2.text': 'Frescor e um perfil leve.',
 
-      'pm.occ3.title': 'Canal HORECA e Varejo',
-      'pm.occ3.text': "Proposta comercial voltada a supermercados, lojas de conveniência, lojas de bebidas e ao canal tradicional chileno.",
+      'pm.occ3.title': 'Brunch e encontros',
+      'pm.occ3.text': 'Variedades para diferentes gostos, incluindo opções sem álcool.',
 
       'pm.cta2.title': 'Quer comercializar Pink Moon em seu negócio?',
 
@@ -1942,32 +1938,32 @@
       // ---------- Route to market: etiquetas ----------
       'route.lbl.multicanal': 'Estratégia Multicanal',
       'route.lbl.infra': 'Infraestrutura',
-    "home.selection.title": "Identificamos marcas com potencial",
-    'how.selection.text': "Selecionamos marcas por meio de uma metodologia de dez critérios que nos permite identificar, analisar e avaliar seu potencial de crescimento no Chile e na região.",
-    'how.selection.link': "Conheça nossa metodologia",
-    'route.selection.label': "Seleção estratégica",
-    'route.selection.title': "Nossa metodologia de seleção de marcas",
-    'route.selection.intro': "Avaliamos oportunidades de crescimento por meio de uma metodologia que considera dez etapas de análise e seleção.",
-    'route.selection.item1.title': "Definição estratégica",
-    'route.selection.item1.text': "Categorias, mercados e canais prioritários.",
-    'route.selection.item2.title': "Busca de oportunidades",
-    'route.selection.item2.text': "Identificação de marcas internacionais.",
-    'route.selection.item3.title': "Viabilidade inicial",
-    'route.selection.item3.text': "Requisitos comerciais, regulatórios e operacionais.",
-    'route.selection.item4.title': "Sucesso no mercado de origem",
-    'route.selection.item4.text': "Trajetória e desempenho no mercado de origem.",
-    'route.selection.item5.title': "Potencial de mercado",
-    'route.selection.item5.text': "Demanda, concorrência e consumidor local.",
-    'route.selection.item6.title': "Viabilidade econômica",
-    'route.selection.item6.text': "Rentabilidade e competitividade comercial.",
-    'route.selection.item7.title': "Parceria com fabricantes",
-    'route.selection.item7.text': "Capacidade e condições de colaboração.",
-    'route.selection.item8.title': "Avaliação integral",
-    'route.selection.item8.text': "Análise comparativa de oportunidades.",
-    'route.selection.item9.title': "Validação comercial",
-    'route.selection.item9.text': "Testes de mercado e aceitação comercial.",
-    'route.selection.item10.title': "Seleção estratégica",
-    'route.selection.item10.text': "Priorização e acompanhamento de oportunidades.",
+      "home.selection.title": "Identificamos marcas com potencial",
+      'how.selection.text': "Sabemos quando uma marca está pronta para decolar. Analisamos seu produto com base em 10 pilares estratégicos para identificar as melhores oportunidades de vendas e expansão regional.",
+      'how.selection.link': "Conheça nossa metodologia",
+      'route.selection.label': "Seleção estratégica",
+      'route.selection.title': "Nossa metodologia de seleção de marcas",
+      'route.selection.intro': "Avaliamos oportunidades de crescimento por meio de uma metodologia que considera dez etapas de análise e seleção.",
+      'route.selection.item1.title': "Definição estratégica",
+      'route.selection.item1.text': "Categorias, mercados e canais prioritários.",
+      'route.selection.item2.title': "Busca de oportunidades",
+      'route.selection.item2.text': "Identificação de marcas internacionais.",
+      'route.selection.item3.title': "Viabilidade inicial",
+      'route.selection.item3.text': "Requisitos comerciais, regulatórios e operacionais.",
+      'route.selection.item4.title': "Sucesso no mercado de origem",
+      'route.selection.item4.text': "Trajetória e desempenho no mercado de origem.",
+      'route.selection.item5.title': "Potencial de mercado",
+      'route.selection.item5.text': "Demanda, concorrência e consumidor local.",
+      'route.selection.item6.title': "Viabilidade econômica",
+      'route.selection.item6.text': "Rentabilidade e competitividade comercial.",
+      'route.selection.item7.title': "Parceria com fabricantes",
+      'route.selection.item7.text': "Capacidade e condições de colaboração.",
+      'route.selection.item8.title': "Avaliação integral",
+      'route.selection.item8.text': "Análise comparativa de oportunidades.",
+      'route.selection.item9.title': "Validação comercial",
+      'route.selection.item9.text': "Testes de mercado e aceitação comercial.",
+      'route.selection.item10.title': "Seleção estratégica",
+      'route.selection.item10.text': "Priorização e acompanhamento de oportunidades.",
 
       'route.lbl.proceso': 'Processo Integrado',
       'route.lbl.soporte': 'Suporte Contínuo',
@@ -1980,8 +1976,8 @@
       'cta.meeting': 'Agende uma reunião',
 
       // ---------- Indicadores comerciais ----------
-      'stats.n1': '+30',
-      'stats.n1.lbl': 'anos de experiência no setor de bens de consumo',
+      'stats.n1': '+25',
+      'stats.n1.lbl': 'anos de experiência de equipe em consumo massivo',
       'stats.n2': '6',
       'stats.n2.lbl': 'canais de venda',
       'stats.n3': '2',
@@ -2161,9 +2157,9 @@
     const ogLocale = document.querySelector('meta[property="og:locale"]');
 
     if (ogLocale && ogLocale.getAttribute('content') !== (
-        safeLang === 'pt' ? 'pt_BR' :
-          safeLang === 'en' ? 'en_US' : 'es_CL'
-      )) {
+      safeLang === 'pt' ? 'pt_BR' :
+        safeLang === 'en' ? 'en_US' : 'es_CL'
+    )) {
       ogLocale.setAttribute(
         'content',
         safeLang === 'pt' ? 'pt_BR' :
@@ -3193,65 +3189,65 @@
   }
 
 
-// ============================================
-// CONTACTO - PREVENCIÓN DE ENVÍOS DUPLICADOS
-// ============================================
+  // ============================================
+  // CONTACTO - PREVENCIÓN DE ENVÍOS DUPLICADOS
+  // ============================================
 
-document.addEventListener("DOMContentLoaded", function () {
-  const form = document.getElementById("contactForm");
+  document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("contactForm");
 
-  if (!form) return;
+    if (!form) return;
 
-  const boton = form.querySelector('button[type="submit"]');
+    const boton = form.querySelector('button[type="submit"]');
 
-  if (!boton) return;
+    if (!boton) return;
 
-  let enviando = false;
-  const textoOriginal = boton.textContent;
+    let enviando = false;
+    const textoOriginal = boton.textContent;
 
-  const textos = {
-    es: "Enviando mensaje...",
-    en: "Sending message...",
-    pt: "Enviando mensagem..."
-  };
+    const textos = {
+      es: "Enviando mensaje...",
+      en: "Sending message...",
+      pt: "Enviando mensagem..."
+    };
 
-  form.addEventListener("submit", function (event) {
-    if (enviando) {
-      event.preventDefault();
-      return;
-    }
+    form.addEventListener("submit", function (event) {
+      if (enviando) {
+        event.preventDefault();
+        return;
+      }
 
-    enviando = true;
-
-    const idioma = document.documentElement.lang
-      .toLowerCase()
-      .split("-")[0];
-
-    boton.disabled = true;
-    boton.setAttribute("aria-busy", "true");
-    boton.textContent = textos[idioma] || textos.es;
-  });
-
-  // Restablecer el botón al volver mediante el navegador.
-  window.addEventListener("pageshow", function (event) {
-    if (event.persisted && enviando) {
-      enviando = false;
-      boton.disabled = false;
-      boton.removeAttribute("aria-busy");
+      enviando = true;
 
       const idioma = document.documentElement.lang
         .toLowerCase()
         .split("-")[0];
 
-      const originales = {
-        es: "Enviar mensaje",
-        en: "Send message",
-        pt: "Enviar mensagem"
-      };
+      boton.disabled = true;
+      boton.setAttribute("aria-busy", "true");
+      boton.textContent = textos[idioma] || textos.es;
+    });
 
-      boton.textContent = originales[idioma] || textoOriginal;
-    }
+    // Restablecer el botón al volver mediante el navegador.
+    window.addEventListener("pageshow", function (event) {
+      if (event.persisted && enviando) {
+        enviando = false;
+        boton.disabled = false;
+        boton.removeAttribute("aria-busy");
+
+        const idioma = document.documentElement.lang
+          .toLowerCase()
+          .split("-")[0];
+
+        const originales = {
+          es: "Enviar mensaje",
+          en: "Send message",
+          pt: "Enviar mensagem"
+        };
+
+        boton.textContent = originales[idioma] || textoOriginal;
+      }
+    });
   });
-});
 
 })();

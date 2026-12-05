@@ -1643,3 +1643,18 @@ html[data-lang="en"] .lang-switch .lang-en {
     transform: none;
   }
 }
+
+/* Uniformidad de botones - Dos caminos */
+
+.paths-grid .path-card .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px !important;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-top: auto;
+}
